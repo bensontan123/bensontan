@@ -1,7 +1,18 @@
 {
- "updated": "2026-11-27T23:00:43.425Z",
+ "updated": "2026-11-29T16:00:45.166Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-11-29",
+   "region": "JP",
+   "cat": "News",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "desc": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store.",
+   "tags": [
+    "BleepingComputer"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+  },
   {
    "date": "2026-11-27",
    "region": "HK",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164"
-  },
-  {
-   "date": "2026-11-11",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }

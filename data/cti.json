@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:00:43.973Z",
+ "updated": "2026-11-29T16:00:45.166Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -366,6 +366,16 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+     "desc": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store.",
+     "tags": [
+      "2026-11-29"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
      "desc": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly…",
      "tags": [
@@ -382,16 +392,6 @@
       "2026-11-28"
      ],
      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "College Board confirms data breach after unauthorized password changes",
-     "desc": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application…",
-     "tags": [
-      "2026-11-28"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
     }
    ]
   }
