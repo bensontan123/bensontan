@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:00:47.109Z",
+ "updated": "2026-11-29T13:29:50.218Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -421,6 +421,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
   },
   {
+   "id": "CVE-2026-138223",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a…",
+   "published": "2026-11-29",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
+  },
+  {
    "id": "CVE-2026-123986",
    "origin": "NVD",
    "product": "",
@@ -587,20 +600,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706",
    "epss": 0.005
-  },
-  {
-   "id": "CVE-2026-135797",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was identified in Volans NGFW Next-Generation Firewall r5.1. Impacted is the function exec of the file sslvpn/sslvpn_client.php of the component SSLVPN Client. Such manipulation of the argument img leads to os command injection. The attack can be executed remotely. The exploit is…",
-   "published": "2026-11-24",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135797",
-   "epss": 0.023
   },
   {
    "id": "CVE-2026-64670",
