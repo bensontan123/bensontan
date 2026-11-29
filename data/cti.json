@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:00:49.159Z",
+ "updated": "2026-11-29T21:00:50.289Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -335,6 +335,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+     "desc": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting…",
+     "tags": [
+      "2026-11-29"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33556"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
      "desc": "The \"SANS 2026 Holiday Hack Challengeâ¢: The Pyramid on the Ice\" is now open and can be found here.",
      "tags": [
@@ -381,16 +391,6 @@
       "2026-11-29"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-     "desc": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly…",
-     "tags": [
-      "2026-11-28"
-     ],
-     "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
     }
    ]
   }
