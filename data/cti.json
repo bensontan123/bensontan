@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:29:50.218Z",
+ "updated": "2026-11-29T15:00:43.973Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -364,6 +364,16 @@
      "link": "https://isc.sans.edu/diary/rss/33540"
     },
     {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+     "desc": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly…",
+     "tags": [
+      "2026-11-29"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -382,16 +392,6 @@
       "2026-11-28"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-     "desc": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.",
-     "tags": [
-      "2026-11-28"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
     }
    ]
   }
