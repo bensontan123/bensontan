@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:00:44.741Z",
+ "updated": "2026-11-29T11:00:43.226Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -335,6 +335,36 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+     "desc": "The \"SANS 2026 Holiday Hack Challengeâ¢: The Pyramid on the Ice\" is now open and can be found here.",
+     "tags": [
+      "2026-11-29"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33544"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+     "desc": "YARA-X&#x26;#39;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
+     "tags": [
+      "2026-11-29"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33542"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+     "desc": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
+     "tags": [
+      "2026-11-29"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33540"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -363,36 +393,6 @@
       "2026-11-28"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect…",
-     "tags": [
-      "2026-11-27"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-     "desc": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The…",
-     "tags": [
-      "2026-11-27"
-     ],
-     "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-     "desc": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with…",
-     "tags": [
-      "2026-11-27"
-     ],
-     "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
     }
    ]
   }
