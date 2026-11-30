@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:00:46.660Z",
+ "updated": "2026-11-30T20:00:47.414Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-120705 — OSGeo GeoServer XML Injection Vulnerability",
      "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
      "tags": [
@@ -19,7 +19,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
      "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
      "tags": [
@@ -276,6 +276,54 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "CVE-2026-86017 — isomorphic-git: Arbitrary File Write via Symlink",
+     "desc": "isomorphic-git: Arbitrary File Write via Symlink",
+     "tags": [
+      "npm isomorphic-git",
+      "published 2026-11-30",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-pvh8-4vwp-j58p"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-61832 — NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
+     "desc": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
+     "tags": [
+      "composer nukeviet/nukeviet",
+      "published 2026-11-30",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-9xfw-vx6g-wpmm"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-77383 — mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
+     "desc": "mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
+     "tags": [
+      "npm mcp-ssh-manager",
+      "published 2026-11-30",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-4jx9-2fwj-pg4j"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-77355 — isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
+     "desc": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
+     "tags": [
+      "npm isomorphic-git",
+      "published 2026-11-30",
+      "EPSS 0.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-6fxm-h49m-4fg3"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2026-69217 — http4s: Ember Server Accepts Duplicate Content-Length Headers",
      "desc": "http4s: Ember Server Accepts Duplicate Content-Length Headers",
      "tags": [
@@ -284,53 +332,6 @@
       "EPSS 0.5%"
      ],
      "link": "https://github.com/advisories/GHSA-p83c-4wj9-p6w9"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-69212 — http4s: FollowRedirect exposes sensitive headers on same-authority HTTPS-to-HTTP redirects",
-     "desc": "http4s: FollowRedirect exposes sensitive headers on same-authority HTTPS-to-HTTP redirects",
-     "tags": [
-      "maven org.http4s:http4s-client_2.12",
-      "published 2026-11-30",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-2rgg-r783-mrx4"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-69211 — http4s: Set-Cookie rendering does not escape attribute delimiters",
-     "desc": "http4s: Set-Cookie rendering does not escape attribute delimiters",
-     "tags": [
-      "maven org.http4s:http4s-core_2.12",
-      "published 2026-11-30",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-7qh7-rghh-698h"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-69210 — http4s WebSocket decoder accepts negative length, causing infinite decode loop",
-     "desc": "http4s WebSocket decoder accepts negative length, causing infinite decode loop",
-     "tags": [
-      "maven org.http4s:http4s-core_2.12",
-      "published 2026-11-30",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-3j86-pj9g-jchr"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-137182 — Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
-     "desc": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
-     "tags": [
-      "go github.com/tinyauthapp/tinyauth",
-      "published 2026-11-30"
-     ],
-     "link": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
     }
    ]
   },

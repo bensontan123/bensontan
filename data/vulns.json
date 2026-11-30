@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:00:46.660Z",
+ "updated": "2026-11-30T20:00:47.414Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -236,6 +236,22 @@
    "epss": 0.019
   },
   {
+   "id": "CVE-2026-129243",
+   "origin": "KEV",
+   "product": "OSGeo GeoServer",
+   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
+   "kevAdded": "2026-11-27",
+   "due": "2026-11-30",
+   "ransomware": false,
+   "published": "2026-11-30",
+   "cvss": 8.8,
+   "severity": "HIGH",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+  },
+  {
    "id": "CVE-2023-25914",
    "origin": "KEV",
    "product": "Danfoss AK-SM 800A Series",
@@ -285,6 +301,22 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
    "epss": 0.206
+  },
+  {
+   "id": "CVE-2026-120705",
+   "origin": "KEV",
+   "product": "OSGeo GeoServer",
+   "name": "OSGeo GeoServer XML Injection Vulnerability",
+   "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
+   "kevAdded": "2026-11-27",
+   "due": "2026-11-30",
+   "ransomware": false,
+   "published": "2026-11-30",
+   "cvss": 8.6,
+   "severity": "HIGH",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
   },
   {
    "id": "CVE-2025-41450",
@@ -387,38 +419,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
    "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-120705",
-   "origin": "KEV",
-   "product": "OSGeo GeoServer",
-   "name": "OSGeo GeoServer XML Injection Vulnerability",
-   "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
-   "kevAdded": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-  },
-  {
-   "id": "CVE-2026-129243",
-   "origin": "KEV",
-   "product": "OSGeo GeoServer",
-   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-   "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
-   "kevAdded": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
   },
   {
    "id": "CVE-2026-138223",
@@ -560,20 +560,6 @@
    "epss": 0.006
   },
   {
-   "id": "CVE-2026-136184",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "compose-farm 0.19.0 before 1.22.0 contains a cross-site WebSocket hijacking and cross-site request forgery vulnerability because its unauthenticated web UI performs no Origin validation. Malicious websites visited by users can open /ws/shell/{host} or /ws/exec sockets, or abuse unquoted service…",
-   "published": "2026-11-24",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / Passive",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136184",
-   "epss": 0.003
-  },
-  {
    "id": "CVE-2026-137706",
    "origin": "NVD",
    "product": "",
@@ -630,6 +616,20 @@
    "epss": 0.022
   },
   {
+   "id": "CVE-2026-137090",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "build-git-clone before 1.0.4 contains an OS command injection vulnerability in the clone() function that allows attackers to execute commands by supplying crafted repository URLs. Attackers can embed shell metacharacters such as ; or $() in the url argument, which is concatenated into a sh -c…",
+   "published": "2026-11-25",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137090",
+   "epss": 0.023
+  },
+  {
    "id": "CVE-2026-137182",
    "origin": "GHSA",
    "product": "go github.com/tinyauthapp/tinyauth",
@@ -658,18 +658,19 @@
    "ghsaId": "GHSA-7wwv-x6mc-pxqx"
   },
   {
-   "id": "CVE-2026-69178",
+   "id": "CVE-2026-77355",
    "origin": "GHSA",
-   "product": "composer tastyigniter/tastyigniter",
-   "name": "TastyIgniter mail template editor allows remote code execution via server-side template injection",
-   "desc": "TastyIgniter mail template editor allows remote code execution via server-side template injection",
-   "published": "2026-11-25",
-   "cvss": 9.1,
-   "severity": "CRITICAL",
+   "product": "npm isomorphic-git",
+   "name": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
+   "desc": "isomorphic-git: NTFS .git::$INDEX_ALLOCATION alias bypass writes into the active gitdir",
+   "published": "2026-11-30",
+   "cvss": 8.8,
+   "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-743w-g9pf-8p94",
-   "ghsaId": "GHSA-743w-g9pf-8p94"
+   "url": "https://github.com/advisories/GHSA-6fxm-h49m-4fg3",
+   "ghsaId": "GHSA-6fxm-h49m-4fg3",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-69217",
@@ -687,6 +688,21 @@
    "epss": 0.005
   },
   {
+   "id": "CVE-2026-86017",
+   "origin": "GHSA",
+   "product": "npm isomorphic-git",
+   "name": "isomorphic-git: Arbitrary File Write via Symlink",
+   "desc": "isomorphic-git: Arbitrary File Write via Symlink",
+   "published": "2026-11-30",
+   "cvss": 8,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-pvh8-4vwp-j58p",
+   "ghsaId": "GHSA-pvh8-4vwp-j58p",
+   "epss": 0.006
+  },
+  {
    "id": "CVE-2026-69181",
    "origin": "GHSA",
    "product": "composer tastyigniter/tastyigniter",
@@ -701,19 +717,19 @@
    "ghsaId": "GHSA-rj59-9f77-mvg5"
   },
   {
-   "id": "CVE-2026-65971",
+   "id": "CVE-2026-61832",
    "origin": "GHSA",
-   "product": "composer power-components/livewire-powergrid",
-   "name": "livewire-powergrid: SQL injection via sortDirection in naturalSort queries",
-   "desc": "livewire-powergrid: SQL injection via sortDirection in naturalSort queries",
-   "published": "2026-11-25",
-   "cvss": 7.6,
+   "product": "composer nukeviet/nukeviet",
+   "name": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
+   "desc": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
+   "published": "2026-11-30",
+   "cvss": 7.5,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-7fgc-3h6c-698r",
-   "ghsaId": "GHSA-7fgc-3h6c-698r",
-   "epss": 0.003
+   "url": "https://github.com/advisories/GHSA-9xfw-vx6g-wpmm",
+   "ghsaId": "GHSA-9xfw-vx6g-wpmm",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-69210",
@@ -731,33 +747,19 @@
    "epss": 0.006
   },
   {
-   "id": "CVE-2026-68539",
+   "id": "CVE-2026-77383",
    "origin": "GHSA",
-   "product": "rust fulgur",
-   "name": "fulgur allows Unbounded string-set value accumulation causes memory/CPU exhaustion (denial of service)",
-   "desc": "fulgur allows Unbounded string-set value accumulation causes memory/CPU exhaustion (denial of service)",
-   "published": "2026-11-25",
-   "cvss": 7.5,
+   "product": "npm mcp-ssh-manager",
+   "name": "mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
+   "desc": "mcp-ssh-manager: Command injection in database helpers (ssh_db_list / ssh_db_dump / ssh_db_import)",
+   "published": "2026-11-30",
+   "cvss": null,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-vw2v-g4x7-xcqg",
-   "ghsaId": "GHSA-vw2v-g4x7-xcqg",
+   "url": "https://github.com/advisories/GHSA-4jx9-2fwj-pg4j",
+   "ghsaId": "GHSA-4jx9-2fwj-pg4j",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-69177",
-   "origin": "GHSA",
-   "product": "composer tastyigniter/tastyigniter",
-   "name": "TastyIgniter allows stored XSS via file upload",
-   "desc": "TastyIgniter allows stored XSS via file upload",
-   "published": "2026-11-25",
-   "cvss": 6.8,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-mqg7-fw3f-mhp7",
-   "ghsaId": "GHSA-mqg7-fw3f-mhp7"
   }
  ]
 }
