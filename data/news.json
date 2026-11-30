@@ -1,7 +1,18 @@
 {
- "updated": "2026-11-30T17:00:55.390Z",
+ "updated": "2026-11-30T18:00:52.231Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-11-30",
+   "region": "CN",
+   "cat": "News",
+   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "desc": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly…",
+   "tags": [
+    "The Hacker News"
+   ],
+   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+  },
   {
    "date": "2026-11-30",
    "region": "CN",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-165"
-  },
-  {
-   "date": "2026-11-16",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Active Exploitation of Vulnerability in Apache HTTP Server's mod_http2",
-   "desc": "Attackers are exploiting a high-severity vulnerability in Apache HTTP Server’s mod_http2 module to achieve remote code execution. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164"
   }
  ]
 }
