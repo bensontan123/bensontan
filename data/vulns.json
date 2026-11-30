@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:00:52.231Z",
+ "updated": "2026-11-30T19:00:46.660Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -463,20 +463,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-123987",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation…",
-   "published": "2026-11-24",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123987",
-   "epss": 0.009
-  },
-  {
    "id": "CVE-2026-137498",
    "origin": "NVD",
    "product": "",
@@ -602,20 +588,6 @@
    "epss": 0.005
   },
   {
-   "id": "CVE-2026-138445",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Umami through 3.5.0 contains an sql injection vulnerability that allows share token holders or authenticated users to inject SQL by supplying a crafted prefix field in Reports API object filters. Attackers can send crafted filters to /api/reports/ endpoints, which getFilterQuery concatenates…",
-   "published": "2026-11-29",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445",
-   "epss": 0.006
-  },
-  {
    "id": "CVE-2026-138392",
    "origin": "NVD",
    "product": "",
@@ -630,19 +602,46 @@
    "epss": 0.018
   },
   {
-   "id": "CVE-2026-64670",
-   "origin": "GHSA",
-   "product": "npm @waline/client",
-   "name": "@waline/client vulnerable to stored XSS through unsanitized comment edit previews",
-   "desc": "@waline/client vulnerable to stored XSS through unsanitized comment edit previews",
+   "id": "CVE-2026-136136",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was identified in Netis WF2409E up to 20261026. Affected by this issue is some unknown functionality of the file /cgi-bin/skk_set.cgi of the component CGI Interface. The manipulation of the argument app/password/new_pwd_confirm/passwd_set/mode_name/wl_link leads to improper…",
    "published": "2026-11-25",
    "cvss": 9.3,
    "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136136",
+   "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-136549",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A security flaw has been discovered in Tenda RX3 16.03.13.11_multi. The impacted element is the function formSetSafeWanWebMan of the file /goform/SetRemoteWebCfg. The manipulation of the argument remoteIp results in command injection. The attack can be executed remotely. The exploit has been…",
+   "published": "2026-11-25",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136549",
+   "epss": 0.022
+  },
+  {
+   "id": "CVE-2026-137182",
+   "origin": "GHSA",
+   "product": "go github.com/tinyauthapp/tinyauth",
+   "name": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+   "desc": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+   "published": "2026-11-30",
+   "cvss": 9.1,
+   "severity": "CRITICAL",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-crj3-q72p-ggqm",
-   "ghsaId": "GHSA-crj3-q72p-ggqm",
-   "epss": 0.004
+   "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf",
+   "ghsaId": "GHSA-vx8c-f5hh-c8pf"
   },
   {
    "id": "CVE-2026-69179",
@@ -673,19 +672,19 @@
    "ghsaId": "GHSA-743w-g9pf-8p94"
   },
   {
-   "id": "CVE-2026-64855",
+   "id": "CVE-2026-69217",
    "origin": "GHSA",
-   "product": "pip soapbar",
-   "name": "soapbar: verify_envelope_bsp accepts an unauthenticated embedded certificate (signature forgery / authentication bypass)",
-   "desc": "soapbar: verify_envelope_bsp accepts an unauthenticated embedded certificate (signature forgery / authentication bypass)",
-   "published": "2026-11-24",
-   "cvss": 8.2,
+   "product": "maven org.http4s:http4s-ember-core_2.12",
+   "name": "http4s: Ember Server Accepts Duplicate Content-Length Headers",
+   "desc": "http4s: Ember Server Accepts Duplicate Content-Length Headers",
+   "published": "2026-11-30",
+   "cvss": 8.7,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-859w-52fx-hcm6",
-   "ghsaId": "GHSA-859w-52fx-hcm6",
-   "epss": 0.002
+   "url": "https://github.com/advisories/GHSA-p83c-4wj9-p6w9",
+   "ghsaId": "GHSA-p83c-4wj9-p6w9",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-69181",
@@ -717,6 +716,21 @@
    "epss": 0.003
   },
   {
+   "id": "CVE-2026-69210",
+   "origin": "GHSA",
+   "product": "maven org.http4s:http4s-core_2.12",
+   "name": "http4s WebSocket decoder accepts negative length, causing infinite decode loop",
+   "desc": "http4s WebSocket decoder accepts negative length, causing infinite decode loop",
+   "published": "2026-11-30",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-3j86-pj9g-jchr",
+   "ghsaId": "GHSA-3j86-pj9g-jchr",
+   "epss": 0.006
+  },
+  {
    "id": "CVE-2026-68539",
    "origin": "GHSA",
    "product": "rust fulgur",
@@ -744,21 +758,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-mqg7-fw3f-mhp7",
    "ghsaId": "GHSA-mqg7-fw3f-mhp7"
-  },
-  {
-   "id": "CVE-2026-65973",
-   "origin": "GHSA",
-   "product": "composer petebishwhip/laradocs",
-   "name": "laradocs  Command injection via unescaped Node.js binary path in KaTeX SSR",
-   "desc": "laradocs  Command injection via unescaped Node.js binary path in KaTeX SSR",
-   "published": "2026-11-25",
-   "cvss": 6.4,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-h746-qpxh-ph7g",
-   "ghsaId": "GHSA-h746-qpxh-ph7g",
-   "epss": 0.006
   }
  ]
 }

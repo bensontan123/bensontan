@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:00:52.231Z",
+ "updated": "2026-11-30T19:00:46.660Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -249,17 +249,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-123987 — advisory",
-     "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation…",
-     "tags": [
-      "published 2026-11-24",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123987"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-137498 — advisory",
      "desc": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution endpoint, reducing…",
      "tags": [
@@ -267,6 +256,17 @@
       "EPSS 1.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-119582 — advisory",
+     "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in ITG Bilgisayar Teknoloji Grubu Tic. Ltd. Şti. VSRM allows SQL Injection.\n\nThis issue affects vSRM: from v14.08.3 before v14.08.5.",
+     "tags": [
+      "published 2026-11-24",
+      "EPSS 0.6%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119582"
     }
    ]
   },
@@ -275,59 +275,62 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-69200 — node-opcua-client is vulnerable to prototype pollution via fieldsToJson()",
-     "desc": "node-opcua-client is vulnerable to prototype pollution via fieldsToJson()",
-     "tags": [
-      "npm node-opcua-client",
-      "published 2026-11-30",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-cv5q-7543-48q4"
-    },
-    {
-     "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-69181 — TastyIgniter permits Path Traversal in Media Upload",
-     "desc": "TastyIgniter permits Path Traversal in Media Upload",
+     "title": "CVE-2026-69217 — http4s: Ember Server Accepts Duplicate Content-Length Headers",
+     "desc": "http4s: Ember Server Accepts Duplicate Content-Length Headers",
      "tags": [
-      "composer tastyigniter/tastyigniter",
-      "published 2026-11-25"
+      "maven org.http4s:http4s-ember-core_2.12",
+      "published 2026-11-30",
+      "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-rj59-9f77-mvg5"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-69179 — TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager",
-     "desc": "TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager",
-     "tags": [
-      "composer tastyigniter/tastyigniter",
-      "published 2026-11-25"
-     ],
-     "link": "https://github.com/advisories/GHSA-7wwv-x6mc-pxqx"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-69178 — TastyIgniter mail template editor allows remote code execution via server-side template injection",
-     "desc": "TastyIgniter mail template editor allows remote code execution via server-side template injection",
-     "tags": [
-      "composer tastyigniter/tastyigniter",
-      "published 2026-11-25"
-     ],
-     "link": "https://github.com/advisories/GHSA-743w-g9pf-8p94"
+     "link": "https://github.com/advisories/GHSA-p83c-4wj9-p6w9"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-69177 — TastyIgniter allows stored XSS via file upload",
-     "desc": "TastyIgniter allows stored XSS via file upload",
+     "title": "CVE-2026-69212 — http4s: FollowRedirect exposes sensitive headers on same-authority HTTPS-to-HTTP redirects",
+     "desc": "http4s: FollowRedirect exposes sensitive headers on same-authority HTTPS-to-HTTP redirects",
      "tags": [
-      "composer tastyigniter/tastyigniter",
-      "published 2026-11-25"
+      "maven org.http4s:http4s-client_2.12",
+      "published 2026-11-30",
+      "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-mqg7-fw3f-mhp7"
+     "link": "https://github.com/advisories/GHSA-2rgg-r783-mrx4"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-69211 — http4s: Set-Cookie rendering does not escape attribute delimiters",
+     "desc": "http4s: Set-Cookie rendering does not escape attribute delimiters",
+     "tags": [
+      "maven org.http4s:http4s-core_2.12",
+      "published 2026-11-30",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-7qh7-rghh-698h"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-69210 — http4s WebSocket decoder accepts negative length, causing infinite decode loop",
+     "desc": "http4s WebSocket decoder accepts negative length, causing infinite decode loop",
+     "tags": [
+      "maven org.http4s:http4s-core_2.12",
+      "published 2026-11-30",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-3j86-pj9g-jchr"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-137182 — Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+     "desc": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+     "tags": [
+      "go github.com/tinyauthapp/tinyauth",
+      "published 2026-11-30"
+     ],
+     "link": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
     }
    ]
   },
@@ -353,6 +356,16 @@
       "2026-11-30"
      ],
      "link": "https://isc.sans.edu/diary/rss/33558"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+     "desc": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The…",
+     "tags": [
+      "2026-11-30"
+     ],
+     "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
     },
     {
      "cat": "The Hacker News",
@@ -383,16 +396,6 @@
       "2026-11-30"
      ],
      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-     "desc": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
     }
    ]
   }
