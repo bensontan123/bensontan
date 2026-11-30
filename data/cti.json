@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:00:48.502Z",
+ "updated": "2026-11-30T22:00:45.725Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -275,68 +275,78 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-135388 — Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+     "desc": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+     "tags": [
+      "go github.com/pion/dtls/v3",
+      "published 2026-11-30",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
+    },
+    {
+     "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-134024 — TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget",
-     "desc": "TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget",
+     "title": "GHSA-r73q-gwx2-fpxm — Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js read sandbox",
+     "desc": "Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js read sandbox",
      "tags": [
-      "composer tastyigniter/core",
-      "published 2026-11-30",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-rfq9-vxwf-vmg8"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-134023 — TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)",
-     "desc": "TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)",
-     "tags": [
-      "composer tastyigniter/ti-ext-user",
-      "published 2026-11-30",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-46f8-hgf3-9p6m"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-134022 — TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel",
-     "desc": "TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel",
-     "tags": [
-      "composer tastyigniter/ti-ext-user",
-      "published 2026-11-30",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-w5x6-r6v9-m8mg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-134021 — TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery",
-     "desc": "TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery",
-     "tags": [
-      "composer tastyigniter/ti-ext-payregister",
-      "published 2026-11-30",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-whc7-2g23-hfwj"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-137184 — PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
-     "desc": "PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
-     "tags": [
-      "npm @imrrd/powershell-mcp",
+      "go github.com/gohugoio/hugo",
       "published 2026-11-30"
      ],
-     "link": "https://github.com/advisories/GHSA-mf4q-589h-8gwx"
+     "link": "https://github.com/advisories/GHSA-r73q-gwx2-fpxm"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-134019 — PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+     "desc": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+     "tags": [
+      "pip tables",
+      "published 2026-11-30",
+      "EPSS 0.9%"
+     ],
+     "link": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-94599 — NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter",
+     "desc": "NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter",
+     "tags": [
+      "composer nukeviet/nukeviet",
+      "published 2026-11-30",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-3q6c-wfxw-7hj6"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-94598 — NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
+     "desc": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
+     "tags": [
+      "composer nukeviet/nukeviet",
+      "published 2026-11-30",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-p7cw-whjw-crcm"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number…",
+     "tags": [
+      "2026-11-30"
+     ],
+     "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
@@ -386,16 +396,6 @@
       "2026-11-30"
      ],
      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-     "desc": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
     }
    ]
   }

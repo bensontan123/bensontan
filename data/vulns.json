@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:00:48.502Z",
+ "updated": "2026-11-30T22:00:45.725Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -518,6 +518,21 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137903"
   },
   {
+   "id": "CVE-2026-134019",
+   "origin": "GHSA",
+   "product": "pip tables",
+   "name": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+   "desc": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+   "published": "2026-11-30",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc",
+   "ghsaId": "GHSA-3r7g-mq96-7hhc",
+   "epss": 0.009
+  },
+  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -544,20 +559,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706",
    "epss": 0.005
-  },
-  {
-   "id": "CVE-2026-138392",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was found in Tenda CP3 Pro 27.5.52.101. This affects the function CNetApp::OnConfigNetwork of the file /bin/Kylin. The manipulation results in command injection. The attack may be launched remotely.",
-   "published": "2026-11-30",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138392",
-   "epss": 0.018
   },
   {
    "id": "CVE-2026-136549",
@@ -630,47 +631,62 @@
    "epss": 0.007
   },
   {
-   "id": "CVE-2026-94565",
+   "id": "CVE-2026-137550",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Frappe Framework before 15.122.0 and 16.x before 16.50.0 contains a missing authorization vulnerability in Document.update() that fails to validate whether the caller is permitted to submit or modify the target document. Attackers can invoke document update operations to submit or alter documents…",
+   "published": "2026-11-26",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137550",
+   "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-94567",
    "origin": "GHSA",
    "product": "composer nukeviet/nukeviet",
-   "name": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
-   "desc": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+   "name": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
+   "desc": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
    "published": "2026-11-30",
    "cvss": 9.3,
    "severity": "CRITICAL",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm",
-   "ghsaId": "GHSA-662q-v5rm-78gm",
-   "epss": 0.008
+   "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp",
+   "ghsaId": "GHSA-cp55-wmv6-wxpp",
+   "epss": 0.009
   },
   {
-   "id": "CVE-2026-137189",
+   "id": "CVE-2026-135388",
    "origin": "GHSA",
-   "product": "pip jupyter-mcp-server",
-   "name": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
-   "desc": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
+   "product": "go github.com/pion/dtls/v3",
+   "name": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+   "desc": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
    "published": "2026-11-30",
-   "cvss": null,
+   "cvss": 9.1,
    "severity": "CRITICAL",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9",
-   "ghsaId": "GHSA-f8rf-rcrx-h6r9"
+   "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf",
+   "ghsaId": "GHSA-7c2r-jhm9-43vf",
+   "epss": 0.003
   },
   {
-   "id": "CVE-2026-94564",
+   "id": "CVE-2026-94598",
    "origin": "GHSA",
    "product": "composer nukeviet/nukeviet",
-   "name": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass",
-   "desc": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass",
+   "name": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
+   "desc": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
    "published": "2026-11-30",
    "cvss": 8.2,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-7pv3-g7fw-7xhq",
-   "ghsaId": "GHSA-7pv3-g7fw-7xhq",
+   "url": "https://github.com/advisories/GHSA-p7cw-whjw-crcm",
+   "ghsaId": "GHSA-p7cw-whjw-crcm",
    "epss": 0.006
   },
   {
@@ -686,6 +702,21 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx",
    "ghsaId": "GHSA-mf4q-589h-8gwx"
+  },
+  {
+   "id": "CVE-2026-94597",
+   "origin": "GHSA",
+   "product": "composer nukeviet/nukeviet",
+   "name": "NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)",
+   "desc": "NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)",
+   "published": "2026-11-30",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-2cvj-x8hg-6wcq",
+   "ghsaId": "GHSA-2cvj-x8hg-6wcq",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-134021",
@@ -716,36 +747,6 @@
    "url": "https://github.com/advisories/GHSA-46f8-hgf3-9p6m",
    "ghsaId": "GHSA-46f8-hgf3-9p6m",
    "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-94562",
-   "origin": "GHSA",
-   "product": "composer nukeviet/nukeviet",
-   "name": "NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module",
-   "desc": "NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module",
-   "published": "2026-11-30",
-   "cvss": 7.2,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-hjxg-4v29-j33c",
-   "ghsaId": "GHSA-hjxg-4v29-j33c",
-   "epss": 0.01
-  },
-  {
-   "id": "CVE-2026-94561",
-   "origin": "GHSA",
-   "product": "composer nukeviet/nukeviet",
-   "name": "NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix",
-   "desc": "NukeViet: Pre-authentication SSRF via incomplete X-Forwarded-Host fix",
-   "published": "2026-11-30",
-   "cvss": 7.2,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-8xch-674f-grqr",
-   "ghsaId": "GHSA-8xch-674f-grqr",
-   "epss": 0.006
   },
   {
    "id": "CVE-2026-134024",

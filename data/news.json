@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:00:52.231Z",
+ "updated": "2026-11-30T22:00:45.725Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -23,17 +23,6 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
-  },
-  {
-   "date": "2026-11-30",
-   "region": "JP",
-   "cat": "News",
-   "title": "Japan’s JERA power company says it was hacked",
-   "desc": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/japan-jera-cyberattack-energy"
   },
   {
    "date": "2026-11-29",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-165"
+  },
+  {
+   "date": "2026-11-16",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Active Exploitation of Vulnerability in Apache HTTP Server's mod_http2",
+   "desc": "Attackers are exploiting a high-severity vulnerability in Apache HTTP Server’s mod_http2 module to achieve remote code execution. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164"
   }
  ]
 }
