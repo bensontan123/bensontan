@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:00:47.897Z",
+ "updated": "2026-11-30T17:00:55.390Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -56,17 +56,6 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
-  },
-  {
-   "date": "2026-11-27",
-   "region": "JP",
-   "cat": "News",
-   "title": "Japan’s education ministry discloses breach of government procurement system",
-   "desc": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/japan-education-ministry-cyberattack"
   },
   {
    "date": "2026-11-26",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-165"
+  },
+  {
+   "date": "2026-11-16",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Active Exploitation of Vulnerability in Apache HTTP Server's mod_http2",
+   "desc": "Attackers are exploiting a high-severity vulnerability in Apache HTTP Server’s mod_http2 module to achieve remote code execution. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164"
   }
  ]
 }
