@@ -1,7 +1,18 @@
 {
- "updated": "2026-11-29T16:00:45.166Z",
+ "updated": "2026-11-30T13:00:49.129Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-11-30",
+   "region": "CN",
+   "cat": "News",
+   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "desc": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its…",
+   "tags": [
+    "The Hacker News"
+   ],
+   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+  },
   {
    "date": "2026-11-29",
    "region": "JP",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-165"
-  },
-  {
-   "date": "2026-11-16",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Active Exploitation of Vulnerability in Apache HTTP Server's mod_http2",
-   "desc": "Attackers are exploiting a high-severity vulnerability in Apache HTTP Server’s mod_http2 module to achieve remote code execution. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164"
   }
  ]
 }

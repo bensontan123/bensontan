@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:00:52.672Z",
+ "updated": "2026-11-30T13:00:49.129Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -345,6 +345,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+     "desc": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its…",
+     "tags": [
+      "2026-11-30"
+     ],
+     "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
      "desc": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local…",
      "tags": [
@@ -375,22 +385,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Com group leader gets 14.5 years for blackmailing young girls",
-     "desc": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls.",
+     "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+     "desc": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.",
      "tags": [
       "2026-11-30"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "RuneScape dev discloses breach, warns players to change passwords",
-     "desc": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems.",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
     }
    ]
   }
