@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:00:49.785Z",
+ "updated": "2026-11-30T15:40:16.608Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -602,20 +602,6 @@
    "epss": 0.003
   },
   {
-   "id": "CVE-2026-137544",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "LaraDashboard before 1.5.0 contains a path traversal vulnerability in module.json providers and composer.json psr-4 namespace parsing that derives destination folder names without excluding traversal characters. Attackers with module.create permission can upload a crafted module ZIP to write PHP…",
-   "published": "2026-11-26",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137544",
-   "epss": 0.015
-  },
-  {
    "id": "CVE-2026-137706",
    "origin": "NVD",
    "product": "",
@@ -628,6 +614,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706",
    "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-138445",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Umami through 3.5.0 contains an sql injection vulnerability that allows share token holders or authenticated users to inject SQL by supplying a crafted prefix field in Reports API object filters. Attackers can send crafted filters to /api/reports/ endpoints, which getFilterQuery concatenates…",
+   "published": "2026-11-29",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-64670",
