@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:00:45.725Z",
+ "updated": "2026-11-30T23:00:45.760Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "MEDIUM",
      "title": "CVE-2026-125160 — TYPO3 CMS Information Disclosure Vulnerability",
      "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected…",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
      "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
      "tags": [
@@ -348,6 +348,16 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     },
     {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+     "desc": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber…",
+     "tags": [
+      "2026-11-30"
+     ],
+     "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
@@ -386,16 +396,6 @@
       "2026-11-30"
      ],
      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-     "desc": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
     }
    ]
   }
