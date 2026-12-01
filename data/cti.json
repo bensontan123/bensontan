@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:00:48.365Z",
+ "updated": "2026-12-01T18:00:55.064Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -218,57 +218,57 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-134624 — advisory",
-     "desc": "N-able MailAssure (SpamExperts) before 20261121.1943 does not restrict the destination of the LDAP synchronisation connection check performed when a relay is configured. An authenticated API user can cause the server to connect to arbitrary internal hosts and ports, determine which are reachable…",
+     "title": "CVE-2026-138223 — advisory",
+     "desc": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a…",
      "tags": [
-      "published 2026-11-22",
-      "EPSS 1.9%"
+      "published 2026-11-29",
+      "EPSS 1.2%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-134815 — advisory",
-     "desc": "simple-git before 4.1.0 contains an argument injection vulnerability that allows attackers to bypass the allowUnsafePack guard by supplying the --exec option to non-push git operations. Attackers who influence arguments passed to listRemote() or raw() can inject --exec for ls-remote, archive…",
+     "title": "CVE-2026-138286 — advisory",
+     "desc": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is…",
      "tags": [
-      "published 2026-11-22",
-      "EPSS 1.1%"
+      "published 2026-11-29",
+      "EPSS 1.7%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134815"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-135211 — advisory",
-     "desc": "BISHENG before 3.0.0 contains a missing authentication vulnerability in the /api/v2/workflow/invoke and /api/v2/workflow/stop routes that allows unauthenticated attackers to run workflows as the administrator. Attackers knowing a workflow UUID can supply an override replacing a Code node's code…",
-     "tags": [
-      "published 2026-11-23",
-      "EPSS 1.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135211"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-137547 — advisory",
-     "desc": "Coder before 2.29.27, 2.30.0 before 2.34.19, 2.35.0 before 2.37.11, 2.38.0 before 2.38.7, and 2.39.0 before 2.39.1 returns database connection errors containing a temporary AWS IAM database password in API key middleware responses. During database connection failures, unauthenticated attackers can…",
+     "title": "CVE-2026-137498 — advisory",
+     "desc": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution endpoint, reducing…",
      "tags": [
       "published 2026-11-26",
-      "EPSS 0.5%"
+      "EPSS 1.1%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137547"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-127071 — advisory",
-     "desc": "The affected products contain a use-after-free vulnerability in the WebSocket handling of the web server component. An unauthenticated remote attacker can send specially crafted WebSocket frames to trigger access to a previously released connection object. Successful exploitation may result in…",
+     "title": "CVE-2026-140094 — advisory",
+     "desc": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default…",
      "tags": [
-      "published 2026-11-30",
+      "published 2026-12-01",
+      "EPSS 0.3%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-119582 — advisory",
+     "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in ITG Bilgisayar Teknoloji Grubu Tic. Ltd. Şti. VSRM allows SQL Injection.\n\nThis issue affects vSRM: from v14.08.3 before v14.08.5.",
+     "tags": [
+      "published 2026-11-24",
       "EPSS 0.6%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127071"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119582"
     }
    ]
   },
@@ -277,62 +277,62 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-137199 — cross-spawn: Command injection on Windows when spawning batch files",
-     "desc": "cross-spawn: Command injection on Windows when spawning batch files",
-     "tags": [
-      "npm cross-spawn",
-      "published 2026-12-01",
-      "EPSS 1.0%"
-     ],
-     "link": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
-    },
-    {
-     "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-137200 — Socket.IO: Engine.IO DoS via unhandled upgrade error",
-     "desc": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+     "title": "CVE-2026-140008 — minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+     "desc": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
      "tags": [
-      "npm engine.io",
-      "published 2026-12-01",
-      "EPSS 0.9%"
-     ],
-     "link": "https://github.com/advisories/GHSA-v775-f652-7rv6"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-137181 — OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
-     "desc": "OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
-     "tags": [
-      "go github.com/openfga/openfga",
+      "npm minimatch",
       "published 2026-12-01",
       "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-637h-v79h-mvqf"
+     "link": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-139995 — React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
-     "desc": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
+     "title": "CVE-2026-140010 — HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
+     "desc": "HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
      "tags": [
-      "npm react-router",
+      "npm html-minifier-next",
+      "published 2026-12-01",
+      "EPSS 0.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-9wmg-23wv-h297"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-85393 — node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
+     "desc": "node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
+     "tags": [
+      "npm node-forge",
+      "published 2026-12-01",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-2g46-22mc-6gwp"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-f858-585q-v7xp — FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec",
+     "desc": "FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec",
+     "tags": [
+      "pip flexviz",
       "published 2026-12-01"
      ],
-     "link": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f"
+     "link": "https://github.com/advisories/GHSA-f858-585q-v7xp"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-139996 — React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
-     "desc": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+     "title": "CVE-2026-63194 — Bahmni-Core: Path traversal enables arbitrary file write via admin CSV import",
+     "desc": "Bahmni-Core: Path traversal enables arbitrary file write via admin CSV import",
      "tags": [
-      "npm react-router",
+      "maven org.bahmni.module:bahmnicore-omod",
       "published 2026-12-01",
-      "EPSS 0.8%"
+      "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj"
+     "link": "https://github.com/advisories/GHSA-pmw7-2mfv-4592"
     }
    ]
   },
