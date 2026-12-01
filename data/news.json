@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-01T04:00:43.434Z",
+ "updated": "2026-12-01T05:00:47.489Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-01",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+  },
   {
    "date": "2026-12-01",
    "region": "HK",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164"
-  },
-  {
-   "date": "2026-11-11",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }

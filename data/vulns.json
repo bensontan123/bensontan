@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:00:47.406Z",
+ "updated": "2026-12-01T05:00:47.489Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -544,19 +544,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122"
   },
   {
-   "id": "CVE-2026-115422",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit…",
-   "published": "2026-11-30",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422"
-  },
-  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -625,6 +612,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137567",
    "epss": 0.008
+  },
+  {
+   "id": "CVE-2026-137499",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over password-less global Builder accounts via unverified-email OIDC/SSO account linking. Attackers can assert a victim's email with email_verified=false at a trusted IdP…",
+   "published": "2026-11-26",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499",
+   "epss": 0.012
   },
   {
    "id": "CVE-2026-137199",
