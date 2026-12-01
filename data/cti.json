@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:00:54.933Z",
+ "updated": "2026-12-01T09:00:49.113Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -335,12 +335,32 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+     "desc": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â whether in the form of identification of vulnerabilities in the Linux…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33562"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
      "desc": "",
      "tags": [
       "2026-12-01"
      ],
      "link": "https://isc.sans.edu/diary/rss/33560"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+     "desc": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
     },
     {
      "cat": "The Hacker News",
@@ -371,26 +391,6 @@
       "2026-12-01"
      ],
      "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
-     "tags": [
-      "2026-12-01"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-     "desc": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two…",
-     "tags": [
-      "2026-12-01"
-     ],
-     "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
     }
    ]
   }
