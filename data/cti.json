@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:00:48.982Z",
+ "updated": "2026-12-01T01:00:58.079Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -275,61 +275,62 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-137187 — @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
+     "desc": "@zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
+     "tags": [
+      "npm @zereight/mcp-gitlab",
+      "published 2026-12-01"
+     ],
+     "link": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-114499 — codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+     "desc": "codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+     "tags": [
+      "npm codebase-memory-mcp",
+      "published 2026-12-01",
+      "EPSS 0.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-114497 — codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
+     "desc": "codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
+     "tags": [
+      "npm codebase-memory-mcp",
+      "published 2026-12-01",
+      "EPSS 0.1%"
+     ],
+     "link": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-114496 — codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
+     "desc": "codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
+     "tags": [
+      "npm codebase-memory-mcp",
+      "published 2026-12-01",
+      "EPSS 0.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23"
+    },
+    {
+     "cat": "GHSA",
      "sev": "HIGH",
-     "title": "GHSA-hrpp-p4fc-wwf8 — Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation",
-     "desc": "Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation",
+     "title": "CVE-2026-114495 — codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
+     "desc": "codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
      "tags": [
-      "go github.com/traefik/traefik/v2",
-      "published 2026-11-30"
+      "npm codebase-memory-mcp",
+      "published 2026-12-01",
+      "EPSS 0.2%"
      ],
-     "link": "https://github.com/advisories/GHSA-hrpp-p4fc-wwf8"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-135388 — Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
-     "desc": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
-     "tags": [
-      "go github.com/pion/dtls/v3",
-      "published 2026-11-30",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-r73q-gwx2-fpxm — Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js read sandbox",
-     "desc": "Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js read sandbox",
-     "tags": [
-      "go github.com/gohugoio/hugo",
-      "published 2026-11-30"
-     ],
-     "link": "https://github.com/advisories/GHSA-r73q-gwx2-fpxm"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-134019 — PyTables: Remote code execution via auto-unpickled HDF5 attributes",
-     "desc": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
-     "tags": [
-      "pip tables",
-      "published 2026-11-30",
-      "EPSS 0.9%"
-     ],
-     "link": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-94599 — NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter",
-     "desc": "NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter",
-     "tags": [
-      "composer nukeviet/nukeviet",
-      "published 2026-11-30",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-3q6c-wfxw-7hj6"
+     "link": "https://github.com/advisories/GHSA-8xwq-xv2x-853r"
     }
    ]
   },
