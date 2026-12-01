@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:00:47.406Z",
+ "updated": "2026-12-01T04:00:43.434Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -333,14 +333,14 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
-     "desc": "",
+     "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+     "desc": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two…",
      "tags": [
       "2026-12-01"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33560"
+     "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
     },
     {
      "cat": "CISA",
@@ -363,26 +363,6 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
     },
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-     "desc": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33556"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-     "desc": "",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33558"
-    },
-    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
@@ -391,6 +371,26 @@
       "2026-11-30"
      ],
      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+     "desc": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly…",
+     "tags": [
+      "2026-11-30"
+     ],
+     "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+     "desc": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized…",
+     "tags": [
+      "2026-11-30"
+     ],
+     "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
     }
    ]
   }

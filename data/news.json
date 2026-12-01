@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:00:47.406Z",
+ "updated": "2026-12-01T04:00:43.434Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -212,17 +212,6 @@
    "link": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html"
   },
   {
-   "date": "2026-11-23",
-   "region": "IN",
-   "cat": "News",
-   "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-   "desc": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country. This…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html"
-  },
-  {
    "date": "2026-11-19",
    "region": "SG",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164"
+  },
+  {
+   "date": "2026-11-11",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }
