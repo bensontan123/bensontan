@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:59:11.420Z",
+ "updated": "2026-12-01T10:00:50.065Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -557,6 +557,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997"
   },
   {
+   "id": "CVE-2026-129107",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "An unauthenticated remote attacker can obtain hard-coded credentials from exported device data and leverage them to gain administrative access to the affected device.",
+   "published": "2026-12-01",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129107"
+  },
+  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -611,20 +624,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137567",
    "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-137499",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over password-less global Builder accounts via unverified-email OIDC/SSO account linking. Attackers can assert a victim's email with email_verified=false at a trusted IdP…",
-   "published": "2026-11-26",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499",
-   "epss": 0.012
   },
   {
    "id": "CVE-2026-137199",
