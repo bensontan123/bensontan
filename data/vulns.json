@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:00:44.005Z",
+ "updated": "2026-12-01T06:59:11.420Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -544,6 +544,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122"
   },
   {
+   "id": "CVE-2026-124997",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0. The `handle_notification()` function in the Password sync action resolves the target user exclusively by login string via `get_user_by('login'…",
+   "published": "2026-12-01",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997"
+  },
+  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -612,20 +625,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499",
    "epss": 0.012
-  },
-  {
-   "id": "CVE-2026-137536",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO logins solely by the provider-asserted email without checking email_verified or binding the SSO subject. Unauthenticated attackers can submit a trusted-issuer…",
-   "published": "2026-11-26",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536",
-   "epss": 0.007
   },
   {
    "id": "CVE-2026-137199",

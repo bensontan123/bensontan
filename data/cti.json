@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:00:44.005Z",
+ "updated": "2026-12-01T06:59:11.420Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -345,6 +345,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+     "desc": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
      "tags": [
@@ -381,16 +391,6 @@
       "2026-11-30"
      ],
      "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-     "desc": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33556"
     }
    ]
   }
