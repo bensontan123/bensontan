@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:00:50.656Z",
+ "updated": "2026-12-01T20:00:45.310Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,62 +277,62 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-140014 — cookie: Private cookie nonces can repeat in processes that fork",
-     "desc": "cookie: Private cookie nonces can repeat in processes that fork",
+     "sev": "HIGH",
+     "title": "CVE-2026-140252 — node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+     "desc": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
      "tags": [
-      "rust cookie",
-      "published 2026-12-01",
-      "EPSS 0.4%"
+      "npm tar",
+      "published 2026-12-01"
      ],
-     "link": "https://github.com/advisories/GHSA-8wcq-xq25-7fhm"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-140099 — Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
-     "desc": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
-     "tags": [
-      "npm node-forge",
-      "published 2026-12-01",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-w73w-hhm4-q25p"
+     "link": "https://github.com/advisories/GHSA-25mm-r35j-6hgm"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-140102 — http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST…",
-     "desc": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
+     "title": "CVE-2026-140015 — websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+     "desc": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
      "tags": [
-      "npm http-proxy-middleware",
+      "rubygems websocket-driver",
       "published 2026-12-01",
-      "EPSS 1.0%"
+      "EPSS 0.8%"
      ],
-     "link": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg"
+     "link": "https://github.com/advisories/GHSA-7c6x-34q5-4g2j"
     },
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-955h-xwp6-26x3 — SiYuan Publish service exposes block memos to Readers",
-     "desc": "SiYuan Publish service exposes block memos to Readers",
+     "sev": "HIGH",
+     "title": "CVE-2026-140001 — websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+     "desc": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
      "tags": [
-      "go github.com/siyuan-note/siyuan/kernel",
-      "published 2026-12-01"
+      "npm websocket-driver",
+      "published 2026-12-01",
+      "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-955h-xwp6-26x3"
+     "link": "https://github.com/advisories/GHSA-7487-9gcw-9w8w"
     },
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-140012 — Terser: Input sourcemap sourcesContent leaks, revealing input source code",
-     "desc": "Terser: Input sourcemap sourcesContent leaks, revealing input source code",
+     "sev": "HIGH",
+     "title": "CVE-2026-140002 — websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+     "desc": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
      "tags": [
-      "npm terser",
+      "npm websocket-driver",
       "published 2026-12-01",
-      "EPSS 0.4%"
+      "EPSS 0.6%"
      ],
-     "link": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44"
+     "link": "https://github.com/advisories/GHSA-v674-7268-hvqh"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-140095 — python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
+     "desc": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
+     "tags": [
+      "pip semver",
+      "published 2026-12-01",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4"
     }
    ]
   },
