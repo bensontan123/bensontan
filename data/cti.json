@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:00:48.459Z",
+ "updated": "2026-12-01T22:00:55.923Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,62 +277,62 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140252 — node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
-     "desc": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+     "sev": "LOW",
+     "title": "CVE-2026-123746 — Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
+     "desc": "Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
      "tags": [
-      "npm tar",
+      "composer symfony/security-http",
+      "published 2026-12-01",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-8f57-m8wj-x65w"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-141530 — Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains can display identically",
+     "desc": "Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains can display identically",
+     "tags": [
+      "rubygems addressable",
       "published 2026-12-01"
      ],
-     "link": "https://github.com/advisories/GHSA-25mm-r35j-6hgm"
+     "link": "https://github.com/advisories/GHSA-fccw-gx6q-mh6c"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140015 — websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-     "desc": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+     "sev": "LOW",
+     "title": "CVE-2026-121949 — Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass",
+     "desc": "Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass",
      "tags": [
-      "rubygems websocket-driver",
+      "composer symfony/html-sanitizer",
       "published 2026-12-01",
-      "EPSS 0.8%"
+      "EPSS 0.2%"
      ],
-     "link": "https://github.com/advisories/GHSA-7c6x-34q5-4g2j"
+     "link": "https://github.com/advisories/GHSA-q8jq-xrf4-v5j8"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140001 — websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
-     "desc": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+     "sev": "LOW",
+     "title": "CVE-2026-118517 — Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for…",
+     "desc": "Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066",
      "tags": [
-      "npm websocket-driver",
+      "composer symfony/html-sanitizer",
       "published 2026-12-01",
-      "EPSS 0.5%"
+      "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-7487-9gcw-9w8w"
+     "link": "https://github.com/advisories/GHSA-c76g-9c4c-gxrw"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140002 — websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-     "desc": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-121373 — Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for…",
+     "desc": "Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761",
      "tags": [
-      "npm websocket-driver",
+      "composer symfony/html-sanitizer",
       "published 2026-12-01",
-      "EPSS 0.6%"
+      "EPSS 0.9%"
      ],
-     "link": "https://github.com/advisories/GHSA-v674-7268-hvqh"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140095 — python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
-     "desc": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
-     "tags": [
-      "pip semver",
-      "published 2026-12-01",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4"
+     "link": "https://github.com/advisories/GHSA-wm2w-4mgj-vw33"
     }
    ]
   },
