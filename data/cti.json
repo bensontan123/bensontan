@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:59:11.420Z",
+ "updated": "2026-12-01T08:00:54.933Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -345,6 +345,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+     "desc": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+     "desc": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
      "desc": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history…",
      "tags": [
@@ -371,26 +391,6 @@
       "2026-12-01"
      ],
      "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-     "desc": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
     }
    ]
   }
