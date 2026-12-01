@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:00:46.326Z",
+ "updated": "2026-12-01T03:00:47.406Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -463,6 +463,19 @@
    "epss": 0.011
   },
   {
+   "id": "CVE-2026-140094",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default…",
+   "published": "2026-12-01",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
+  },
+  {
    "id": "CVE-2026-119582",
    "origin": "NVD",
    "product": "",
@@ -614,18 +627,18 @@
    "epss": 0.008
   },
   {
-   "id": "CVE-2026-137499",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over password-less global Builder accounts via unverified-email OIDC/SSO account linking. Attackers can assert a victim's email with email_verified=false at a trusted IdP…",
-   "published": "2026-11-26",
-   "cvss": 9.3,
+   "id": "CVE-2026-137199",
+   "origin": "GHSA",
+   "product": "npm cross-spawn",
+   "name": "cross-spawn: Command injection on Windows when spawning batch files",
+   "desc": "cross-spawn: Command injection on Windows when spawning batch files",
+   "published": "2026-12-01",
+   "cvss": null,
    "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499",
-   "epss": 0.012
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+   "ghsaId": "GHSA-ghv9-86vm-4v8m"
   },
   {
    "id": "CVE-2026-137191",
@@ -642,33 +655,46 @@
    "ghsaId": "GHSA-5qr3-w62x-jmwx"
   },
   {
-   "id": "CVE-2026-114495",
+   "id": "CVE-2026-137200",
    "origin": "GHSA",
-   "product": "npm codebase-memory-mcp",
-   "name": "codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
-   "desc": "codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
-   "published": "2026-12-01",
-   "cvss": 7.8,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-8xwq-xv2x-853r",
-   "ghsaId": "GHSA-8xwq-xv2x-853r",
-   "epss": 0.002
-  },
-  {
-   "id": "GHSA-8r27-mm5g-38ww",
-   "origin": "GHSA",
-   "product": "go github.com/blakesmith/ar",
-   "name": "blakesmith/ar: Denial of service through negative archive-member size",
-   "desc": "blakesmith/ar: Denial of service through negative archive-member size",
+   "product": "npm engine.io",
+   "name": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+   "desc": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
    "published": "2026-12-01",
    "cvss": 7.5,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-8r27-mm5g-38ww",
-   "ghsaId": "GHSA-8r27-mm5g-38ww"
+   "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
+   "ghsaId": "GHSA-v775-f652-7rv6"
+  },
+  {
+   "id": "CVE-2026-139995",
+   "origin": "GHSA",
+   "product": "npm react-router",
+   "name": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
+   "desc": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
+   "published": "2026-12-01",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+   "ghsaId": "GHSA-2rq8-3rm6-2w8f"
+  },
+  {
+   "id": "CVE-2026-139996",
+   "origin": "GHSA",
+   "product": "npm react-router",
+   "name": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+   "desc": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+   "published": "2026-12-01",
+   "cvss": 7.4,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
+   "ghsaId": "GHSA-qhgm-jj2j-75wj"
   },
   {
    "id": "CVE-2026-137190",
@@ -685,32 +711,18 @@
    "ghsaId": "GHSA-p79r-mf8q-r78h"
   },
   {
-   "id": "GHSA-q8r2-h7c5-29vp",
+   "id": "CVE-2026-137181",
    "origin": "GHSA",
-   "product": "go github.com/google/go-eventlog",
-   "name": "Go Event Log: Denial of service through unknown event types",
-   "desc": "Go Event Log: Denial of service through unknown event types",
+   "product": "go github.com/openfga/openfga",
+   "name": "OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
+   "desc": "OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
    "published": "2026-12-01",
    "cvss": null,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-q8r2-h7c5-29vp",
-   "ghsaId": "GHSA-q8r2-h7c5-29vp"
-  },
-  {
-   "id": "CVE-2026-137188",
-   "origin": "GHSA",
-   "product": "npm @pinepaper.studio/mcp-server",
-   "name": "PinePaper MCP: Server-side request forgery in URL fetching",
-   "desc": "PinePaper MCP: Server-side request forgery in URL fetching",
-   "published": "2026-12-01",
-   "cvss": 6.1,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
-   "ghsaId": "GHSA-r32g-3hfv-h4jj"
+   "url": "https://github.com/advisories/GHSA-637h-v79h-mvqf",
+   "ghsaId": "GHSA-637h-v79h-mvqf"
   },
   {
    "id": "GHSA-cx3c-rmcx-ff35",
@@ -727,34 +739,18 @@
    "ghsaId": "GHSA-cx3c-rmcx-ff35"
   },
   {
-   "id": "CVE-2026-114499",
+   "id": "CVE-2026-139994",
    "origin": "GHSA",
-   "product": "npm codebase-memory-mcp",
-   "name": "codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
-   "desc": "codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+   "product": "npm react-router",
+   "name": "React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
+   "desc": "React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
    "published": "2026-12-01",
-   "cvss": 5.5,
+   "cvss": 4.7,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
-   "ghsaId": "GHSA-cjhf-76h2-4hwg",
-   "epss": 0.002
-  },
-  {
-   "id": "CVE-2026-114497",
-   "origin": "GHSA",
-   "product": "npm codebase-memory-mcp",
-   "name": "codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
-   "desc": "codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
-   "published": "2026-12-01",
-   "cvss": 5.5,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
-   "ghsaId": "GHSA-r2qv-x3rg-p49m",
-   "epss": 0.001
+   "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
+   "ghsaId": "GHSA-mjj8-rxh9-q8f5"
   }
  ]
 }

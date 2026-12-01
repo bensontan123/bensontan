@@ -1,7 +1,51 @@
 {
- "updated": "2026-11-30T22:00:45.725Z",
+ "updated": "2026-12-01T03:00:47.406Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-01",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Debian Linux Kernel Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Debian Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger remote code execution, denial of service condition, elevation of privilege and sensitive information…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/debian-linux-kernel-multiple-vulnerabilities_20261201"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "RedHat Linux Kernel Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Red Hat Enterprise Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/redhat-linux-kernel-multiple-vulnerabilities_20261201"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "SUSE Linux Kernel Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in SUSE Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass and remote code…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/suse-linux-kernel-multiple-vulnerabilities_20261201"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Ubuntu Linux Kernel Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Ubuntu Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/ubuntu-linux-kernel-multiple-vulnerabilities_20261201"
+  },
   {
    "date": "2026-11-30",
    "region": "CN",
@@ -146,39 +190,6 @@
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-168"
   },
   {
-   "date": "2026-11-25",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Mozilla Products Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in Mozilla Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/mozilla-products-multiple-vulnerabilities_20261125"
-  },
-  {
-   "date": "2026-11-25",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "VMWare Products Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in VMware products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261125"
-  },
-  {
-   "date": "2026-11-24",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Google Chrome Remote Code Execution Vulnerability",
-   "desc": "A vulnerability was identified in Google Chrome. A remote attacker could exploit this vulnerability to trigger remote code execution on the targeted system. Impact Remote Code Execution System / Technologies affected Google Chrome prior to…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/google-chrome-remote-code-execution-vulnerability_20261124"
-  },
-  {
    "date": "2026-11-24",
    "region": "JP",
    "cat": "News",
@@ -188,17 +199,6 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html"
-  },
-  {
-   "date": "2026-11-23",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "F5 BIG-IP Remote Code Execution Vulnerability",
-   "desc": "A vulnerability was identified in F5 BIG-IP. A remote attacker could exploit this vulnerability to trigger denial of service condition, remote code execution and data manipulation on the targeted system. Note: Proof of Concept exploit code…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/f5-big-ip-remote-code-execution-vulnerability_20261123"
   },
   {
    "date": "2026-11-23",
