@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:00:58.079Z",
+ "updated": "2026-12-01T02:00:46.326Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,67 +276,73 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-137187 — @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
-     "desc": "@zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
+     "title": "GHSA-cx3c-rmcx-ff35 — OpenTelemetry Collector: exporterhelper metadata partition-key collisions allow cross-tenant telemetry mixture",
+     "desc": "OpenTelemetry Collector: exporterhelper metadata partition-key collisions allow cross-tenant telemetry mixture",
      "tags": [
-      "npm @zereight/mcp-gitlab",
+      "go go.opentelemetry.io/collector/exporter/exporterhelper",
       "published 2026-12-01"
      ],
-     "link": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc"
+     "link": "https://github.com/advisories/GHSA-cx3c-rmcx-ff35"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-114499 — codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
-     "desc": "codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
+     "title": "CVE-2026-137196 — Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+     "desc": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
      "tags": [
-      "npm codebase-memory-mcp",
-      "published 2026-12-01",
-      "EPSS 0.2%"
+      "npm glob",
+      "published 2026-12-01"
      ],
-     "link": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-114497 — codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
-     "desc": "codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
-     "tags": [
-      "npm codebase-memory-mcp",
-      "published 2026-12-01",
-      "EPSS 0.1%"
-     ],
-     "link": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-114496 — codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
-     "desc": "codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
-     "tags": [
-      "npm codebase-memory-mcp",
-      "published 2026-12-01",
-      "EPSS 0.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23"
+     "link": "https://github.com/advisories/GHSA-qxr8-q827-836c"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-114495 — codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
-     "desc": "codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
+     "title": "CVE-2026-137190 — Vite+: Shell Command Injection via an Unvalidated Registry Version String",
+     "desc": "Vite+: Shell Command Injection via an Unvalidated Registry Version String",
      "tags": [
-      "npm codebase-memory-mcp",
-      "published 2026-12-01",
-      "EPSS 0.2%"
+      "npm vite-plus",
+      "published 2026-12-01"
      ],
-     "link": "https://github.com/advisories/GHSA-8xwq-xv2x-853r"
+     "link": "https://github.com/advisories/GHSA-p79r-mf8q-r78h"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-137191 — Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
+     "desc": "Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
+     "tags": [
+      "npm vite-plus",
+      "published 2026-12-01"
+     ],
+     "link": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-8r27-mm5g-38ww — blakesmith/ar: Denial of service through negative archive-member size",
+     "desc": "blakesmith/ar: Denial of service through negative archive-member size",
+     "tags": [
+      "go github.com/blakesmith/ar",
+      "published 2026-12-01"
+     ],
+     "link": "https://github.com/advisories/GHSA-8r27-mm5g-38ww"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+     "desc": "",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33560"
+    },
     {
      "cat": "CISA",
      "sev": "NEWS",
@@ -386,16 +392,6 @@
       "2026-11-30"
      ],
      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-     "desc": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
     }
    ]
   }
