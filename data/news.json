@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:00:57.838Z",
+ "updated": "2026-12-01T17:00:48.365Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -67,6 +67,17 @@
     "BleepingComputer"
    ],
    "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "CN",
+   "cat": "News",
+   "title": "Suspected Chinese-speaking hackers spy on Android phones in Romania, UAE",
+   "desc": "Researchers at ESET said hackers with a Chinese-language background and financial interests have been trying out new Android malware with broad capabilities.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/android-malware-chinese-speaking-hackers-financial-motvation"
   },
   {
    "date": "2026-11-30",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
-  },
-  {
-   "date": "2026-10-14",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases October 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
   }
  ]
 }
