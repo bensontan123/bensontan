@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:00:47.776Z",
+ "updated": "2026-12-01T12:00:45.989Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -355,6 +355,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+     "desc": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
      "desc": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last…",
      "tags": [
@@ -381,16 +391,6 @@
       "2026-12-01"
      ],
      "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-     "desc": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs…",
-     "tags": [
-      "2026-12-01"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
     }
    ]
   }
