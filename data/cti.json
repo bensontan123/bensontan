@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:00:55.064Z",
+ "updated": "2026-12-01T19:00:50.656Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -240,17 +240,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-137498 — advisory",
-     "desc": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution endpoint, reducing…",
-     "tags": [
-      "published 2026-11-26",
-      "EPSS 1.1%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-140094 — advisory",
      "desc": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default…",
      "tags": [
@@ -269,6 +258,17 @@
       "EPSS 0.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119582"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-132165 — advisory",
+     "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+     "tags": [
+      "published 2026-11-26",
+      "EPSS 14.0%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
     }
    ]
   },
@@ -277,62 +277,62 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140008 — minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
-     "desc": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-140014 — cookie: Private cookie nonces can repeat in processes that fork",
+     "desc": "cookie: Private cookie nonces can repeat in processes that fork",
      "tags": [
-      "npm minimatch",
+      "rust cookie",
       "published 2026-12-01",
-      "EPSS 0.5%"
+      "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw"
+     "link": "https://github.com/advisories/GHSA-8wcq-xq25-7fhm"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140010 — HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
-     "desc": "HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
-     "tags": [
-      "npm html-minifier-next",
-      "published 2026-12-01",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-9wmg-23wv-h297"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-85393 — node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
-     "desc": "node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
+     "sev": "LOW",
+     "title": "CVE-2026-140099 — Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
+     "desc": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
      "tags": [
       "npm node-forge",
       "published 2026-12-01",
       "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-2g46-22mc-6gwp"
+     "link": "https://github.com/advisories/GHSA-w73w-hhm4-q25p"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "GHSA-f858-585q-v7xp — FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec",
-     "desc": "FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec",
+     "title": "CVE-2026-140102 — http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST…",
+     "desc": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
      "tags": [
-      "pip flexviz",
+      "npm http-proxy-middleware",
+      "published 2026-12-01",
+      "EPSS 1.0%"
+     ],
+     "link": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-955h-xwp6-26x3 — SiYuan Publish service exposes block memos to Readers",
+     "desc": "SiYuan Publish service exposes block memos to Readers",
+     "tags": [
+      "go github.com/siyuan-note/siyuan/kernel",
       "published 2026-12-01"
      ],
-     "link": "https://github.com/advisories/GHSA-f858-585q-v7xp"
+     "link": "https://github.com/advisories/GHSA-955h-xwp6-26x3"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-63194 — Bahmni-Core: Path traversal enables arbitrary file write via admin CSV import",
-     "desc": "Bahmni-Core: Path traversal enables arbitrary file write via admin CSV import",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-140012 — Terser: Input sourcemap sourcesContent leaks, revealing input source code",
+     "desc": "Terser: Input sourcemap sourcesContent leaks, revealing input source code",
      "tags": [
-      "maven org.bahmni.module:bahmnicore-omod",
+      "npm terser",
       "published 2026-12-01",
-      "EPSS 0.5%"
+      "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-pmw7-2mfv-4592"
+     "link": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44"
     }
    ]
   },
