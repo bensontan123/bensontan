@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:00:45.760Z",
+ "updated": "2026-12-01T00:00:48.982Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -518,6 +518,32 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137903"
   },
   {
+   "id": "CVE-2026-108122",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing a remote attacker…",
+   "published": "2026-11-30",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122"
+  },
+  {
+   "id": "CVE-2026-115422",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit…",
+   "published": "2026-11-30",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422"
+  },
+  {
    "id": "CVE-2026-134019",
    "origin": "GHSA",
    "product": "pip tables",
@@ -617,34 +643,6 @@
    "epss": 0.012
   },
   {
-   "id": "CVE-2026-137536",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO logins solely by the provider-asserted email without checking email_verified or binding the SSO subject. Unauthenticated attackers can submit a trusted-issuer…",
-   "published": "2026-11-26",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536",
-   "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-137550",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Frappe Framework before 15.122.0 and 16.x before 16.50.0 contains a missing authorization vulnerability in Document.update() that fails to validate whether the caller is permitted to submit or modify the target document. Attackers can invoke document update operations to submit or alter documents…",
-   "published": "2026-11-26",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137550",
-   "epss": 0.005
-  },
-  {
    "id": "CVE-2026-94567",
    "origin": "GHSA",
    "product": "composer nukeviet/nukeviet",
@@ -690,20 +688,6 @@
    "epss": 0.006
   },
   {
-   "id": "CVE-2026-137184",
-   "origin": "GHSA",
-   "product": "npm @imrrd/powershell-mcp",
-   "name": "PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
-   "desc": "PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
-   "published": "2026-11-30",
-   "cvss": 7.8,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx",
-   "ghsaId": "GHSA-mf4q-589h-8gwx"
-  },
-  {
    "id": "CVE-2026-94597",
    "origin": "GHSA",
    "product": "composer nukeviet/nukeviet",
@@ -747,6 +731,20 @@
    "url": "https://github.com/advisories/GHSA-46f8-hgf3-9p6m",
    "ghsaId": "GHSA-46f8-hgf3-9p6m",
    "epss": 0.008
+  },
+  {
+   "id": "GHSA-hrpp-p4fc-wwf8",
+   "origin": "GHSA",
+   "product": "go github.com/traefik/traefik/v2",
+   "name": "Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation",
+   "desc": "Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation",
+   "published": "2026-11-30",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-hrpp-p4fc-wwf8",
+   "ghsaId": "GHSA-hrpp-p4fc-wwf8"
   },
   {
    "id": "CVE-2026-134024",

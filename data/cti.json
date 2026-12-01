@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:00:45.760Z",
+ "updated": "2026-12-01T00:00:48.982Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -275,6 +275,17 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-hrpp-p4fc-wwf8 — Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation",
+     "desc": "Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation",
+     "tags": [
+      "go github.com/traefik/traefik/v2",
+      "published 2026-11-30"
+     ],
+     "link": "https://github.com/advisories/GHSA-hrpp-p4fc-wwf8"
+    },
+    {
+     "cat": "GHSA",
      "sev": "CRITICAL",
      "title": "CVE-2026-135388 — Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
      "desc": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
@@ -319,18 +330,6 @@
       "EPSS 0.6%"
      ],
      "link": "https://github.com/advisories/GHSA-3q6c-wfxw-7hj6"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-94598 — NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
-     "desc": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
-     "tags": [
-      "composer nukeviet/nukeviet",
-      "published 2026-11-30",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-p7cw-whjw-crcm"
     }
    ]
   },
