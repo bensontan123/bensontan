@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:00:43.434Z",
+ "updated": "2026-12-01T06:00:44.005Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -333,6 +333,26 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
+     "desc": "",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33560"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
@@ -363,34 +383,14 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-     "desc": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The…",
+     "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+     "desc": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting…",
      "tags": [
       "2026-11-30"
      ],
-     "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-     "desc": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-     "desc": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized…",
-     "tags": [
-      "2026-11-30"
-     ],
-     "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+     "link": "https://isc.sans.edu/diary/rss/33556"
     }
    ]
   }

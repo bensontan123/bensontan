@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:00:47.489Z",
+ "updated": "2026-12-01T06:00:44.005Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -586,20 +586,6 @@
    "epss": 0.022
   },
   {
-   "id": "CVE-2026-136823",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was found in D-Link R32 1.10B02. This affects an unknown function of the file /usr/bin/httpd of the component flupl self Endpoint. Performing a manipulation of the argument fpath results in os command injection. The attack can be initiated remotely. The exploit has been made public…",
-   "published": "2026-11-25",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136823",
-   "epss": 0.025
-  },
-  {
    "id": "CVE-2026-137567",
    "origin": "NVD",
    "product": "",
@@ -626,6 +612,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499",
    "epss": 0.012
+  },
+  {
+   "id": "CVE-2026-137536",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO logins solely by the provider-asserted email without checking email_verified or binding the SSO subject. Unauthenticated attackers can submit a trusted-issuer…",
+   "published": "2026-11-26",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-137199",
