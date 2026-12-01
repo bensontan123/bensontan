@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:00:45.989Z",
+ "updated": "2026-12-01T14:00:49.547Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -335,6 +335,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+     "desc": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33564"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
      "desc": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â whether in the form of identification of vulnerabilities in the Linux…",
      "tags": [
@@ -355,6 +365,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+     "desc": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
      "desc": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act…",
      "tags": [
@@ -371,26 +391,6 @@
       "2026-12-01"
      ],
      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-     "desc": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline…",
-     "tags": [
-      "2026-12-01"
-     ],
-     "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-     "desc": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in…",
-     "tags": [
-      "2026-12-01"
-     ],
-     "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
     }
    ]
   }
