@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:00:45.310Z",
+ "updated": "2026-12-01T21:00:48.459Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -251,17 +251,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-119582 — advisory",
-     "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in ITG Bilgisayar Teknoloji Grubu Tic. Ltd. Şti. VSRM allows SQL Injection.\n\nThis issue affects vSRM: from v14.08.3 before v14.08.5.",
-     "tags": [
-      "published 2026-11-24",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119582"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-132165 — advisory",
      "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
      "tags": [
@@ -269,6 +258,17 @@
       "EPSS 14.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-65817 — advisory",
+     "desc": "Improper neutralization of special elements used in an os command ('os command injection') in Azure Managed Instance for Apache Cassandra allows an unauthorized attacker to execute code over an adjacent network.",
+     "tags": [
+      "published 2026-11-23",
+      "EPSS 0.9%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-65817"
     }
    ]
   },

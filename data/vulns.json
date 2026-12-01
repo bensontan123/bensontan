@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:00:45.310Z",
+ "updated": "2026-12-01T21:00:48.459Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -465,34 +465,6 @@
    "epss": 0.003
   },
   {
-   "id": "CVE-2026-119582",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in ITG Bilgisayar Teknoloji Grubu Tic. Ltd. Şti. VSRM allows SQL Injection.\n\nThis issue affects vSRM: from v14.08.3 before v14.08.5.",
-   "published": "2026-11-24",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119582",
-   "epss": 0.006
-  },
-  {
-   "id": "CVE-2026-137903",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Yirmibeş Yazılım ve Danışmanlık MY ERP allows SQL Injection.\n\nThis issue affects MY ERP: before 1.204.",
-   "published": "2026-11-30",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137903",
-   "epss": 0.004
-  },
-  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -631,6 +603,34 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138355",
    "epss": 0.025
+  },
+  {
+   "id": "CVE-2026-138391",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the function httpd_do_recv of the file /usr/sbin/jhttpd. The manipulation leads to heap-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+   "published": "2026-11-30",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138391",
+   "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-138407",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. This issue affects some unknown processing of the component Router Management Console. The manipulation leads to improper authentication. It is possible to initiate the attack remotely. The exploit has been…",
+   "published": "2026-11-30",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-140015",
