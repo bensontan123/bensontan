@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:00:49.547Z",
+ "updated": "2026-12-01T15:00:57.838Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "TYPO3 TYPO3 CMS",
       "KEV added 2026-11-30",
       "remediate by 2026-12-14",
-      "EPSS 0.5%"
+      "EPSS 1.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
     },
@@ -27,7 +27,7 @@
       "Rejetto HTTP File Server (HFS)",
       "KEV added 2026-11-30",
       "remediate by 2026-12-03",
-      "EPSS 2.3%"
+      "EPSS 6.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
     },
@@ -39,7 +39,8 @@
      "tags": [
       "OSGeo GeoServer",
       "KEV added 2026-11-27",
-      "remediate by 2026-11-30"
+      "remediate by 2026-11-30",
+      "EPSS 21.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
     },
@@ -51,7 +52,8 @@
      "tags": [
       "OSGeo GeoServer",
       "KEV added 2026-11-27",
-      "remediate by 2026-11-30"
+      "remediate by 2026-11-30",
+      "EPSS 71.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
     },
@@ -64,7 +66,7 @@
       "Drupal Core",
       "KEV added 2026-11-27",
       "remediate by 2026-11-30",
-      "EPSS 5.5%"
+      "EPSS 5.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
     }
@@ -145,6 +147,19 @@
    "items": [
     {
      "cat": "EPSS",
+     "sev": "HIGH",
+     "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
+     "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
+     "tags": [
+      "OSGeo GeoServer",
+      "KEV added 2026-11-27",
+      "remediate by 2026-11-30",
+      "EPSS 71.2%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+    },
+    {
+     "cat": "EPSS",
      "sev": "CRITICAL",
      "title": "CVE-2026-133968 — Project MONAI MONAI Label Path Traversal Vulnerability",
      "desc": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
@@ -155,6 +170,19 @@
       "EPSS 62.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-129448 — Apache Roller Deserialization of Untrusted Data Vulnerability",
+     "desc": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability…",
+     "tags": [
+      "Apache Roller",
+      "KEV added 2026-11-20",
+      "remediate by 2026-11-23",
+      "EPSS 51.8%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448"
     },
     {
      "cat": "EPSS",
@@ -171,42 +199,16 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-129448 — Apache Roller Deserialization of Untrusted Data Vulnerability",
-     "desc": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability…",
+     "sev": "HIGH",
+     "title": "CVE-2026-120705 — OSGeo GeoServer XML Injection Vulnerability",
+     "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
      "tags": [
-      "Apache Roller",
-      "KEV added 2026-11-20",
-      "remediate by 2026-11-23",
-      "EPSS 24.2%"
+      "OSGeo GeoServer",
+      "KEV added 2026-11-27",
+      "remediate by 2026-11-30",
+      "EPSS 21.2%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-132165 — Drupal Core Remote Code Execution Vulnerability",
-     "desc": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
-     "tags": [
-      "Drupal Core",
-      "KEV added 2026-11-24",
-      "remediate by 2026-11-27",
-      "EPSS 14.0%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133323 — Mitel MiCollab OS Command Injection Vulnerability",
-     "desc": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
-     "tags": [
-      "Mitel MiCollab",
-      "KEV added 2026-11-25",
-      "remediate by 2026-11-28",
-      "EPSS 12.4%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
     }
    ]
   },
@@ -220,7 +222,7 @@
      "desc": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a…",
      "tags": [
       "published 2026-11-29",
-      "EPSS 1.0%"
+      "EPSS 1.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
     },
@@ -231,7 +233,7 @@
      "desc": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is…",
      "tags": [
       "published 2026-11-29",
-      "EPSS 1.5%"
+      "EPSS 1.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
     },
@@ -252,7 +254,8 @@
      "title": "CVE-2026-140094 — advisory",
      "desc": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default…",
      "tags": [
-      "published 2026-12-01"
+      "published 2026-12-01",
+      "EPSS 0.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
     },
@@ -279,7 +282,8 @@
      "desc": "cross-spawn: Command injection on Windows when spawning batch files",
      "tags": [
       "npm cross-spawn",
-      "published 2026-12-01"
+      "published 2026-12-01",
+      "EPSS 1.0%"
      ],
      "link": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
     },
@@ -290,7 +294,8 @@
      "desc": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
      "tags": [
       "npm engine.io",
-      "published 2026-12-01"
+      "published 2026-12-01",
+      "EPSS 0.9%"
      ],
      "link": "https://github.com/advisories/GHSA-v775-f652-7rv6"
     },
@@ -301,7 +306,8 @@
      "desc": "OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
      "tags": [
       "go github.com/openfga/openfga",
-      "published 2026-12-01"
+      "published 2026-12-01",
+      "EPSS 0.5%"
      ],
      "link": "https://github.com/advisories/GHSA-637h-v79h-mvqf"
     },
@@ -323,7 +329,8 @@
      "desc": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
      "tags": [
       "npm react-router",
-      "published 2026-12-01"
+      "published 2026-12-01",
+      "EPSS 0.8%"
      ],
      "link": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj"
     }
