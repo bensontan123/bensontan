@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:00:46.101Z",
+ "updated": "2026-12-02T08:00:45.768Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -336,16 +336,6 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
-     "desc": "",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33566"
-    },
-    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
@@ -386,14 +376,24 @@
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
-     "desc": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries…",
+     "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+     "desc": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A…",
      "tags": [
       "2026-12-01"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33564"
+     "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+     "desc": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as…",
+     "tags": [
+      "2026-12-01"
+     ],
+     "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
     }
    ]
   }

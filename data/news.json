@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-01T20:00:45.310Z",
+ "updated": "2026-12-02T08:00:45.768Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-01",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Active Exploitation of Critical Vulnerabilities in Drupal Core",
+   "desc": "Attackers are exploiting critical vulnerabilities in Drupal core that could allow site takeover and remote code execution. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-172"
+  },
   {
    "date": "2026-12-01",
    "region": "JP",
@@ -232,17 +243,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-165"
-  },
-  {
-   "date": "2026-11-16",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Active Exploitation of Vulnerability in Apache HTTP Server's mod_http2",
-   "desc": "Attackers are exploiting a high-severity vulnerability in Apache HTTP Server’s mod_http2 module to achieve remote code execution. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164"
   },
   {
    "date": "2026-11-11",
