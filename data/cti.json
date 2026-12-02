@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:00:47.349Z",
+ "updated": "2026-12-02T02:00:46.589Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,63 +278,73 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-140248 — node-tar: Nested symlink target can escape node-tar extraction root",
-     "desc": "node-tar: Nested symlink target can escape node-tar extraction root",
+     "title": "CVE-2026-140234 — node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+     "desc": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
      "tags": [
       "npm tar",
       "published 2026-12-02"
      ],
-     "link": "https://github.com/advisories/GHSA-6wwr-g865-f46r"
+     "link": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-140249 — node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
-     "desc": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+     "title": "CVE-2026-140235 — node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+     "desc": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
      "tags": [
       "npm tar",
       "published 2026-12-02"
      ],
-     "link": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"
+     "link": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-140250 — node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory…",
-     "desc": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+     "title": "CVE-2026-140236 — node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence…",
+     "desc": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
      "tags": [
       "npm tar",
       "published 2026-12-02"
      ],
-     "link": "https://github.com/advisories/GHSA-3wwj-8j6r-q339"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140251 — node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
-     "desc": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
-     "tags": [
-      "npm tar",
-      "published 2026-12-02"
-     ],
-     "link": "https://github.com/advisories/GHSA-98v3-7xjr-fg83"
+     "link": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-141468 — Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
-     "desc": "Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
+     "title": "CVE-2026-140237 — node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+     "desc": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
      "tags": [
-      "npm bootstrap",
+      "npm tar",
       "published 2026-12-02"
      ],
-     "link": "https://github.com/advisories/GHSA-pj28-6c95-2682"
+     "link": "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-140238 — node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+     "desc": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+     "tags": [
+      "npm tar",
+      "published 2026-12-02"
+     ],
+     "link": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
+     "desc": "",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33566"
+    },
     {
      "cat": "CISA",
      "sev": "NEWS",
@@ -384,16 +394,6 @@
       "2026-12-01"
      ],
      "link": "https://isc.sans.edu/diary/rss/33562"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
-     "desc": "",
-     "tags": [
-      "2026-12-01"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33560"
     }
    ]
   }
