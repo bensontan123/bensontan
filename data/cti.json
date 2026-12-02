@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:00:50.796Z",
+ "updated": "2026-12-02T16:00:48.479Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -352,6 +352,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+     "desc": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and…",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
      "desc": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as…",
      "tags": [
@@ -388,16 +398,6 @@
       "2026-12-02"
      ],
      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-     "desc": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
     }
    ]
   }
