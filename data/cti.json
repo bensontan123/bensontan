@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:00:46.972Z",
+ "updated": "2026-12-02T11:00:47.928Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -368,6 +368,16 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "FBI warns of scammers impersonating European venture capitalists",
+     "desc": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists.",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Google upgrades Android security and scam protection features",
      "desc": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks.",
      "tags": [
@@ -384,16 +394,6 @@
       "2026-12-01"
      ],
      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "OFFIS DCMTK (DICOM Toolkit)",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM…",
-     "tags": [
-      "2026-12-01"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
     }
    ]
   }
