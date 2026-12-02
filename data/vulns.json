@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:00:46.101Z",
+ "updated": "2026-12-02T13:00:48.378Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -465,6 +465,19 @@
    "epss": 0.003
   },
   {
+   "id": "CVE-2026-126756",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 6.4.0 via the `args[atts][lsd_display][<skin>][style]` parameter of the unauthenticated `lsd_ajax_search` AJAX…",
+   "published": "2026-12-02",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756"
+  },
+  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -616,20 +629,6 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407",
-   "epss": 0.011
-  },
-  {
-   "id": "CVE-2023-54425",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers can send a…",
-   "published": "2026-11-30",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425",
    "epss": 0.011
   },
   {

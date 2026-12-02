@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:00:50.234Z",
+ "updated": "2026-12-02T13:00:48.378Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -262,13 +262,12 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-65817 — advisory",
-     "desc": "Improper neutralization of special elements used in an os command ('os command injection') in Azure Managed Instance for Apache Cassandra allows an unauthorized attacker to execute code over an adjacent network.",
+     "title": "CVE-2026-126756 — advisory",
+     "desc": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 6.4.0 via the `args[atts][lsd_display][<skin>][style]` parameter of the unauthenticated `lsd_ajax_search` AJAX…",
      "tags": [
-      "published 2026-11-23",
-      "EPSS 0.9%"
+      "published 2026-12-02"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-65817"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756"
     }
    ]
   },
