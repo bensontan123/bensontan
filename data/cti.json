@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:00:47.391Z",
+ "updated": "2026-12-02T23:00:52.068Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,61 +276,60 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-135391 — Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
+     "desc": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
+     "tags": [
+      "go github.com/pion/dtls/v3",
+      "published 2026-12-02",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-jp25-wc3w-p9xp"
+    },
+    {
+     "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-142551 — JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client authentication bypass",
-     "desc": "JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client authentication bypass",
+     "title": "CVE-2026-64671 — Waline: UserList stored XSS via unescaped commenter fields",
+     "desc": "Waline: UserList stored XSS via unescaped commenter fields",
+     "tags": [
+      "npm @waline/client",
+      "published 2026-12-02",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-7w94-hxwm-gg99"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-vf52-ppm4-c35w — OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+     "desc": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+     "tags": [
+      "go go.opentelemetry.io/collector/config/confighttp",
+      "published 2026-12-02"
+     ],
+     "link": "https://github.com/advisories/GHSA-vf52-ppm4-c35w"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-142550 — JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
+     "desc": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
      "tags": [
       "swift github.com/vapor/jwt-kit",
       "published 2026-12-02"
      ],
-     "link": "https://github.com/advisories/GHSA-gxx9-vxm7-hgrq"
+     "link": "https://github.com/advisories/GHSA-hfm2-66rr-3mcf"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-135392 — Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
-     "desc": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142549 — JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)",
+     "desc": "JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)",
      "tags": [
-      "go github.com/pion/dtls/v3",
-      "published 2026-12-02",
-      "EPSS 0.7%"
-     ],
-     "link": "https://github.com/advisories/GHSA-jm57-r6vj-mwg9"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-85400 — TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
-     "desc": "TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
-     "tags": [
-      "composer typo3/cms-lowlevel",
-      "published 2026-12-02",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-141544 — Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
-     "desc": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
-     "tags": [
-      "npm @convex-dev/auth",
+      "swift github.com/vapor/jwt-kit",
       "published 2026-12-02"
      ],
-     "link": "https://github.com/advisories/GHSA-c3rg-jwq9-3233"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-14967 — BBOT workflow downloads can write outside of the configured output directory",
-     "desc": "BBOT workflow downloads can write outside of the configured output directory",
-     "tags": [
-      "pip bbot",
-      "published 2026-12-02",
-      "EPSS 0.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-h359-45mw-f872"
+     "link": "https://github.com/advisories/GHSA-pfgx-7g34-46fm"
     }
    ]
   },
