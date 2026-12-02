@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:00:48.479Z",
+ "updated": "2026-12-02T17:01:18.671Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -262,12 +262,12 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-126756 — advisory",
-     "desc": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 6.4.0 via the `args[atts][lsd_display][<skin>][style]` parameter of the unauthenticated `lsd_ajax_search` AJAX…",
+     "title": "CVE-2026-104695 — advisory",
+     "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection.\n\nThis issue affects Smart Mite Web Konsol: before v1.1.0.",
      "tags": [
       "published 2026-12-02"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695"
     }
    ]
   },
@@ -340,6 +340,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "Defense Critical Infrastructure Community Coordination Guide",
+     "desc": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local…",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
@@ -348,6 +358,16 @@
       "2026-12-02"
      ],
      "link": "https://isc.sans.edu/diary/rss/33566"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+     "desc": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in…",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
     },
     {
      "cat": "The Hacker News",
@@ -378,26 +398,6 @@
       "2026-12-02"
      ],
      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-     "desc": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware…",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-     "desc": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The…",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
     }
    ]
   }

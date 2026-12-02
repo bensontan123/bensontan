@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:00:50.796Z",
+ "updated": "2026-12-02T17:01:18.671Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -465,19 +465,6 @@
    "epss": 0.003
   },
   {
-   "id": "CVE-2026-126756",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 6.4.0 via the `args[atts][lsd_display][<skin>][style]` parameter of the unauthenticated `lsd_ajax_search` AJAX…",
-   "published": "2026-12-02",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756"
-  },
-  {
    "id": "CVE-2026-104695",
    "origin": "NVD",
    "product": "",
@@ -629,6 +616,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138391",
    "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-138407",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. This issue affects some unknown processing of the component Router Management Console. The manipulation leads to improper authentication. It is possible to initiate the attack remotely. The exploit has been…",
+   "published": "2026-11-30",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-140234",
