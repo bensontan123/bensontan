@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:53:31.841Z",
+ "updated": "2026-12-02T06:00:44.762Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -209,66 +209,6 @@
       "EPSS 21.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-    }
-   ]
-  },
-  {
-   "label": "High-severity CVEs just published (NVD)",
-   "items": [
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-138223 — advisory",
-     "desc": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a…",
-     "tags": [
-      "published 2026-11-29",
-      "EPSS 1.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-138286 — advisory",
-     "desc": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is…",
-     "tags": [
-      "published 2026-11-29",
-      "EPSS 1.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-140094 — advisory",
-     "desc": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default…",
-     "tags": [
-      "published 2026-12-01",
-      "EPSS 0.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-132165 — advisory",
-     "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
-     "tags": [
-      "published 2026-11-26",
-      "EPSS 14.0%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-65817 — advisory",
-     "desc": "Improper neutralization of special elements used in an os command ('os command injection') in Azure Managed Instance for Apache Cassandra allows an unauthorized attacker to execute code over an adjacent network.",
-     "tags": [
-      "published 2026-11-23",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-65817"
     }
    ]
   },
