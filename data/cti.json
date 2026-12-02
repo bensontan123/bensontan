@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:00:47.601Z",
+ "updated": "2026-12-02T21:00:57.862Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,17 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "GHSA-qmjc-65wp-7v34 — Malicious code in magique (PyPI)",
+     "desc": "Malicious code in magique (PyPI)",
+     "tags": [
+      "pip magique",
+      "published 2026-12-02"
+     ],
+     "link": "https://github.com/advisories/GHSA-qmjc-65wp-7v34"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2026-140230 — node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
      "desc": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
      "tags": [
@@ -321,18 +332,6 @@
       "EPSS 0.8%"
      ],
      "link": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140236 — node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence…",
-     "desc": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
-     "tags": [
-      "npm tar",
-      "published 2026-12-02",
-      "EPSS 0.7%"
-     ],
-     "link": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27"
     }
    ]
   },

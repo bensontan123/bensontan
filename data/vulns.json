@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:00:47.601Z",
+ "updated": "2026-12-02T21:00:57.862Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -519,19 +519,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
   },
   {
-   "id": "CVE-2026-142487",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Joinly 0.3.2 before 0.5.4 contains an unsafe reflection vulnerability in the MCP server that allows unauthenticated network clients to execute code via the joinly-settings HTTP header. Attackers can supply dotted module.class paths such as subprocess.Popen with chosen *_args, which _resolve()…",
-   "published": "2026-12-02",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142487"
-  },
-  {
    "id": "CVE-2026-142489",
    "origin": "NVD",
    "product": "",
@@ -627,6 +614,33 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140406",
    "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-142150",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "CodeIgniter4 before 4.7.6 contains an SQL injection vulnerability in Query::matchNamedBinds(), which substitutes named :name: bind placeholders across the entire SQL text, including values already escaped into string literals. Remote attackers who can inject a :name: placeholder into a subquery…",
+   "published": "2026-12-02",
+   "cvss": 9.2,
+   "severity": "CRITICAL",
+   "vector": "Network / High / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142150"
+  },
+  {
+   "id": "GHSA-qmjc-65wp-7v34",
+   "origin": "GHSA",
+   "product": "pip magique",
+   "name": "Malicious code in magique (PyPI)",
+   "desc": "Malicious code in magique (PyPI)",
+   "published": "2026-12-02",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-qmjc-65wp-7v34",
+   "ghsaId": "GHSA-qmjc-65wp-7v34"
   },
   {
    "id": "CVE-2026-140230",
@@ -747,21 +761,6 @@
    "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
    "ghsaId": "GHSA-7c32-79xj-j3jp",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-140241",
-   "origin": "GHSA",
-   "product": "npm tar",
-   "name": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
-   "desc": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
-   "published": "2026-12-02",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
-   "ghsaId": "GHSA-72fp-85cc-g945",
-   "epss": 0.008
   }
  ]
 }
