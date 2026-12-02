@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:00:48.378Z",
+ "updated": "2026-12-02T15:00:50.796Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -199,7 +199,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-   "epss": 0.06
+   "epss": 0.065
   },
   {
    "id": "CVE-2026-131914",
@@ -301,7 +301,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-   "epss": 0.212
+   "epss": 0.227
   },
   {
    "id": "CVE-2025-41450",
@@ -369,7 +369,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-   "epss": 0.011
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-133311",
@@ -478,6 +478,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756"
   },
   {
+   "id": "CVE-2026-104695",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection.\n\nThis issue affects Smart Mite Web Konsol: before v1.1.0.",
+   "published": "2026-12-02",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695"
+  },
+  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -517,7 +530,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114203",
-   "epss": 0.013
+   "epss": 0.015
   },
   {
    "id": "CVE-2026-138082",
@@ -618,20 +631,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-138407",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. This issue affects some unknown processing of the component Router Management Console. The manipulation leads to improper authentication. It is possible to initiate the attack remotely. The exploit has been…",
-   "published": "2026-11-30",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407",
-   "epss": 0.011
-  },
-  {
    "id": "CVE-2026-140234",
    "origin": "GHSA",
    "product": "npm tar",
@@ -643,7 +642,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
-   "ghsaId": "GHSA-wpwg-r92p-fjjh"
+   "ghsaId": "GHSA-wpwg-r92p-fjjh",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-140235",
@@ -657,7 +657,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
-   "ghsaId": "GHSA-rgjp-p5j7-w36x"
+   "ghsaId": "GHSA-rgjp-p5j7-w36x",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-140236",
@@ -671,7 +672,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
-   "ghsaId": "GHSA-qv2w-fc3h-pm27"
+   "ghsaId": "GHSA-qv2w-fc3h-pm27",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-140238",
@@ -685,7 +687,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
-   "ghsaId": "GHSA-mpg7-vg3p-wc3m"
+   "ghsaId": "GHSA-mpg7-vg3p-wc3m",
+   "epss": 0.012
   },
   {
    "id": "CVE-2026-140239",
@@ -699,7 +702,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
-   "ghsaId": "GHSA-ffhw-4r4q-5cwv"
+   "ghsaId": "GHSA-ffhw-4r4q-5cwv",
+   "epss": 0.004
   },
   {
    "id": "CVE-2026-140240",
@@ -713,7 +717,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
-   "ghsaId": "GHSA-7c32-79xj-j3jp"
+   "ghsaId": "GHSA-7c32-79xj-j3jp",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-140241",
@@ -727,7 +732,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
-   "ghsaId": "GHSA-72fp-85cc-g945"
+   "ghsaId": "GHSA-72fp-85cc-g945",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-140242",
@@ -741,7 +747,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
-   "ghsaId": "GHSA-ph3c-p786-j4rp"
+   "ghsaId": "GHSA-ph3c-p786-j4rp",
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-140244",
@@ -755,7 +762,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
-   "ghsaId": "GHSA-mhqm-9wj8-w7r4"
+   "ghsaId": "GHSA-mhqm-9wj8-w7r4",
+   "epss": 0.009
   }
  ]
 }

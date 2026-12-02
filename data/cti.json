@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:00:51.380Z",
+ "updated": "2026-12-02T15:00:50.796Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "TYPO3 TYPO3 CMS",
       "KEV added 2026-11-30",
       "remediate by 2026-12-14",
-      "EPSS 1.1%"
+      "EPSS 0.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
     },
@@ -27,7 +27,7 @@
       "Rejetto HTTP File Server (HFS)",
       "KEV added 2026-11-30",
       "remediate by 2026-12-03",
-      "EPSS 6.0%"
+      "EPSS 6.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
     },
@@ -40,7 +40,7 @@
       "OSGeo GeoServer",
       "KEV added 2026-11-27",
       "remediate by 2026-11-30",
-      "EPSS 21.2%"
+      "EPSS 22.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
     },
@@ -206,7 +206,7 @@
       "OSGeo GeoServer",
       "KEV added 2026-11-27",
       "remediate by 2026-11-30",
-      "EPSS 21.2%"
+      "EPSS 22.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
     }
@@ -281,7 +281,8 @@
      "desc": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
      "tags": [
       "npm tar",
-      "published 2026-12-02"
+      "published 2026-12-02",
+      "EPSS 0.7%"
      ],
      "link": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh"
     },
@@ -292,7 +293,8 @@
      "desc": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
      "tags": [
       "npm tar",
-      "published 2026-12-02"
+      "published 2026-12-02",
+      "EPSS 0.8%"
      ],
      "link": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x"
     },
@@ -303,7 +305,8 @@
      "desc": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
      "tags": [
       "npm tar",
-      "published 2026-12-02"
+      "published 2026-12-02",
+      "EPSS 0.7%"
      ],
      "link": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27"
     },
@@ -314,7 +317,8 @@
      "desc": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
      "tags": [
       "npm tar",
-      "published 2026-12-02"
+      "published 2026-12-02",
+      "EPSS 0.3%"
      ],
      "link": "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
     },
@@ -325,7 +329,8 @@
      "desc": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
      "tags": [
       "npm tar",
-      "published 2026-12-02"
+      "published 2026-12-02",
+      "EPSS 1.2%"
      ],
      "link": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"
     }
@@ -343,6 +348,16 @@
       "2026-12-02"
      ],
      "link": "https://isc.sans.edu/diary/rss/33566"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+     "desc": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as…",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
     },
     {
      "cat": "The Hacker News",
@@ -383,16 +398,6 @@
       "2026-12-02"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "HPE warns of hardcoded credentials in Networking COP platform",
-     "desc": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws.",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
     }
    ]
   }
