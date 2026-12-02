@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:12:25.156Z",
+ "updated": "2026-12-02T20:00:47.601Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -218,28 +218,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-138223 — advisory",
-     "desc": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a…",
-     "tags": [
-      "published 2026-11-29",
-      "EPSS 1.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-138286 — advisory",
-     "desc": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is…",
-     "tags": [
-      "published 2026-11-29",
-      "EPSS 1.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-140094 — advisory",
      "desc": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default…",
      "tags": [
@@ -268,6 +246,28 @@
       "published 2026-12-02"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-65817 — advisory",
+     "desc": "Improper neutralization of special elements used in an os command ('os command injection') in Azure Managed Instance for Apache Cassandra allows an unauthorized attacker to execute code over an adjacent network.",
+     "tags": [
+      "published 2026-11-23",
+      "EPSS 0.9%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-65817"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-137706 — advisory",
+     "desc": "Smart Portal developed by Direk Tech has a Missing Authorization vulnerability. Authenticated remote attackers can add a specified account to the Active Directory Domain Admins group, thereby obtaining domain administrator privileges.",
+     "tags": [
+      "published 2026-11-27",
+      "EPSS 0.5%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706"
     }
    ]
   },
@@ -352,6 +352,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+     "desc": "People who&#x26;#39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames…",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33570"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
      "desc": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â whether in the form of identification of vulnerabilities in the Linux…",
      "tags": [
@@ -388,16 +398,6 @@
       "2026-12-02"
      ],
      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-     "desc": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as…",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
     }
    ]
   }
