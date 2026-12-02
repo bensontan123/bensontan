@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:00:51.109Z",
+ "updated": "2026-12-02T10:00:46.972Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -348,6 +348,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+     "desc": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware…",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
      "desc": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The…",
      "tags": [
@@ -384,16 +394,6 @@
       "2026-12-01"
      ],
      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "WAGO OS Linux",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and…",
-     "tags": [
-      "2026-12-01"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
     }
    ]
   }
