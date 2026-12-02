@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:00:48.378Z",
+ "updated": "2026-12-02T14:00:51.380Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -377,22 +377,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+     "desc": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "HPE warns of hardcoded credentials in Networking COP platform",
      "desc": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws.",
      "tags": [
       "2026-12-02"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "FBI warns of scammers impersonating European venture capitalists",
-     "desc": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists.",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
     }
    ]
   }
