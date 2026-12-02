@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:01:18.671Z",
+ "updated": "2026-12-02T19:12:25.156Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -520,34 +520,6 @@
    "epss": 0.015
   },
   {
-   "id": "CVE-2026-138082",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Such manipulation leads to os command injection. The attack can be executed remotely. The exploit has been disclosed…",
-   "published": "2026-11-28",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082",
-   "epss": 0.022
-  },
-  {
-   "id": "CVE-2026-138090",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly…",
-   "published": "2026-11-28",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090",
-   "epss": 0.023
-  },
-  {
    "id": "CVE-2026-138227",
    "origin": "NVD",
    "product": "",
@@ -630,6 +602,63 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407",
    "epss": 0.011
+  },
+  {
+   "id": "CVE-2023-54425",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers can send a…",
+   "published": "2026-11-30",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425",
+   "epss": 0.011
+  },
+  {
+   "id": "CVE-2026-137330",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain…",
+   "published": "2026-12-02",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
+  },
+  {
+   "id": "CVE-2026-140230",
+   "origin": "GHSA",
+   "product": "npm tar",
+   "name": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+   "desc": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+   "published": "2026-12-02",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-xm6h-2993-3ch9",
+   "ghsaId": "GHSA-xm6h-2993-3ch9",
+   "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-140231",
+   "origin": "GHSA",
+   "product": "npm tar",
+   "name": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+   "desc": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+   "published": "2026-12-02",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-9hmx-4f52-v64x",
+   "ghsaId": "GHSA-9hmx-4f52-v64x",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-140234",
@@ -735,36 +764,6 @@
    "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
    "ghsaId": "GHSA-72fp-85cc-g945",
    "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-140242",
-   "origin": "GHSA",
-   "product": "npm tar",
-   "name": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
-   "desc": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
-   "published": "2026-12-02",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
-   "ghsaId": "GHSA-ph3c-p786-j4rp",
-   "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-140244",
-   "origin": "GHSA",
-   "product": "npm tar",
-   "name": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-   "desc": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-   "published": "2026-12-02",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
-   "ghsaId": "GHSA-mhqm-9wj8-w7r4",
-   "epss": 0.009
   }
  ]
 }

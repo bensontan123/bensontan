@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:01:18.671Z",
+ "updated": "2026-12-02T19:12:25.156Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,30 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "CVE-2026-140230 — node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+     "desc": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+     "tags": [
+      "npm tar",
+      "published 2026-12-02",
+      "EPSS 0.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-xm6h-2993-3ch9"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-140231 — node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+     "desc": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+     "tags": [
+      "npm tar",
+      "published 2026-12-02",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-9hmx-4f52-v64x"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2026-140234 — node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
      "desc": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
      "tags": [
@@ -309,30 +333,6 @@
       "EPSS 0.7%"
      ],
      "link": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-140237 — node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
-     "desc": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
-     "tags": [
-      "npm tar",
-      "published 2026-12-02",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140238 — node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
-     "desc": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
-     "tags": [
-      "npm tar",
-      "published 2026-12-02",
-      "EPSS 1.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"
     }
    ]
   },
@@ -348,6 +348,16 @@
       "2026-12-02"
      ],
      "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+     "desc": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â whether in the form of identification of vulnerabilities in the Linux…",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33562"
     },
     {
      "cat": "SANS ISC",
@@ -388,16 +398,6 @@
       "2026-12-02"
      ],
      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-     "desc": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts…",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
     }
    ]
   }
