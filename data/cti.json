@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:00:47.928Z",
+ "updated": "2026-12-02T12:00:50.234Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -348,6 +348,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+     "desc": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts…",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
      "desc": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware…",
      "tags": [
@@ -368,32 +378,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "HPE warns of hardcoded credentials in Networking COP platform",
+     "desc": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws.",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "FBI warns of scammers impersonating European venture capitalists",
      "desc": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists.",
      "tags": [
       "2026-12-02"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Google upgrades Android security and scam protection features",
-     "desc": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks.",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Nextgen Healthcare Mirth Connect",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions…",
-     "tags": [
-      "2026-12-01"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
     }
    ]
   }
