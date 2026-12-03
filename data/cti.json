@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:00:50.584Z",
+ "updated": "2026-12-03T22:00:48.783Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,40 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
+     "title": "GHSA-6ppq-9x26-5r92 — OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL",
+     "desc": "OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL",
+     "tags": [
+      "go github.com/Luzifer/ots",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-6ppq-9x26-5r92"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-92r4-rpw3-7cwm — OTS Redis storage backend allows non-atomic one-time secret retrieval under concurrent requests",
+     "desc": "OTS Redis storage backend allows non-atomic one-time secret retrieval under concurrent requests",
+     "tags": [
+      "go github.com/Luzifer/ots",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-92r4-rpw3-7cwm"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142644 — Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
+     "desc": "Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
+     "tags": [
+      "composer laravel/framework",
+      "published 2026-12-03",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-h84h-g58v-xg2h"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
      "title": "CVE-2026-142649 — Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
      "desc": "Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
      "tags": [
@@ -297,42 +331,6 @@
       "EPSS 0.4%"
      ],
      "link": "https://github.com/advisories/GHSA-wwq3-m3j5-wv66"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142624 —  Laravel: Nested sometimes validation rules skipped when value is __missing__",
-     "desc": " Laravel: Nested sometimes validation rules skipped when value is __missing__",
-     "tags": [
-      "composer laravel/framework",
-      "published 2026-12-03",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-f3ph-5p6j-34xr"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142623 — Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
-     "desc": "Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
-     "tags": [
-      "composer laravel/framework",
-      "published 2026-12-03",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-cgwv-q695-mj8g"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142642 — Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
-     "desc": "Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
-     "tags": [
-      "composer laravel/framework",
-      "published 2026-12-03",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-hv67-wfqj-w9xv"
     }
    ]
   },
@@ -382,22 +380,22 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-     "desc": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement…",
+     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+     "desc": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated…",
      "tags": [
       "2026-12-03"
      ],
-     "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+     "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-     "desc": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign…",
+     "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+     "desc": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI…",
      "tags": [
       "2026-12-03"
      ],
-     "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+     "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
     }
    ]
   }
