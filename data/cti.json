@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:00:47.803Z",
+ "updated": "2026-12-03T03:00:46.648Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -218,6 +218,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-13136 — advisory",
+     "desc": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "tags": [
+      "published 2026-12-03"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-140094 — advisory",
      "desc": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default…",
      "tags": [
@@ -250,24 +260,12 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-65817 — advisory",
-     "desc": "Improper neutralization of special elements used in an os command ('os command injection') in Azure Managed Instance for Apache Cassandra allows an unauthorized attacker to execute code over an adjacent network.",
+     "title": "CVE-2026-119106 — advisory",
+     "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
      "tags": [
-      "published 2026-11-23",
-      "EPSS 0.9%"
+      "published 2026-12-03"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-65817"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-137706 — advisory",
-     "desc": "Smart Portal developed by Direk Tech has a Missing Authorization vulnerability. Authenticated remote attackers can add a specified account to the Active Directory Domain Admins group, thereby obtaining domain administrator privileges.",
-     "tags": [
-      "published 2026-11-27",
-      "EPSS 0.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106"
     }
    ]
   },
@@ -277,61 +275,59 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-135390 — Pion DTLS: Client authentication bypass when client and server connections share a session store",
-     "desc": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+     "title": "CVE-2026-140000 — websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+     "desc": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
      "tags": [
-      "go github.com/pion/dtls/v2",
+      "npm websocket-driver",
       "published 2026-12-03",
       "EPSS 0.6%"
      ],
-     "link": "https://github.com/advisories/GHSA-cqhp-ggp7-58qj"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-135389 — Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
-     "desc": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
-     "tags": [
-      "go github.com/pion/dtls/v2",
-      "published 2026-12-03",
-      "EPSS 0.7%"
-     ],
-     "link": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
+     "link": "https://github.com/advisories/GHSA-j7r2-xppq-m353"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-92542 — Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
-     "desc": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
+     "title": "CVE-2026-141556 — lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
+     "desc": "lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
      "tags": [
-      "go github.com/moby/moby/v2",
-      "published 2026-12-03",
-      "EPSS 0.1%"
-     ],
-     "link": "https://github.com/advisories/GHSA-6m9p-4h64-m6vh"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-q5pw-pp6j-mvfc — CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
-     "desc": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
-     "tags": [
-      "actions Samsung/CredSweeper",
+      "pip lxml-html-clean",
       "published 2026-12-03"
      ],
-     "link": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc"
+     "link": "https://github.com/advisories/GHSA-5gvf-7wqf-r4cv"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-141555 — lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
+     "desc": "lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
+     "tags": [
+      "pip lxml-html-clean",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-vfhw-gfwp-vxfj"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-10055 — Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
-     "desc": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+     "title": "CVE-2026-14534 — Fickling safety checks can miss dangerous standard-library imports",
+     "desc": "Fickling safety checks can miss dangerous standard-library imports",
      "tags": [
-      "npm @theia/core",
+      "pip fickling",
       "published 2026-12-03",
-      "EPSS 0.3%"
+      "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-2m57-xxmh-v696"
+     "link": "https://github.com/advisories/GHSA-m6fh-58r7-x697"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-141553 — termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
+     "desc": "termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
+     "tags": [
+      "pip termux-sync",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-x9x8-xcv7-5x5g"
     }
    ]
   },
