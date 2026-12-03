@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:00:46.648Z",
+ "updated": "2026-12-03T04:00:47.395Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -239,6 +239,26 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-115550 — advisory",
+     "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
+     "tags": [
+      "published 2026-12-03"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-115555 — advisory",
+     "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
+     "tags": [
+      "published 2026-12-03"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-132165 — advisory",
      "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
      "tags": [
@@ -246,26 +266,6 @@
       "EPSS 14.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-104695 — advisory",
-     "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection.\n\nThis issue affects Smart Mite Web Konsol: before v1.1.0.",
-     "tags": [
-      "published 2026-12-02"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-119106 — advisory",
-     "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
-     "tags": [
-      "published 2026-12-03"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106"
     }
    ]
   },
@@ -337,6 +337,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+     "desc": "&#x26;#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#x26;#39;s Degree in Applied Cybersecurity (BACS) program &#x26;#x5b;1].",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33546"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
      "desc": "",
      "tags": [
@@ -383,16 +393,6 @@
       "2026-12-02"
      ],
      "link": "https://isc.sans.edu/diary/rss/33566"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-     "desc": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in…",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
     }
    ]
   }

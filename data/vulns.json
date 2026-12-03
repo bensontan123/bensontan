@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:00:46.648Z",
+ "updated": "2026-12-03T04:00:47.395Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -450,6 +450,32 @@
    "epss": 0.003
   },
   {
+   "id": "CVE-2026-115550",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
+   "published": "2026-12-03",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550"
+  },
+  {
+   "id": "CVE-2026-115555",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
+   "published": "2026-12-03",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555"
+  },
+  {
    "id": "CVE-2026-104695",
    "origin": "NVD",
    "product": "",
@@ -595,34 +621,6 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142489"
-  },
-  {
-   "id": "CVE-2026-135736",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sending a runtime coupling command. Attackers can send a 'deband coupling 1' command via sendcmd or an unauthenticated zmq filter, making…",
-   "published": "2026-11-24",
-   "cvss": 9.2,
-   "severity": "CRITICAL",
-   "vector": "Network / High / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135736",
-   "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-135211",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "BISHENG before 3.0.0 contains a missing authentication vulnerability in the /api/v2/workflow/invoke and /api/v2/workflow/stop routes that allows unauthenticated attackers to run workflows as the administrator. Attackers knowing a workflow UUID can supply an override replacing a Code node's code…",
-   "published": "2026-11-23",
-   "cvss": 9.2,
-   "severity": "CRITICAL",
-   "vector": "Network / High / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135211",
-   "epss": 0.018
   },
   {
    "id": "CVE-2026-135389",
