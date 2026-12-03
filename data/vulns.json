@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:00:52.068Z",
+ "updated": "2026-12-03T00:00:50.836Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -615,17 +615,18 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142150"
   },
   {
-   "id": "CVE-2026-142243",
+   "id": "CVE-2026-107934",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "Ncarlier webhookd from 1.21.0 before 1.22.1 contains a path traversal vulnerability in ResolveScript() that allows remote attackers to execute programs outside the hook scripts directory by bypassing a strings.HasPrefix containment check. Attackers who satisfy configured hook authentication can…",
-   "published": "2026-12-02",
-   "cvss": 9.2,
+   "desc": "A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such…",
+   "published": "2026-11-30",
+   "cvss": 9.1,
    "severity": "CRITICAL",
-   "vector": "Network / High / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142243"
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-142551",
@@ -729,33 +730,32 @@
    "epss": 0.003
   },
   {
-   "id": "GHSA-m6xr-c2x3-g93f",
+   "id": "CVE-2026-142549",
    "origin": "GHSA",
-   "product": "pip mrbios",
-   "name": "Malicious code in mrbios (PyPI)",
-   "desc": "Malicious code in mrbios (PyPI)",
+   "product": "swift github.com/vapor/jwt-kit",
+   "name": "JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)",
+   "desc": "JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)",
    "published": "2026-12-02",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-m6xr-c2x3-g93f",
-   "ghsaId": "GHSA-m6xr-c2x3-g93f"
-  },
-  {
-   "id": "CVE-2026-64858",
-   "origin": "GHSA",
-   "product": "go github.com/ckotzbauer/vulnerability-operator",
-   "name": "vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler",
-   "desc": "vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler",
-   "published": "2026-12-02",
-   "cvss": 5.3,
+   "cvss": 4.9,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-6v6c-4cxg-cc93",
-   "ghsaId": "GHSA-6v6c-4cxg-cc93",
-   "epss": 0.011
+   "url": "https://github.com/advisories/GHSA-pfgx-7g34-46fm",
+   "ghsaId": "GHSA-pfgx-7g34-46fm"
+  },
+  {
+   "id": "CVE-2026-142590",
+   "origin": "GHSA",
+   "product": "rubygems rack",
+   "name": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
+   "desc": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
+   "published": "2026-12-02",
+   "cvss": 4.8,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-frgv-948x-h96g",
+   "ghsaId": "GHSA-frgv-948x-h96g"
   }
  ]
 }

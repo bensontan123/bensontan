@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:00:52.068Z",
+ "updated": "2026-12-03T00:00:50.836Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,6 +276,40 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-141554 — AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+     "desc": "AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+     "tags": [
+      "pip ag2",
+      "published 2026-12-02"
+     ],
+     "link": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142590 — Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
+     "desc": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
+     "tags": [
+      "rubygems rack",
+      "published 2026-12-02"
+     ],
+     "link": "https://github.com/advisories/GHSA-frgv-948x-h96g"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-135393 — Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
+     "desc": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
+     "tags": [
+      "go github.com/pion/dtls",
+      "published 2026-12-02",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-qpgj-64qg-5m4r"
+    },
+    {
+     "cat": "GHSA",
      "sev": "MEDIUM",
      "title": "CVE-2026-135391 — Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
      "desc": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
@@ -297,39 +331,6 @@
       "EPSS 0.3%"
      ],
      "link": "https://github.com/advisories/GHSA-7w94-hxwm-gg99"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-vf52-ppm4-c35w — OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
-     "desc": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
-     "tags": [
-      "go go.opentelemetry.io/collector/config/confighttp",
-      "published 2026-12-02"
-     ],
-     "link": "https://github.com/advisories/GHSA-vf52-ppm4-c35w"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-142550 — JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
-     "desc": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
-     "tags": [
-      "swift github.com/vapor/jwt-kit",
-      "published 2026-12-02"
-     ],
-     "link": "https://github.com/advisories/GHSA-hfm2-66rr-3mcf"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142549 — JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)",
-     "desc": "JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)",
-     "tags": [
-      "swift github.com/vapor/jwt-kit",
-      "published 2026-12-02"
-     ],
-     "link": "https://github.com/advisories/GHSA-pfgx-7g34-46fm"
     }
    ]
   },
