@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:00:49.070Z",
+ "updated": "2026-12-03T15:00:54.098Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -114,7 +114,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-   "epss": 0.14
+   "epss": 0.145
   },
   {
    "id": "CVE-2026-133968",
@@ -131,7 +131,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-   "epss": 0.628
+   "epss": 0.629
   },
   {
    "id": "CVE-2026-129448",
@@ -199,7 +199,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-   "epss": 0.065
+   "epss": 0.553
   },
   {
    "id": "CVE-2026-131914",
@@ -433,7 +433,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136",
+   "epss": 0.016
   },
   {
    "id": "CVE-2026-115550",
@@ -446,7 +447,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-115555",
@@ -459,7 +461,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-18919",
@@ -472,7 +475,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-19214",
@@ -485,7 +489,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214",
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-19215",
@@ -498,7 +503,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215",
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-19216",
@@ -511,20 +517,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216"
-  },
-  {
-   "id": "CVE-2026-104695",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection.\n\nThis issue affects Smart Mite Web Konsol: before v1.1.0.",
-   "published": "2026-12-02",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216",
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-119106",
@@ -537,7 +531,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106",
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-121835",
@@ -550,7 +545,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121835"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121835",
+   "epss": 0.019
   },
   {
    "id": "CVE-2026-75119",
@@ -563,7 +559,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75119"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75119",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-125618",
@@ -576,7 +573,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-141455",
@@ -589,7 +587,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
+   "epss": 0.017
   },
   {
    "id": "CVE-2026-65817",
@@ -616,7 +615,22 @@
    "severity": "CRITICAL",
    "vector": "Adjacent_network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
+   "epss": 0.008
+  },
+  {
+   "id": "CVE-2026-13660",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
+   "published": "2026-12-03",
+   "cvss": 9.6,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-135389",
@@ -631,7 +645,7 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p",
    "ghsaId": "GHSA-hhpj-h56m-9f2p",
-   "epss": 0.007
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-10054",
@@ -734,7 +748,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-x9x8-xcv7-5x5g",
-   "ghsaId": "GHSA-x9x8-xcv7-5x5g"
+   "ghsaId": "GHSA-x9x8-xcv7-5x5g",
+   "epss": 0.003
   },
   {
    "id": "CVE-2026-141546",
@@ -748,7 +763,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-wfmg-598x-58c5",
-   "ghsaId": "GHSA-wfmg-598x-58c5"
+   "ghsaId": "GHSA-wfmg-598x-58c5",
+   "epss": 0.004
   }
  ]
 }

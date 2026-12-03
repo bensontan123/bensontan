@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:00:53.397Z",
+ "updated": "2026-12-03T15:00:54.098Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -27,7 +27,7 @@
       "Rejetto HTTP File Server (HFS)",
       "KEV added 2026-11-30",
       "remediate by 2026-12-03",
-      "EPSS 6.5%"
+      "EPSS 55.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
     },
@@ -167,9 +167,22 @@
       "Project MONAI MONAI Label",
       "KEV added 2026-11-23",
       "remediate by 2026-11-26",
-      "EPSS 62.8%"
+      "EPSS 62.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+     "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
+     "tags": [
+      "Rejetto HTTP File Server (HFS)",
+      "KEV added 2026-11-30",
+      "remediate by 2026-12-03",
+      "EPSS 55.3%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
     },
     {
      "cat": "EPSS",
@@ -196,19 +209,6 @@
       "EPSS 33.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "HIGH",
-     "title": "CVE-2026-120705 — OSGeo GeoServer XML Injection Vulnerability",
-     "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
-     "tags": [
-      "OSGeo GeoServer",
-      "KEV added 2026-11-27",
-      "remediate by 2026-11-30",
-      "EPSS 22.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
     }
    ]
   },
@@ -221,7 +221,8 @@
      "title": "CVE-2026-13136 — advisory",
      "desc": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
-      "published 2026-12-03"
+      "published 2026-12-03",
+      "EPSS 1.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
     },
@@ -231,7 +232,8 @@
      "title": "CVE-2026-115550 — advisory",
      "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
      "tags": [
-      "published 2026-12-03"
+      "published 2026-12-03",
+      "EPSS 0.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550"
     },
@@ -241,7 +243,8 @@
      "title": "CVE-2026-115555 — advisory",
      "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
      "tags": [
-      "published 2026-12-03"
+      "published 2026-12-03",
+      "EPSS 0.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555"
     },
@@ -251,7 +254,8 @@
      "title": "CVE-2026-18919 — advisory",
      "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
-      "published 2026-12-03"
+      "published 2026-12-03",
+      "EPSS 0.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
     },
@@ -261,7 +265,8 @@
      "title": "CVE-2026-19214 — advisory",
      "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
-      "published 2026-12-03"
+      "published 2026-12-03",
+      "EPSS 0.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214"
     }
@@ -289,7 +294,8 @@
      "desc": "lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
      "tags": [
       "pip lxml-html-clean",
-      "published 2026-12-03"
+      "published 2026-12-03",
+      "EPSS 0.4%"
      ],
      "link": "https://github.com/advisories/GHSA-5gvf-7wqf-r4cv"
     },
@@ -300,7 +306,8 @@
      "desc": "lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
      "tags": [
       "pip lxml-html-clean",
-      "published 2026-12-03"
+      "published 2026-12-03",
+      "EPSS 0.5%"
      ],
      "link": "https://github.com/advisories/GHSA-vfhw-gfwp-vxfj"
     },
@@ -323,7 +330,8 @@
      "desc": "termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
      "tags": [
       "pip termux-sync",
-      "published 2026-12-03"
+      "published 2026-12-03",
+      "EPSS 0.3%"
      ],
      "link": "https://github.com/advisories/GHSA-x9x8-xcv7-5x5g"
     }
@@ -355,6 +363,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+     "desc": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe…",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
      "desc": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to…",
      "tags": [
@@ -381,16 +399,6 @@
       "2026-12-03"
      ],
      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-     "desc": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with…",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
     }
    ]
   }
