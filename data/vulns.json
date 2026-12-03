@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:00:54.098Z",
+ "updated": "2026-12-03T16:00:51.376Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -451,20 +451,6 @@
    "epss": 0.008
   },
   {
-   "id": "CVE-2026-115555",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
-   "published": "2026-12-03",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-18919",
    "origin": "NVD",
    "product": "",
@@ -549,20 +535,6 @@
    "epss": 0.019
   },
   {
-   "id": "CVE-2026-75119",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute arbitrary CL commands due to improper authorization using user-supplied input.",
-   "published": "2026-12-03",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75119",
-   "epss": 0.006
-  },
-  {
    "id": "CVE-2026-125618",
    "origin": "NVD",
    "product": "",
@@ -631,6 +603,34 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660",
    "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-137706",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Smart Portal developed by Direk Tech has a Missing Authorization vulnerability. Authenticated remote attackers can add a specified account to the Active Directory Domain Admins group, thereby obtaining domain administrator privileges.",
+   "published": "2026-11-27",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706",
+   "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-114203",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "An Improper Neutralization of Special Elements used in an OS Command（'OS Command Injection') in the ASUS GPU Tweak III allows a remote user to execute arbitrary OS commands via a crafted request to an HTTP endpoint of the service.\nRefer to the '\nSecurity Update for ASUS GPU Tweak III  ' section on…",
+   "published": "2026-11-24",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114203",
+   "epss": 0.015
   },
   {
    "id": "CVE-2026-135389",
