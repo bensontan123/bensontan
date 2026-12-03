@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:00:50.836Z",
+ "updated": "2026-12-03T01:00:49.283Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,61 +276,60 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-141554 — AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
-     "desc": "AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
-     "tags": [
-      "pip ag2",
-      "published 2026-12-02"
-     ],
-     "link": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7"
-    },
-    {
-     "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-142590 — Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
-     "desc": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
+     "title": "CVE-2026-77132 — TYPO3 CMS backend exposes restricted page information through the localization wizard",
+     "desc": "TYPO3 CMS backend exposes restricted page information through the localization wizard",
      "tags": [
-      "rubygems rack",
-      "published 2026-12-02"
+      "composer typo3/cms-backend",
+      "published 2026-12-03",
+      "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-frgv-948x-h96g"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-135393 — Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
-     "desc": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
-     "tags": [
-      "go github.com/pion/dtls",
-      "published 2026-12-02",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-qpgj-64qg-5m4r"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-135391 — Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
-     "desc": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
-     "tags": [
-      "go github.com/pion/dtls/v3",
-      "published 2026-12-02",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-jp25-wc3w-p9xp"
+     "link": "https://github.com/advisories/GHSA-x5pg-547h-6r2p"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-64671 — Waline: UserList stored XSS via unescaped commenter fields",
-     "desc": "Waline: UserList stored XSS via unescaped commenter fields",
+     "title": "CVE-2026-69180 — TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
+     "desc": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
      "tags": [
-      "npm @waline/client",
-      "published 2026-12-02",
+      "composer tastyigniter/ti-ext-payregister",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-v7c9-gjc9-fv7g"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-14535 — Fickling MLAllowlist analysis can miss non-allowlisted imports",
+     "desc": "Fickling MLAllowlist analysis can miss non-allowlisted imports",
+     "tags": [
+      "pip fickling",
+      "published 2026-12-03",
       "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-7w94-hxwm-gg99"
+     "link": "https://github.com/advisories/GHSA-cffv-grgg-g429"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-142608 — Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
+     "desc": "Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
+     "tags": [
+      "npm mongoose",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-rxm2-55pg-68q6"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142611 — Laravel: Empty array key validation bypass",
+     "desc": "Laravel: Empty array key validation bypass",
+     "tags": [
+      "composer laravel/framework",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-cq3g-fj94-c8p3"
     }
    ]
   },
