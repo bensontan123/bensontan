@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:00:49.457Z",
+ "updated": "2026-12-03T10:00:47.294Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -336,6 +336,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+     "desc": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell…",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+     "desc": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with…",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
      "desc": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed…",
      "tags": [
@@ -366,32 +386,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-     "desc": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers.",
+     "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+     "desc": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack.",
      "tags": [
       "2026-12-03"
      ],
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Defense Critical Infrastructure Community Coordination Guide",
-     "desc": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local…",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-     "desc": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in…",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+     "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
     }
    ]
   }

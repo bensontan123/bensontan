@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:00:47.803Z",
+ "updated": "2026-12-03T10:00:47.294Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -23,6 +23,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261203"
+  },
+  {
+   "date": "2026-12-02",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Critical Vulnerability in Linux Kernel NFS Server",
+   "desc": "Attackers can exploit a critical vulnerability in the Linux kernel NFS server to gain root privileges without authentication. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-173"
   },
   {
    "date": "2026-12-01",
@@ -221,17 +232,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-166"
-  },
-  {
-   "date": "2026-11-17",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Advantech ECU-1251D – Multiple Vulnerabilities including Denial-of-Service and Default Credentials",
-   "desc": "Advantech has released a security update to address vulnerabilities discovered in their ECU-1251D industrial communication gateway product. Special thanks to Advantech for coordinating the disclosure of these vulnerabilities with CSA.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-165"
   },
   {
    "date": "2026-11-11",
