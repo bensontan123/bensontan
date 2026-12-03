@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:00:53.403Z",
+ "updated": "2026-12-03T12:00:49.070Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -228,17 +228,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-140094 — advisory",
-     "desc": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default…",
-     "tags": [
-      "published 2026-12-01",
-      "EPSS 0.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-115550 — advisory",
      "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
      "tags": [
@@ -265,6 +254,16 @@
       "published 2026-12-03"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-19214 — advisory",
+     "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "tags": [
+      "published 2026-12-03"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214"
     }
    ]
   },

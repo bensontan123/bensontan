@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:43:55.256Z",
+ "updated": "2026-12-03T12:00:49.070Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -436,20 +436,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
   },
   {
-   "id": "CVE-2026-140094",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as the default…",
-   "published": "2026-12-01",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
-   "epss": 0.003
-  },
-  {
    "id": "CVE-2026-115550",
    "origin": "NVD",
    "product": "",
@@ -618,6 +604,19 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65817",
    "epss": 0.009
+  },
+  {
+   "id": "CVE-2025-15660",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+   "published": "2026-12-03",
+   "cvss": 9.6,
+   "severity": "CRITICAL",
+   "vector": "Adjacent_network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
   },
   {
    "id": "CVE-2026-135389",
