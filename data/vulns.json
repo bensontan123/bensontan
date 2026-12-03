@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:00:50.411Z",
+ "updated": "2026-12-03T07:43:55.256Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -476,6 +476,58 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555"
   },
   {
+   "id": "CVE-2026-18919",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+   "published": "2026-12-03",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+  },
+  {
+   "id": "CVE-2026-19214",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+   "published": "2026-12-03",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214"
+  },
+  {
+   "id": "CVE-2026-19215",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+   "published": "2026-12-03",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215"
+  },
+  {
+   "id": "CVE-2026-19216",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+   "published": "2026-12-03",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216"
+  },
+  {
    "id": "CVE-2026-104695",
    "origin": "NVD",
    "product": "",
@@ -541,6 +593,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618"
   },
   {
+   "id": "CVE-2026-141455",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient…",
+   "published": "2026-12-03",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
+  },
+  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -553,74 +618,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65817",
    "epss": 0.009
-  },
-  {
-   "id": "CVE-2025-15660",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-   "published": "2026-12-03",
-   "cvss": 9.6,
-   "severity": "CRITICAL",
-   "vector": "Adjacent_network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
-  },
-  {
-   "id": "CVE-2026-137706",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Smart Portal developed by Direk Tech has a Missing Authorization vulnerability. Authenticated remote attackers can add a specified account to the Active Directory Domain Admins group, thereby obtaining domain administrator privileges.",
-   "published": "2026-11-27",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137706",
-   "epss": 0.005
-  },
-  {
-   "id": "CVE-2026-114203",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "An Improper Neutralization of Special Elements used in an OS Command（'OS Command Injection') in the ASUS GPU Tweak III allows a remote user to execute arbitrary OS commands via a crafted request to an HTTP endpoint of the service.\nRefer to the '\nSecurity Update for ASUS GPU Tweak III  ' section on…",
-   "published": "2026-11-24",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114203",
-   "epss": 0.015
-  },
-  {
-   "id": "CVE-2023-54425",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers can send a…",
-   "published": "2026-11-30",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425",
-   "epss": 0.011
-  },
-  {
-   "id": "CVE-2026-137330",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain…",
-   "published": "2026-12-02",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
   },
   {
    "id": "CVE-2026-135389",

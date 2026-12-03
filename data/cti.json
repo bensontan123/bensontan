@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:00:47.057Z",
+ "updated": "2026-12-03T07:43:55.256Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -259,13 +259,12 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-132165 — advisory",
-     "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+     "title": "CVE-2026-18919 — advisory",
+     "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
-      "published 2026-11-26",
-      "EPSS 14.0%"
+      "published 2026-12-03"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
     }
    ]
   },
@@ -357,6 +356,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+     "desc": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed…",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+     "desc": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858…",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
      "desc": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a…",
      "tags": [
@@ -365,34 +384,14 @@
      "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
     },
     {
-     "cat": "CISA",
+     "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Defense Critical Infrastructure Community Coordination Guide",
-     "desc": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local…",
+     "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+     "desc": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers.",
      "tags": [
-      "2026-12-02"
+      "2026-12-03"
      ],
-     "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-     "desc": "People who&#x26;#39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames…",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33570"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-     "desc": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â whether in the form of identification of vulnerabilities in the Linux…",
-     "tags": [
-      "2026-12-02"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33562"
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
     }
    ]
   }
