@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:00:48.783Z",
+ "updated": "2026-12-03T23:00:52.725Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,60 +277,61 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "GHSA-6ppq-9x26-5r92 — OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL",
-     "desc": "OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL",
+     "title": "CVE-2026-142637 — Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
+     "desc": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
      "tags": [
-      "go github.com/Luzifer/ots",
+      "composer laravel/framework",
+      "published 2026-12-03",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-ch34-gjmh-c4hp"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-74870 — openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+     "desc": "openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+     "tags": [
+      "pip openssl-encrypt",
+      "published 2026-12-03",
+      "EPSS 0.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-74871 — openssl-encrypt sequential XOR cancels the last key-derivation stage",
+     "desc": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
+     "tags": [
+      "pip openssl_encrypt",
+      "published 2026-12-03",
+      "EPSS 0.1%"
+     ],
+     "link": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-91111 — silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
+     "desc": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
+     "tags": [
+      "composer silverstripe/userforms",
       "published 2026-12-03"
      ],
-     "link": "https://github.com/advisories/GHSA-6ppq-9x26-5r92"
+     "link": "https://github.com/advisories/GHSA-xp2r-69xx-wgx3"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "GHSA-92r4-rpw3-7cwm — OTS Redis storage backend allows non-atomic one-time secret retrieval under concurrent requests",
-     "desc": "OTS Redis storage backend allows non-atomic one-time secret retrieval under concurrent requests",
+     "title": "CVE-2026-91110 — silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
+     "desc": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
      "tags": [
-      "go github.com/Luzifer/ots",
-      "published 2026-12-03"
-     ],
-     "link": "https://github.com/advisories/GHSA-92r4-rpw3-7cwm"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142644 — Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
-     "desc": "Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
-     "tags": [
-      "composer laravel/framework",
+      "composer silverstripe/framework",
       "published 2026-12-03",
-      "EPSS 0.6%"
+      "EPSS 0.2%"
      ],
-     "link": "https://github.com/advisories/GHSA-h84h-g58v-xg2h"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142649 — Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
-     "desc": "Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
-     "tags": [
-      "composer laravel/framework",
-      "published 2026-12-03",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-h2hg-mfj4-rg7q"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142643 — Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB",
-     "desc": "Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB",
-     "tags": [
-      "composer laravel/framework",
-      "published 2026-12-03",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-wwq3-m3j5-wv66"
+     "link": "https://github.com/advisories/GHSA-m5w3-5gq7-2crg"
     }
    ]
   },
@@ -350,7 +351,7 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "?Yes!?: A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+     "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
      "desc": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into…",
      "tags": [
       "2026-12-03"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:00:48.783Z",
+ "updated": "2026-12-03T23:00:52.725Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -533,20 +533,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
   },
   {
-   "id": "CVE-2026-65817",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Improper neutralization of special elements used in an os command ('os command injection') in Azure Managed Instance for Apache Cassandra allows an unauthorized attacker to execute code over an adjacent network.",
-   "published": "2026-11-23",
-   "cvss": 9.6,
-   "severity": "CRITICAL",
-   "vector": "Adjacent_network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65817",
-   "epss": 0.009
-  },
-  {
    "id": "CVE-2025-15660",
    "origin": "NVD",
    "product": "",
@@ -629,6 +615,20 @@
    "epss": 0.01
   },
   {
+   "id": "CVE-2026-60051",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
+   "published": "2026-12-03",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
+   "epss": 0.006
+  },
+  {
    "id": "CVE-2026-142624",
    "origin": "GHSA",
    "product": "composer laravel/framework",
@@ -644,19 +644,48 @@
    "epss": 0.004
   },
   {
-   "id": "CVE-2026-142642",
+   "id": "CVE-2026-74871",
    "origin": "GHSA",
-   "product": "composer laravel/framework",
-   "name": "Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
-   "desc": "Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
+   "product": "pip openssl_encrypt",
+   "name": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
+   "desc": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
+   "published": "2026-12-03",
+   "cvss": 6.2,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
+   "ghsaId": "GHSA-vxf9-vwp6-2w43",
+   "epss": 0.001
+  },
+  {
+   "id": "CVE-2026-91111",
+   "origin": "GHSA",
+   "product": "composer silverstripe/userforms",
+   "name": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
+   "desc": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
+   "published": "2026-12-03",
+   "cvss": 6.1,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-xp2r-69xx-wgx3",
+   "ghsaId": "GHSA-xp2r-69xx-wgx3"
+  },
+  {
+   "id": "CVE-2026-91110",
+   "origin": "GHSA",
+   "product": "composer silverstripe/framework",
+   "name": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
+   "desc": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
    "published": "2026-12-03",
    "cvss": 5.4,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-hv67-wfqj-w9xv",
-   "ghsaId": "GHSA-hv67-wfqj-w9xv",
-   "epss": 0.003
+   "url": "https://github.com/advisories/GHSA-m5w3-5gq7-2crg",
+   "ghsaId": "GHSA-m5w3-5gq7-2crg",
+   "epss": 0.002
   },
   {
    "id": "GHSA-6ppq-9x26-5r92",
@@ -729,36 +758,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-wwq3-m3j5-wv66",
    "ghsaId": "GHSA-wwq3-m3j5-wv66",
-   "epss": 0.004
-  },
-  {
-   "id": "CVE-2026-142623",
-   "origin": "GHSA",
-   "product": "composer laravel/framework",
-   "name": "Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
-   "desc": "Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
-   "published": "2026-12-03",
-   "cvss": 5.3,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-cgwv-q695-mj8g",
-   "ghsaId": "GHSA-cgwv-q695-mj8g",
-   "epss": 0.005
-  },
-  {
-   "id": "CVE-2026-142641",
-   "origin": "GHSA",
-   "product": "composer laravel/framework",
-   "name": "Laravel: File validation bypass via empty input field colliding with an upload in Request::all()",
-   "desc": "Laravel: File validation bypass via empty input field colliding with an upload in Request::all()",
-   "published": "2026-12-03",
-   "cvss": 5.3,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-hxc4-wvjf-r59p",
-   "ghsaId": "GHSA-hxc4-wvjf-r59p",
    "epss": 0.004
   }
  ]
