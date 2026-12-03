@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:00:47.959Z",
+ "updated": "2026-12-03T21:00:50.584Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -436,20 +436,6 @@
    "epss": 0.016
   },
   {
-   "id": "CVE-2026-115550",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
-   "published": "2026-12-03",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-18919",
    "origin": "NVD",
    "product": "",
@@ -534,6 +520,19 @@
    "epss": 0.017
   },
   {
+   "id": "CVE-2026-18168",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0,  and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to improper neutralization of user-controlled input during JavaScript evaluation.",
+   "published": "2026-12-03",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18168"
+  },
+  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -576,6 +575,45 @@
    "epss": 0.006
   },
   {
+   "id": "CVE-2026-18155",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
+   "published": "2026-12-03",
+   "cvss": 9.6,
+   "severity": "CRITICAL",
+   "vector": "Adjacent_network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+  },
+  {
+   "id": "CVE-2026-18158",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1  could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
+   "published": "2026-12-03",
+   "cvss": 9.6,
+   "severity": "CRITICAL",
+   "vector": "Adjacent_network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18158"
+  },
+  {
+   "id": "CVE-2026-18160",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+   "published": "2026-12-03",
+   "cvss": 9.6,
+   "severity": "CRITICAL",
+   "vector": "Adjacent_network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+  },
+  {
    "id": "CVE-2026-114203",
    "origin": "NVD",
    "product": "",
@@ -588,47 +626,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114203",
    "epss": 0.015
-  },
-  {
-   "id": "CVE-2026-137330",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain…",
-   "published": "2026-12-02",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
-   "epss": 0.01
-  },
-  {
-   "id": "CVE-2026-60051",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
-   "published": "2026-12-03",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
-   "epss": 0.006
-  },
-  {
-   "id": "CVE-2026-143966",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route. Attackers can send a PHP file as the 'audio' parameter with an audio Content-Type, bypassing disabled type checks…",
-   "published": "2026-12-03",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143966"
   },
   {
    "id": "CVE-2026-142624",
