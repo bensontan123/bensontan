@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:00:47.294Z",
+ "updated": "2026-12-03T11:00:53.403Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -334,6 +334,26 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+     "desc": "&#x26;#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#x26;#39;s Degree in Applied Cybersecurity (BACS) program &#x26;#x5b;1].",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33546"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
+     "desc": "",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33572"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
@@ -372,26 +392,6 @@
       "2026-12-03"
      ],
      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-     "desc": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a…",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-     "desc": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack.",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
     }
    ]
   }
