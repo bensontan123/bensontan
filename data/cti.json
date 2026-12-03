@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-03T18:00:50.302Z",
+ "updated": "2026-12-03T19:00:50.460Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
    "label": "Newly exploited — latest CISA KEV additions",
    "items": [
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-87887 — Acronis Acronis Backup Incorrect Authorization Vulnerability",
+     "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+     "tags": [
+      "Acronis Acronis Backup",
+      "KEV added 2026-12-03",
+      "remediate by 2026-12-17"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+    },
     {
      "cat": "KEV",
      "sev": "MEDIUM",
@@ -56,19 +68,6 @@
       "EPSS 71.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-    },
-    {
-     "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-     "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-     "tags": [
-      "Drupal Core",
-      "KEV added 2026-11-27",
-      "remediate by 2026-11-30",
-      "EPSS 5.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
     }
    ]
   },
@@ -278,58 +277,62 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-142647 — Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters",
-     "desc": "Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters",
+     "title": "CVE-2026-142649 — Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
+     "desc": "Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
+     "tags": [
+      "composer laravel/framework",
+      "published 2026-12-03",
+      "EPSS 0.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-h2hg-mfj4-rg7q"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142643 — Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB",
+     "desc": "Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB",
      "tags": [
       "composer laravel/framework",
       "published 2026-12-03",
       "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-6rv8-qj5v-p8ch"
+     "link": "https://github.com/advisories/GHSA-wwq3-m3j5-wv66"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-142652 — Agenta: SQL injection in tracing full-text content filter",
-     "desc": "Agenta: SQL injection in tracing full-text content filter",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142624 —  Laravel: Nested sometimes validation rules skipped when value is __missing__",
+     "desc": " Laravel: Nested sometimes validation rules skipped when value is __missing__",
      "tags": [
-      "pip agenta",
-      "published 2026-12-03"
+      "composer laravel/framework",
+      "published 2026-12-03",
+      "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-96p7-33vc-xgf2"
+     "link": "https://github.com/advisories/GHSA-f3ph-5p6j-34xr"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-142651 — WhoDB: Unauthenticated host file read through forged profile trust",
-     "desc": "WhoDB: Unauthenticated host file read through forged profile trust",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142623 — Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
+     "desc": "Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
      "tags": [
-      "go github.com/clidey/whodb/core",
-      "published 2026-12-03"
+      "composer laravel/framework",
+      "published 2026-12-03",
+      "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-2mwr-p8j5-rm33"
+     "link": "https://github.com/advisories/GHSA-cgwv-q695-mj8g"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-88991 — silverstripe/userforms allows server-side template injection in email subjects",
-     "desc": "silverstripe/userforms allows server-side template injection in email subjects",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142642 — Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
+     "desc": "Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
      "tags": [
-      "composer silverstripe/userforms",
-      "published 2026-12-03"
+      "composer laravel/framework",
+      "published 2026-12-03",
+      "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-8f3c-h6mw-83ch"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-88990 — symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates",
-     "desc": "symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates",
-     "tags": [
-      "composer symbiote/silverstripe-advancedworkflow",
-      "published 2026-12-03"
-     ],
-     "link": "https://github.com/advisories/GHSA-32cf-mp5x-gv7j"
+     "link": "https://github.com/advisories/GHSA-hv67-wfqj-w9xv"
     }
    ]
   },
