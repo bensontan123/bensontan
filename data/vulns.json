@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:00:49.283Z",
+ "updated": "2026-12-03T02:00:47.803Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -615,18 +615,47 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142150"
   },
   {
-   "id": "CVE-2026-107934",
+   "id": "CVE-2026-142691",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a service principal (such…",
-   "published": "2026-11-30",
-   "cvss": 9.1,
+   "desc": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass and path traversal vulnerability in htdocs/dav/fileserver.php that allows unauthenticated attackers to write arbitrary files when DAV_ALLOW_PUBLIC_DIR is enabled. Attackers can upload a file to the public directory, then MOVE…",
+   "published": "2026-12-03",
+   "cvss": 9.2,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934",
-   "epss": 0.006
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142691"
+  },
+  {
+   "id": "CVE-2026-135389",
+   "origin": "GHSA",
+   "product": "go github.com/pion/dtls/v2",
+   "name": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+   "desc": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+   "published": "2026-12-03",
+   "cvss": 9.1,
+   "severity": "CRITICAL",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p",
+   "ghsaId": "GHSA-hhpj-h56m-9f2p",
+   "epss": 0.007
+  },
+  {
+   "id": "CVE-2026-10054",
+   "origin": "GHSA",
+   "product": "npm @theia/core",
+   "name": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+   "desc": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+   "published": "2026-12-03",
+   "cvss": 8.8,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
+   "ghsaId": "GHSA-78g8-vm3p-97c6",
+   "epss": 0.002
   },
   {
    "id": "CVE-2026-69180",
@@ -643,6 +672,21 @@
    "ghsaId": "GHSA-v7c9-gjc9-fv7g"
   },
   {
+   "id": "CVE-2026-10055",
+   "origin": "GHSA",
+   "product": "npm @theia/core",
+   "name": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+   "desc": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+   "published": "2026-12-03",
+   "cvss": 8.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
+   "ghsaId": "GHSA-2m57-xxmh-v696",
+   "epss": 0.003
+  },
+  {
    "id": "CVE-2026-142612",
    "origin": "GHSA",
    "product": "composer laravel/framework",
@@ -657,19 +701,33 @@
    "ghsaId": "GHSA-8h64-cpq2-9h2g"
   },
   {
-   "id": "CVE-2026-64671",
+   "id": "CVE-2026-135390",
    "origin": "GHSA",
-   "product": "npm @waline/client",
-   "name": "Waline: UserList stored XSS via unescaped commenter fields",
-   "desc": "Waline: UserList stored XSS via unescaped commenter fields",
-   "published": "2026-12-02",
-   "cvss": 7.2,
+   "product": "go github.com/pion/dtls/v2",
+   "name": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+   "desc": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+   "published": "2026-12-03",
+   "cvss": 7.4,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99",
-   "ghsaId": "GHSA-7w94-hxwm-gg99",
-   "epss": 0.003
+   "url": "https://github.com/advisories/GHSA-cqhp-ggp7-58qj",
+   "ghsaId": "GHSA-cqhp-ggp7-58qj",
+   "epss": 0.006
+  },
+  {
+   "id": "GHSA-q5pw-pp6j-mvfc",
+   "origin": "GHSA",
+   "product": "actions Samsung/CredSweeper",
+   "name": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+   "desc": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+   "published": "2026-12-03",
+   "cvss": 7.1,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc",
+   "ghsaId": "GHSA-q5pw-pp6j-mvfc"
   },
   {
    "id": "CVE-2026-14535",
@@ -699,65 +757,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-cq3g-fj94-c8p3",
    "ghsaId": "GHSA-cq3g-fj94-c8p3"
-  },
-  {
-   "id": "CVE-2026-142590",
-   "origin": "GHSA",
-   "product": "rubygems rack",
-   "name": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
-   "desc": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
-   "published": "2026-12-02",
-   "cvss": 4.8,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-frgv-948x-h96g",
-   "ghsaId": "GHSA-frgv-948x-h96g"
-  },
-  {
-   "id": "CVE-2026-77132",
-   "origin": "GHSA",
-   "product": "composer typo3/cms-backend",
-   "name": "TYPO3 CMS backend exposes restricted page information through the localization wizard",
-   "desc": "TYPO3 CMS backend exposes restricted page information through the localization wizard",
-   "published": "2026-12-03",
-   "cvss": null,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-x5pg-547h-6r2p",
-   "ghsaId": "GHSA-x5pg-547h-6r2p",
-   "epss": 0.003
-  },
-  {
-   "id": "CVE-2026-135393",
-   "origin": "GHSA",
-   "product": "go github.com/pion/dtls",
-   "name": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
-   "desc": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
-   "published": "2026-12-02",
-   "cvss": null,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-qpgj-64qg-5m4r",
-   "ghsaId": "GHSA-qpgj-64qg-5m4r",
-   "epss": 0.006
-  },
-  {
-   "id": "CVE-2026-135391",
-   "origin": "GHSA",
-   "product": "go github.com/pion/dtls/v3",
-   "name": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
-   "desc": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
-   "published": "2026-12-02",
-   "cvss": null,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-jp25-wc3w-p9xp",
-   "ghsaId": "GHSA-jp25-wc3w-p9xp",
-   "epss": 0.006
   }
  ]
 }
