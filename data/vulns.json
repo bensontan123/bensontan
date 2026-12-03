@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:00:47.395Z",
+ "updated": "2026-12-03T05:00:50.411Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -528,6 +528,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75119"
   },
   {
+   "id": "CVE-2026-125618",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
+   "published": "2026-12-03",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618"
+  },
+  {
    "id": "CVE-2026-65817",
    "origin": "NVD",
    "product": "",
@@ -608,19 +621,6 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330"
-  },
-  {
-   "id": "CVE-2026-142489",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Weborf before 1.8 contains a CRLF injection vulnerability in auth_check_request() in auth.c that allows unauthenticated remote attackers to bypass the external authentication provider. Attackers can embed percent-encoded CRLF sequences in the request URI to forge the client IP, method, username and…",
-   "published": "2026-12-02",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142489"
   },
   {
    "id": "CVE-2026-135389",
