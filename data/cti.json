@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:00:47.395Z",
+ "updated": "2026-12-03T06:00:59.170Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -335,24 +335,14 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-     "desc": "&#x26;#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#x26;#39;s Degree in Applied Cybersecurity (BACS) program &#x26;#x5b;1].",
+     "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+     "desc": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a…",
      "tags": [
       "2026-12-03"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33546"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-     "desc": "",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33572"
+     "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
     },
     {
      "cat": "CISA",
@@ -365,34 +355,44 @@
      "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-     "desc": "People who&#x26;#39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames…",
+     "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+     "desc": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in…",
      "tags": [
       "2026-12-02"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33570"
+     "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-     "desc": "Over the past couple of months, we&#x27ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â whether in the form of identification of vulnerabilities in the Linux…",
+     "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+     "desc": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and…",
      "tags": [
       "2026-12-02"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33562"
+     "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
-     "desc": "",
+     "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+     "desc": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as…",
      "tags": [
       "2026-12-02"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33566"
+     "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+     "desc": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts…",
+     "tags": [
+      "2026-12-02"
+     ],
+     "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
     }
    ]
   }
