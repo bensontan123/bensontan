@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:00:52.709Z",
+ "updated": "2026-12-03T14:00:53.397Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -355,6 +355,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+     "desc": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to…",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Patches Take Weeks, Here's What to Do Until Then",
      "desc": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly…",
      "tags": [
@@ -381,16 +391,6 @@
       "2026-12-03"
      ],
      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-     "desc": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed…",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
     }
    ]
   }
