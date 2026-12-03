@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:00:50.460Z",
+ "updated": "2026-12-03T20:00:47.959Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -287,6 +287,22 @@
    "epss": 0.227
   },
   {
+   "id": "CVE-2026-87887",
+   "origin": "KEV",
+   "product": "Acronis Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+   "kevAdded": "2026-12-03",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "published": "2026-12-03",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+  },
+  {
    "id": "CVE-2025-41450",
    "origin": "KEV",
    "product": "Danfoss AK-SM 800A Series",
@@ -406,22 +422,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-87887",
-   "origin": "KEV",
-   "product": "Acronis Acronis Backup",
-   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-   "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-   "kevAdded": "2026-12-03",
-   "due": "2026-12-17",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
-  },
-  {
    "id": "CVE-2026-13136",
    "origin": "NVD",
    "product": "",
@@ -520,20 +520,6 @@
    "epss": 0.01
   },
   {
-   "id": "CVE-2026-121835",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary commands due to improper neutralization of special elements used in an OS command.",
-   "published": "2026-12-03",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121835",
-   "epss": 0.019
-  },
-  {
    "id": "CVE-2026-141455",
    "origin": "NVD",
    "product": "",
@@ -630,6 +616,19 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
    "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-143966",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route. Attackers can send a PHP file as the 'audio' parameter with an audio Content-Type, bypassing disabled type checks…",
+   "published": "2026-12-03",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143966"
   },
   {
    "id": "CVE-2026-142624",

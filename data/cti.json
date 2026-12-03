@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:00:50.460Z",
+ "updated": "2026-12-03T20:00:47.959Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-87887 — Acronis Acronis Backup Incorrect Authorization Vulnerability",
      "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
      "tags": [
