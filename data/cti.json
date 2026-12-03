@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:00:49.070Z",
+ "updated": "2026-12-03T13:00:52.709Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -355,6 +355,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Patches Take Weeks, Here's What to Do Until Then",
+     "desc": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly…",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
      "desc": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell…",
      "tags": [
@@ -381,16 +391,6 @@
       "2026-12-03"
      ],
      "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-     "desc": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858…",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
     }
    ]
   }
