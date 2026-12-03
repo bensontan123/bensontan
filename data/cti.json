@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:01:01.450Z",
+ "updated": "2026-12-03T18:00:50.302Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "MEDIUM",
      "title": "CVE-2026-125160 — TYPO3 CMS Information Disclosure Vulnerability",
      "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected…",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
      "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
      "tags": [
@@ -33,7 +33,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-120705 — OSGeo GeoServer XML Injection Vulnerability",
      "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
      "tags": [
@@ -46,7 +46,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
      "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
      "tags": [
@@ -59,7 +59,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
      "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
      "tags": [
@@ -77,7 +77,7 @@
    "items": [
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
      "tags": [
@@ -90,7 +90,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability",
      "desc": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
      "tags": [
@@ -103,7 +103,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-63077 — JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
      "desc": "JetBrains TeamCity contains a deserialization of untrusted data vulnerability that could allow unauthenticated remote code execution via the agent polling protocol.",
      "tags": [
@@ -116,7 +116,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "MEDIUM",
      "title": "CVE-2026-20316 — Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability",
      "desc": "Cisco Secure Firewall Management Center (FMC) formerly known as Firepower Management Center contains a use of hard-coded password vulnerability that could allow an unauthenticated, remote attacker to log in to an affected device using a low-privileged account to access sensitive data within the…",
      "tags": [
@@ -129,7 +129,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-15409 — SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability",
      "desc": "SonicWall SMA1000 Appliances contain a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to potentially cause the appliance to make requests to unintended location.",
      "tags": [
@@ -147,7 +147,7 @@
    "items": [
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
      "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
      "tags": [
@@ -160,7 +160,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-133968 — Project MONAI MONAI Label Path Traversal Vulnerability",
      "desc": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
      "tags": [
@@ -173,7 +173,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
      "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
      "tags": [
@@ -186,7 +186,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-129448 — Apache Roller Deserialization of Untrusted Data Vulnerability",
      "desc": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability…",
      "tags": [
@@ -199,7 +199,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-133469 — Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
      "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
      "tags": [
@@ -277,63 +277,59 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140000 — websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
-     "desc": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
-     "tags": [
-      "npm websocket-driver",
-      "published 2026-12-03",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-j7r2-xppq-m353"
-    },
-    {
-     "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-141556 — lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
-     "desc": "lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
+     "title": "CVE-2026-142647 — Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters",
+     "desc": "Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters",
      "tags": [
-      "pip lxml-html-clean",
+      "composer laravel/framework",
       "published 2026-12-03",
       "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-5gvf-7wqf-r4cv"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-141555 — lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
-     "desc": "lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
-     "tags": [
-      "pip lxml-html-clean",
-      "published 2026-12-03",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-vfhw-gfwp-vxfj"
+     "link": "https://github.com/advisories/GHSA-6rv8-qj5v-p8ch"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-14534 — Fickling safety checks can miss dangerous standard-library imports",
-     "desc": "Fickling safety checks can miss dangerous standard-library imports",
+     "title": "CVE-2026-142652 — Agenta: SQL injection in tracing full-text content filter",
+     "desc": "Agenta: SQL injection in tracing full-text content filter",
      "tags": [
-      "pip fickling",
-      "published 2026-12-03",
-      "EPSS 0.4%"
+      "pip agenta",
+      "published 2026-12-03"
      ],
-     "link": "https://github.com/advisories/GHSA-m6fh-58r7-x697"
+     "link": "https://github.com/advisories/GHSA-96p7-33vc-xgf2"
     },
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-141553 — termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
-     "desc": "termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
+     "sev": "HIGH",
+     "title": "CVE-2026-142651 — WhoDB: Unauthenticated host file read through forged profile trust",
+     "desc": "WhoDB: Unauthenticated host file read through forged profile trust",
      "tags": [
-      "pip termux-sync",
-      "published 2026-12-03",
-      "EPSS 0.3%"
+      "go github.com/clidey/whodb/core",
+      "published 2026-12-03"
      ],
-     "link": "https://github.com/advisories/GHSA-x9x8-xcv7-5x5g"
+     "link": "https://github.com/advisories/GHSA-2mwr-p8j5-rm33"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-88991 — silverstripe/userforms allows server-side template injection in email subjects",
+     "desc": "silverstripe/userforms allows server-side template injection in email subjects",
+     "tags": [
+      "composer silverstripe/userforms",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-8f3c-h6mw-83ch"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-88990 — symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates",
+     "desc": "symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates",
+     "tags": [
+      "composer symbiote/silverstripe-advancedworkflow",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-32cf-mp5x-gv7j"
     }
    ]
   },
@@ -341,64 +337,64 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "The Hacker News",
+     "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-     "desc": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe…",
+     "title": "?Yes!?: A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+     "desc": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into…",
      "tags": [
       "2026-12-03"
      ],
-     "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+     "link": "https://isc.sans.edu/diary/rss/33568"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+     "desc": "&#x26;#x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#x26;#39;s Degree in Applied Cybersecurity (BACS) program &#x26;#x5b;1].",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33546"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
+     "desc": "",
+     "tags": [
+      "2026-12-03"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33572"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-     "desc": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to…",
+     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+     "desc": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement…",
      "tags": [
       "2026-12-03"
      ],
-     "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
+     "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Patches Take Weeks, Here's What to Do Until Then",
-     "desc": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly…",
+     "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+     "desc": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign…",
      "tags": [
       "2026-12-03"
      ],
-     "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+     "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-     "desc": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell…",
+     "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+     "desc": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster…",
      "tags": [
       "2026-12-03"
      ],
-     "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-     "desc": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with…",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-     "desc": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed…",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+     "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
     }
    ]
   }
