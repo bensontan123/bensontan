@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:16:03.138Z",
+ "updated": "2026-12-04T04:00:47.051Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -546,19 +546,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
   },
   {
-   "id": "CVE-2026-139934",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
-   "published": "2026-12-04",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
-  },
-  {
    "id": "CVE-2025-15660",
    "origin": "NVD",
    "product": "",
@@ -613,17 +600,32 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
   },
   {
-   "id": "CVE-2026-118743",
+   "id": "CVE-2026-137330",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
-   "published": "2026-12-04",
-   "cvss": 9.6,
+   "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain…",
+   "published": "2026-12-02",
+   "cvss": 9.3,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743"
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
+   "epss": 0.01
+  },
+  {
+   "id": "CVE-2026-60051",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
+   "published": "2026-12-03",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-142610",
