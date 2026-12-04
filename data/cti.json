@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:00:47.363Z",
+ "updated": "2026-12-04T13:00:49.896Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -350,6 +350,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+     "desc": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history…",
+     "tags": [
+      "2026-12-04"
+     ],
+     "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
      "desc": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company…",
      "tags": [
@@ -386,16 +396,6 @@
       "2026-12-04"
      ],
      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-     "desc": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the…",
-     "tags": [
-      "2026-12-04"
-     ],
-     "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
     }
    ]
   }
