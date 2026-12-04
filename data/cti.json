@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:00:49.896Z",
+ "updated": "2026-12-04T14:00:51.688Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -338,16 +338,6 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
-     "desc": "",
-     "tags": [
-      "2026-12-04"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33574"
-    },
-    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -396,6 +386,16 @@
       "2026-12-04"
      ],
      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+     "desc": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the…",
+     "tags": [
+      "2026-12-04"
+     ],
+     "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
     }
    ]
   }
