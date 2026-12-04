@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-03T10:00:47.294Z",
+ "updated": "2026-12-04T03:00:49.109Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-04",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Android Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Android. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, sensitive information disclosure and remote code execution…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/android-multiple-vulnerabilities_20261204"
+  },
+  {
+   "date": "2026-12-04",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Google Chrome Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Google Chrome. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass, sensitive information disclosure, remote code…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261204"
+  },
+  {
+   "date": "2026-12-04",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Synology Products Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Synology products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, sensitive information disclosure and data manipulation on the targeted…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/synology-products-multiple-vulnerabilities_20261204"
+  },
   {
    "date": "2026-12-03",
    "region": "HK",
@@ -91,17 +124,6 @@
    "link": "https://www.hkcert.org/security-bulletin/suse-linux-kernel-multiple-vulnerabilities_20261201"
   },
   {
-   "date": "2026-12-01",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Ubuntu Linux Kernel Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in Ubuntu Linux Kernel. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/ubuntu-linux-kernel-multiple-vulnerabilities_20261201"
-  },
-  {
    "date": "2026-11-30",
    "region": "CN",
    "cat": "News",
@@ -125,17 +147,6 @@
   },
   {
    "date": "2026-11-27",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "MongoDB Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in MongoDB. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/mongodb-multiple-vulnerabilities_20261127"
-  },
-  {
-   "date": "2026-11-27",
    "region": "CN",
    "cat": "News",
    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
@@ -155,17 +166,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-171"
-  },
-  {
-   "date": "2026-11-26",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Drupal Security Restriction Bypass Vulnerability",
-   "desc": "A vulnerability was identified in Drupal Core. A remote attacker could exploit this vulnerability to trigger elevation of privilege, security restriction bypass and data manipulation on the targeted system. Note: CVE-2026-136716 is being…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/drupal-security-restriction-bypass-vulnerability_20261126"
   },
   {
    "date": "2026-11-26",
