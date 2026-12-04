@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:00:51.022Z",
+ "updated": "2026-12-04T07:00:47.656Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -600,31 +600,32 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143966"
   },
   {
-   "id": "CVE-2026-142150",
+   "id": "CVE-2026-137456",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "CodeIgniter4 before 4.7.6 contains an SQL injection vulnerability in Query::matchNamedBinds(), which substitutes named :name: bind placeholders across the entire SQL text, including values already escaped into string literals. Remote attackers who can inject a :name: placeholder into a subquery…",
-   "published": "2026-12-02",
-   "cvss": 9.2,
-   "severity": "CRITICAL",
-   "vector": "Network / High / None",
+   "desc": "FreeRDP before 3.33.0 contains an integer overflow in the client GDI handling of accumulated drawing-order bounds: wrapped INT32 coordinates yield a zero-width clip region that causes clipping to be skipped in gdi_FillRect. A malicious RDP server can send many ORDER_BOUNDS orders followed by an…",
+   "published": "2026-11-26",
+   "cvss": 8.8,
+   "severity": "HIGH",
+   "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142150",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137456",
    "epss": 0.006
   },
   {
-   "id": "CVE-2026-144579",
+   "id": "CVE-2026-142097",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "curl_cffi 0.15.0 through 0.17.0 contains a server-side request forgery protection bypass in allow_redirects='safe' mode because is_internal_ip() omits 0.0.0.0 and IPv4-mapped IPv6 addresses. Malicious remote servers can redirect requests to 0.0.0.0 or ::ffff:-prefixed addresses to reach loopback…",
-   "published": "2026-12-04",
-   "cvss": 9.2,
-   "severity": "CRITICAL",
+   "desc": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc that mishandles requests prefixed with CRLFCRLF. Remote unauthenticated attackers can make getContent() return up to 64 KB of heap memory, leaking other connections' Authorization…",
+   "published": "2026-12-02",
+   "cvss": 8.8,
+   "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144579"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142097",
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-142610",
