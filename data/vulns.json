@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:00:47.051Z",
+ "updated": "2026-12-04T06:00:51.022Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -505,20 +505,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-119106",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
-   "published": "2026-12-03",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106",
-   "epss": 0.01
-  },
-  {
    "id": "CVE-2026-141455",
    "origin": "NVD",
    "product": "",
@@ -531,19 +517,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
    "epss": 0.017
-  },
-  {
-   "id": "CVE-2026-108183",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced Job Scheduler for i. By sending specially crafted network requests to the service, a bad actor could exploit this vulnerability to execute arbitrary operating system commands.",
-   "published": "2026-12-03",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
   },
   {
    "id": "CVE-2025-15660",
@@ -600,20 +573,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
   },
   {
-   "id": "CVE-2026-137330",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain…",
-   "published": "2026-12-02",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
-   "epss": 0.01
-  },
-  {
    "id": "CVE-2026-60051",
    "origin": "NVD",
    "product": "",
@@ -626,6 +585,46 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
    "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-143966",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route. Attackers can send a PHP file as the 'audio' parameter with an audio Content-Type, bypassing disabled type checks…",
+   "published": "2026-12-03",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143966"
+  },
+  {
+   "id": "CVE-2026-142150",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "CodeIgniter4 before 4.7.6 contains an SQL injection vulnerability in Query::matchNamedBinds(), which substitutes named :name: bind placeholders across the entire SQL text, including values already escaped into string literals. Remote attackers who can inject a :name: placeholder into a subquery…",
+   "published": "2026-12-02",
+   "cvss": 9.2,
+   "severity": "CRITICAL",
+   "vector": "Network / High / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142150",
+   "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-144579",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "curl_cffi 0.15.0 through 0.17.0 contains a server-side request forgery protection bypass in allow_redirects='safe' mode because is_internal_ip() omits 0.0.0.0 and IPv4-mapped IPv6 addresses. Malicious remote servers can redirect requests to 0.0.0.0 or ::ffff:-prefixed addresses to reach loopback…",
+   "published": "2026-12-04",
+   "cvss": 9.2,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144579"
   },
   {
    "id": "CVE-2026-142610",
