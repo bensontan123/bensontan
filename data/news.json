@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:00:51.956Z",
+ "updated": "2026-12-04T18:00:47.940Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -67,17 +67,6 @@
     "BleepingComputer"
    ],
    "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
-  },
-  {
-   "date": "2026-12-04",
-   "region": "CN",
-   "cat": "News",
-   "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
-   "desc": "Chinese-speaking hackers have targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, Kaspersky researchers said.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/china-hackers-russia-belarus"
   },
   {
    "date": "2026-12-03",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
+  },
+  {
+   "date": "2026-10-14",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases October 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
   }
  ]
 }
