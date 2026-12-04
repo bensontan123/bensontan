@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:00:52.725Z",
+ "updated": "2026-12-04T00:00:50.062Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,62 +276,61 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142637 — Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
-     "desc": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
+     "sev": "HIGH",
+     "title": "CVE-2026-144292 — DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+     "desc": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
      "tags": [
-      "composer laravel/framework",
-      "published 2026-12-03",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-ch34-gjmh-c4hp"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-74870 — openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
-     "desc": "openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
-     "tags": [
-      "pip openssl-encrypt",
-      "published 2026-12-03",
-      "EPSS 0.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-74871 — openssl-encrypt sequential XOR cancels the last key-derivation stage",
-     "desc": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
-     "tags": [
-      "pip openssl_encrypt",
-      "published 2026-12-03",
-      "EPSS 0.1%"
-     ],
-     "link": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-91111 — silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
-     "desc": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
-     "tags": [
-      "composer silverstripe/userforms",
+      "npm dompurify",
       "published 2026-12-03"
      ],
-     "link": "https://github.com/advisories/GHSA-xp2r-69xx-wgx3"
+     "link": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-142592 — Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",
+     "desc": "Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",
+     "tags": [
+      "rubygems rack",
+      "published 2026-12-03",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-58mf-c3jj-277p"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-91110 — silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
-     "desc": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
+     "title": "CVE-2026-142591 — Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",
+     "desc": "Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",
      "tags": [
-      "composer silverstripe/framework",
+      "rubygems rack",
       "published 2026-12-03",
-      "EPSS 0.2%"
+      "EPSS 0.6%"
      ],
-     "link": "https://github.com/advisories/GHSA-m5w3-5gq7-2crg"
+     "link": "https://github.com/advisories/GHSA-f7cc-57h7-qrcg"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-xj2x-f8qw-37mr — bcrypt: Non-ASCII hash input can cause verification panic",
+     "desc": "bcrypt: Non-ASCII hash input can cause verification panic",
+     "tags": [
+      "rust bcrypt",
+      "published 2026-12-03"
+     ],
+     "link": "https://github.com/advisories/GHSA-xj2x-f8qw-37mr"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142593 — Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
+     "desc": "Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
+     "tags": [
+      "rubygems rack",
+      "published 2026-12-03",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-mhj6-xc86-54m8"
     }
    ]
   },
