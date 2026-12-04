@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:01:00.568Z",
+ "updated": "2026-12-04T21:00:46.449Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -10,8 +10,8 @@
  "catalogCount": 1814,
  "counts": {
   "kev": 24,
-  "nvd": 15,
-  "ghsa": 9
+  "nvd": 13,
+  "ghsa": 11
  },
  "items": [
   {
@@ -437,20 +437,6 @@
    "epss": 0.016
   },
   {
-   "id": "CVE-2026-133300",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-   "published": "2026-12-04",
-   "cvss": 10,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
-   "epss": 0.014
-  },
-  {
    "id": "CVE-2026-130609",
    "origin": "NVD",
    "product": "",
@@ -534,32 +520,6 @@
    "epss": 0.007
   },
   {
-   "id": "CVE-2026-145025",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Grav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP parse_url() but places the raw string in password reset links, so a backslash-containing URL passes the host check while browsers resolve it to an attacker host. An unauthenticated attacker who…",
-   "published": "2026-12-04",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / Passive",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145025"
-  },
-  {
-   "id": "CVE-2026-145039",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability in the protyle asset picker's renderAssetList, which inserts unescaped asset filenames via innerHTML. Attackers can supply a .sy.zip import with a malicious filename that runs script when the victim opens the asset picker…",
-   "published": "2026-12-04",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / Passive",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145039"
-  },
-  {
    "id": "CVE-2026-60051",
    "origin": "NVD",
    "product": "",
@@ -625,6 +585,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142150",
    "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-141471",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Mongoose is an embedded web server and network library. From 7.17 until 7.24, Mongoose's MG_TLS_BUILTIN client in src/tls_builtin.c can accept an attacker-controlled server certificate chain when configured with a single DER CA certificate and processing a peer-provided chain, because…",
+   "published": "2026-12-01",
+   "cvss": 9.1,
+   "severity": "CRITICAL",
+   "vector": "Network / High / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141471",
+   "epss": 0.004
   },
   {
    "id": "CVE-2026-137197",
@@ -759,6 +733,36 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-xj2x-f8qw-37mr",
    "ghsaId": "GHSA-xj2x-f8qw-37mr"
+  },
+  {
+   "id": "CVE-2026-142593",
+   "origin": "GHSA",
+   "product": "rubygems rack",
+   "name": "Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
+   "desc": "Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
+   "published": "2026-12-03",
+   "cvss": 5.3,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-mhj6-xc86-54m8",
+   "ghsaId": "GHSA-mhj6-xc86-54m8",
+   "epss": 0.008
+  },
+  {
+   "id": "CVE-2026-142637",
+   "origin": "GHSA",
+   "product": "composer laravel/framework",
+   "name": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
+   "desc": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
+   "published": "2026-12-03",
+   "cvss": 4.8,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-ch34-gjmh-c4hp",
+   "ghsaId": "GHSA-ch34-gjmh-c4hp",
+   "epss": 0.003
   }
  ]
 }

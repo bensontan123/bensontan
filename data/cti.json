@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:01:00.568Z",
+ "updated": "2026-12-04T21:00:46.449Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -229,17 +229,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-133300 — advisory",
-     "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-     "tags": [
-      "published 2026-12-04",
-      "EPSS 1.4%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-130609 — advisory",
      "desc": "Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Cross Frame Scripting (XFS).\n\nThis issue affects DİA ERP: before e300928f495bdcd09298d641f008d713584a024a.",
      "tags": [
@@ -268,6 +257,17 @@
       "EPSS 15.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-141455 — advisory",
+     "desc": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient…",
+     "tags": [
+      "published 2026-12-03",
+      "EPSS 1.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
     }
    ]
   },
@@ -340,6 +340,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "desc": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource…",
+     "tags": [
+      "2026-12-04"
+     ],
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
@@ -388,16 +398,6 @@
       "2026-12-04"
      ],
      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-     "desc": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling…",
-     "tags": [
-      "2026-12-04"
-     ],
-     "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
     }
    ]
   }
