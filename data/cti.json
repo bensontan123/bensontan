@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:00:46.776Z",
+ "updated": "2026-12-04T09:00:47.456Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -212,65 +212,6 @@
    ]
   },
   {
-   "label": "High-severity CVEs just published (NVD)",
-   "items": [
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-13136 — advisory",
-     "desc": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-     "tags": [
-      "published 2026-12-03",
-      "EPSS 1.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133300 — advisory",
-     "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-     "tags": [
-      "published 2026-12-04"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-18919 — advisory",
-     "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-     "tags": [
-      "published 2026-12-03",
-      "EPSS 0.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-19214 — advisory",
-     "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-     "tags": [
-      "published 2026-12-03",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-19215 — advisory",
-     "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-     "tags": [
-      "published 2026-12-03",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215"
-    }
-   ]
-  },
-  {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
     {
@@ -380,22 +321,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Woolworths discloses data breach affecting 14 million Australians",
+     "desc": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians.",
+     "tags": [
+      "2026-12-04"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
      "desc": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
      "tags": [
       "2026-12-04"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-     "desc": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information.",
-     "tags": [
-      "2026-12-04"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
     }
    ]
   }
