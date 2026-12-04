@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:00:53.580Z",
+ "updated": "2026-12-04T23:01:00.719Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -229,16 +229,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-130609 — advisory",
-     "desc": "Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Cross Frame Scripting (XFS).\n\nThis issue affects DİA ERP: before e300928f495bdcd09298d641f008d713584a024a.",
-     "tags": [
-      "published 2026-12-04"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130609"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-18919 — advisory",
      "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
@@ -268,6 +258,17 @@
       "EPSS 1.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2025-15660 — advisory",
+     "desc": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "tags": [
+      "published 2026-12-03",
+      "EPSS 0.8%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
     }
    ]
   },
@@ -277,62 +278,57 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-144303 — websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
-     "desc": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+     "title": "CVE-2026-145366 — Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
+     "desc": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
      "tags": [
-      "npm websocket-driver",
-      "published 2026-12-04",
-      "EPSS 0.9%"
+      "go istio.io/istio",
+      "published 2026-12-04"
      ],
-     "link": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c"
+     "link": "https://github.com/advisories/GHSA-jjv7-h974-mjch"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-145367 — Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
+     "desc": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
+     "tags": [
+      "go istio.io/istio",
+      "published 2026-12-04"
+     ],
+     "link": "https://github.com/advisories/GHSA-2crx-44xc-8wq7"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-144302 — websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
-     "desc": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+     "title": "CVE-2026-145371 — Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+     "desc": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
      "tags": [
-      "npm websocket-driver",
-      "published 2026-12-04",
-      "EPSS 0.9%"
+      "go istio.io/istio",
+      "published 2026-12-04"
      ],
-     "link": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv"
+     "link": "https://github.com/advisories/GHSA-g435-phf9-7g5m"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-144306 — Socket.IO: Engine.IO DoS via memory exhaustion",
-     "desc": "Socket.IO: Engine.IO DoS via memory exhaustion",
+     "title": "CVE-2026-145368 — Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+     "desc": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
      "tags": [
-      "npm engine.io",
-      "published 2026-12-04",
-      "EPSS 0.8%"
+      "go istio.io/istio",
+      "published 2026-12-04"
      ],
-     "link": "https://github.com/advisories/GHSA-c8pq-854x-25q2"
+     "link": "https://github.com/advisories/GHSA-r567-vfff-9c27"
     },
     {
      "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-141514 — minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
-     "desc": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+     "sev": "HIGH",
+     "title": "CVE-2026-145372 — istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
+     "desc": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
      "tags": [
-      "npm minimatch",
-      "published 2026-12-04",
-      "EPSS 0.6%"
+      "go istio.io/istio",
+      "published 2026-12-04"
      ],
-     "link": "https://github.com/advisories/GHSA-3924-r96c-gp9w"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-141548 — pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
-     "desc": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
-     "tags": [
-      "pip pymonocypher",
-      "published 2026-12-04",
-      "EPSS 0.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-q7gf-2v9f-xq2p"
+     "link": "https://github.com/advisories/GHSA-vwc3-94w5-r373"
     }
    ]
   },
