@@ -1,19 +1,36 @@
 {
- "updated": "2026-12-04T18:00:47.940Z",
+ "updated": "2026-12-04T20:01:00.568Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
   "NVD",
   "GHSA"
  ],
- "catalogVersion": "2026.12.03",
- "catalogCount": 1811,
+ "catalogVersion": "2026.12.04",
+ "catalogCount": 1814,
  "counts": {
   "kev": 24,
   "nvd": 15,
   "ghsa": 9
  },
  "items": [
+  {
+   "id": "CVE-2026-139934",
+   "origin": "KEV",
+   "product": "Microsoft Azure API Management (APIM)",
+   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+   "kevAdded": "2026-12-04",
+   "due": "2026-12-07",
+   "ransomware": false,
+   "published": "2026-12-04",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+   "epss": 0.015
+  },
   {
    "id": "CVE-2026-136716",
    "origin": "KEV",
@@ -134,38 +151,38 @@
    "epss": 0.629
   },
   {
-   "id": "CVE-2026-129448",
+   "id": "CVE-2026-80325",
    "origin": "KEV",
-   "product": "Apache Roller",
-   "name": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-   "desc": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability…",
-   "kevAdded": "2026-11-20",
-   "due": "2026-11-23",
+   "product": "Ping Identity PingIDM",
+   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "desc": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+   "kevAdded": "2026-12-04",
+   "due": "2026-12-07",
    "ransomware": false,
-   "published": "2026-11-17",
-   "cvss": 9.8,
+   "published": "2026-12-02",
+   "cvss": 9.3,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
-   "epss": 0.518
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+   "epss": 0.007
   },
   {
-   "id": "CVE-2026-123890",
+   "id": "CVE-2026-80326",
    "origin": "KEV",
-   "product": "Broadcom VMware vCenter",
-   "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "desc": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
-   "kevAdded": "2026-11-20",
-   "due": "2026-11-23",
+   "product": "Ping Identity PingIDM",
+   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "desc": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+   "kevAdded": "2026-12-04",
+   "due": "2026-12-07",
    "ransomware": false,
-   "published": "2026-11-19",
-   "cvss": 9.8,
+   "published": "2026-12-02",
+   "cvss": 9.3,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
-   "epss": 0.049
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-61500",
@@ -335,23 +352,6 @@
    "vector": "Network / High / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-   "epss": 0.011
-  },
-  {
-   "id": "CVE-2025-42884",
-   "origin": "KEV",
-   "product": "SAP NetWeaver",
-   "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-   "desc": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
-   "kevAdded": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "published": "2025-11-11",
-   "cvss": 6.5,
-   "severity": "MEDIUM",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884",
    "epss": 0.011
   },
   {
@@ -627,6 +627,21 @@
    "epss": 0.006
   },
   {
+   "id": "CVE-2026-137197",
+   "origin": "GHSA",
+   "product": "npm cross-spawn",
+   "name": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+   "desc": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+   "published": "2026-12-04",
+   "cvss": 8.1,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+   "ghsaId": "GHSA-w3gc-668g-rf8f",
+   "epss": 0.008
+  },
+  {
    "id": "CVE-2026-142610",
    "origin": "GHSA",
    "product": "composer laravel/framework",
@@ -744,21 +759,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-xj2x-f8qw-37mr",
    "ghsaId": "GHSA-xj2x-f8qw-37mr"
-  },
-  {
-   "id": "CVE-2026-142593",
-   "origin": "GHSA",
-   "product": "rubygems rack",
-   "name": "Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
-   "desc": "Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
-   "published": "2026-12-03",
-   "cvss": 5.3,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-mhj6-xc86-54m8",
-   "ghsaId": "GHSA-mhj6-xc86-54m8",
-   "epss": 0.008
   }
  ]
 }
