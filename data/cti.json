@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:00:49.109Z",
+ "updated": "2026-12-04T05:00:47.885Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -348,6 +348,16 @@
      "link": "https://isc.sans.edu/diary/rss/33574"
     },
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux…",
+     "tags": [
+      "2026-12-04"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
@@ -386,16 +396,6 @@
       "2026-12-03"
      ],
      "link": "https://isc.sans.edu/diary/rss/33546"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-     "desc": "",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33572"
     }
    ]
   }

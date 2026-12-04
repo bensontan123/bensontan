@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:00:49.109Z",
+ "updated": "2026-12-04T05:00:47.885Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -168,17 +168,6 @@
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-171"
   },
   {
-   "date": "2026-11-26",
-   "region": "KR",
-   "cat": "News",
-   "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-   "desc": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
-  },
-  {
    "date": "2026-11-25",
    "region": "SG",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260026.html"
+  },
+  {
+   "date": "2026-09-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases September 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260025.html"
   }
  ]
 }
