@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:00:50.062Z",
+ "updated": "2026-12-04T01:16:03.138Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -228,6 +228,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-133300 — advisory",
+     "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+     "tags": [
+      "published 2026-12-04"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-18919 — advisory",
      "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
@@ -257,23 +267,60 @@
       "EPSS 0.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-19216 — advisory",
-     "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-     "tags": [
-      "published 2026-12-03",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-137198 — cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "desc": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+     "tags": [
+      "npm cross-spawn",
+      "published 2026-12-04",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-142610 — Laravel: Numeric validation can exhaust resources via extreme exponent input",
+     "desc": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+     "tags": [
+      "composer laravel/framework",
+      "published 2026-12-04",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-c25c-x5r7-2v5m"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142595 — Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+     "desc": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+     "tags": [
+      "npm mongoose",
+      "published 2026-12-04",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-142596 — Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+     "desc": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+     "tags": [
+      "npm mongoose",
+      "published 2026-12-04",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq"
+    },
     {
      "cat": "GHSA",
      "sev": "HIGH",
@@ -284,59 +331,22 @@
       "published 2026-12-03"
      ],
      "link": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-142592 — Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",
-     "desc": "Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",
-     "tags": [
-      "rubygems rack",
-      "published 2026-12-03",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-58mf-c3jj-277p"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142591 — Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",
-     "desc": "Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",
-     "tags": [
-      "rubygems rack",
-      "published 2026-12-03",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-f7cc-57h7-qrcg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-xj2x-f8qw-37mr — bcrypt: Non-ASCII hash input can cause verification panic",
-     "desc": "bcrypt: Non-ASCII hash input can cause verification panic",
-     "tags": [
-      "rust bcrypt",
-      "published 2026-12-03"
-     ],
-     "link": "https://github.com/advisories/GHSA-xj2x-f8qw-37mr"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142593 — Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
-     "desc": "Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
-     "tags": [
-      "rubygems rack",
-      "published 2026-12-03",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-mhj6-xc86-54m8"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+     "desc": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information.",
+     "tags": [
+      "2026-12-04"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
     {
      "cat": "CISA",
      "sev": "NEWS",
@@ -386,16 +396,6 @@
       "2026-12-03"
      ],
      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-     "desc": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI…",
-     "tags": [
-      "2026-12-03"
-     ],
-     "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
     }
    ]
   }

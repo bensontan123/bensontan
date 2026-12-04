@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:00:50.062Z",
+ "updated": "2026-12-04T01:16:03.138Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -436,6 +436,19 @@
    "epss": 0.016
   },
   {
+   "id": "CVE-2026-133300",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+   "published": "2026-12-04",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
+  },
+  {
    "id": "CVE-2026-18919",
    "origin": "NVD",
    "product": "",
@@ -533,6 +546,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183"
   },
   {
+   "id": "CVE-2026-139934",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+   "published": "2026-12-04",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+  },
+  {
    "id": "CVE-2025-15660",
    "origin": "NVD",
    "product": "",
@@ -587,46 +613,47 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
   },
   {
-   "id": "CVE-2026-114203",
+   "id": "CVE-2026-118743",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "An Improper Neutralization of Special Elements used in an OS Command（'OS Command Injection') in the ASUS GPU Tweak III allows a remote user to execute arbitrary OS commands via a crafted request to an HTTP endpoint of the service.\nRefer to the '\nSecurity Update for ASUS GPU Tweak III  ' section on…",
-   "published": "2026-11-24",
-   "cvss": 9.3,
+   "desc": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+   "published": "2026-12-04",
+   "cvss": 9.6,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114203",
-   "epss": 0.015
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743"
   },
   {
-   "id": "CVE-2026-137330",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain…",
-   "published": "2026-12-02",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
-   "epss": 0.01
+   "id": "CVE-2026-142610",
+   "origin": "GHSA",
+   "product": "composer laravel/framework",
+   "name": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+   "desc": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+   "published": "2026-12-04",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-c25c-x5r7-2v5m",
+   "ghsaId": "GHSA-c25c-x5r7-2v5m",
+   "epss": 0.007
   },
   {
-   "id": "CVE-2026-60051",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
-   "published": "2026-12-03",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
-   "epss": 0.006
+   "id": "CVE-2026-142596",
+   "origin": "GHSA",
+   "product": "npm mongoose",
+   "name": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+   "desc": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+   "published": "2026-12-04",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
+   "ghsaId": "GHSA-xfcm-rmv3-crmq",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-142592",
@@ -644,6 +671,21 @@
    "epss": 0.006
   },
   {
+   "id": "CVE-2026-137198",
+   "origin": "GHSA",
+   "product": "npm cross-spawn",
+   "name": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+   "desc": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+   "published": "2026-12-04",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+   "ghsaId": "GHSA-m6qr-m48x-3xhh",
+   "epss": 0.006
+  },
+  {
    "id": "CVE-2026-144292",
    "origin": "GHSA",
    "product": "npm dompurify",
@@ -658,48 +700,19 @@
    "ghsaId": "GHSA-hrxw-jjj6-2g2j"
   },
   {
-   "id": "CVE-2026-74871",
+   "id": "CVE-2026-142595",
    "origin": "GHSA",
-   "product": "pip openssl_encrypt",
-   "name": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
-   "desc": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
-   "published": "2026-12-03",
-   "cvss": 6.2,
+   "product": "npm mongoose",
+   "name": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+   "desc": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+   "published": "2026-12-04",
+   "cvss": 6.5,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
-   "ghsaId": "GHSA-vxf9-vwp6-2w43",
-   "epss": 0.001
-  },
-  {
-   "id": "CVE-2026-91111",
-   "origin": "GHSA",
-   "product": "composer silverstripe/userforms",
-   "name": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
-   "desc": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
-   "published": "2026-12-03",
-   "cvss": 6.1,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-xp2r-69xx-wgx3",
-   "ghsaId": "GHSA-xp2r-69xx-wgx3"
-  },
-  {
-   "id": "CVE-2026-91110",
-   "origin": "GHSA",
-   "product": "composer silverstripe/framework",
-   "name": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
-   "desc": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
-   "published": "2026-12-03",
-   "cvss": 5.4,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-m5w3-5gq7-2crg",
-   "ghsaId": "GHSA-m5w3-5gq7-2crg",
-   "epss": 0.002
+   "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
+   "ghsaId": "GHSA-25v4-hrwm-qj9f",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-142591",
@@ -744,21 +757,6 @@
    "url": "https://github.com/advisories/GHSA-mhj6-xc86-54m8",
    "ghsaId": "GHSA-mhj6-xc86-54m8",
    "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-142637",
-   "origin": "GHSA",
-   "product": "composer laravel/framework",
-   "name": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
-   "desc": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
-   "published": "2026-12-03",
-   "cvss": 4.8,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-ch34-gjmh-c4hp",
-   "ghsaId": "GHSA-ch34-gjmh-c4hp",
-   "epss": 0.003
   }
  ]
 }
