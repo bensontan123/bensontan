@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:00:46.449Z",
+ "updated": "2026-12-04T22:00:53.580Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,62 +277,62 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-137197 — cross-spawn: Command injection on Windows when the command is not a plain program name or path",
-     "desc": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+     "title": "CVE-2026-144303 — websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+     "desc": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
      "tags": [
-      "npm cross-spawn",
-      "published 2026-12-04",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-w3gc-668g-rf8f"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-137198 — cross-spawn: Argument injection on Windows via backslashes before a double quote",
-     "desc": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
-     "tags": [
-      "npm cross-spawn",
+      "npm websocket-driver",
       "published 2026-12-04",
       "EPSS 0.9%"
      ],
-     "link": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh"
+     "link": "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-142610 — Laravel: Numeric validation can exhaust resources via extreme exponent input",
-     "desc": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+     "title": "CVE-2026-144302 — websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+     "desc": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
      "tags": [
-      "composer laravel/framework",
+      "npm websocket-driver",
       "published 2026-12-04",
-      "EPSS 0.7%"
+      "EPSS 0.9%"
      ],
-     "link": "https://github.com/advisories/GHSA-c25c-x5r7-2v5m"
+     "link": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv"
     },
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142595 — Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
-     "desc": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+     "sev": "HIGH",
+     "title": "CVE-2026-144306 — Socket.IO: Engine.IO DoS via memory exhaustion",
+     "desc": "Socket.IO: Engine.IO DoS via memory exhaustion",
      "tags": [
-      "npm mongoose",
+      "npm engine.io",
       "published 2026-12-04",
       "EPSS 0.8%"
      ],
-     "link": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f"
+     "link": "https://github.com/advisories/GHSA-c8pq-854x-25q2"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-142596 — Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
-     "desc": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+     "sev": "LOW",
+     "title": "CVE-2026-141514 — minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+     "desc": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
      "tags": [
-      "npm mongoose",
+      "npm minimatch",
       "published 2026-12-04",
-      "EPSS 0.7%"
+      "EPSS 0.6%"
      ],
-     "link": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq"
+     "link": "https://github.com/advisories/GHSA-3924-r96c-gp9w"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-141548 — pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
+     "desc": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
+     "tags": [
+      "pip pymonocypher",
+      "published 2026-12-04",
+      "EPSS 0.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-q7gf-2v9f-xq2p"
     }
    ]
   },
