@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:00:51.688Z",
+ "updated": "2026-12-04T17:00:51.956Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -212,17 +212,6 @@
    "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
   },
   {
-   "date": "2026-11-27",
-   "region": "CN",
-   "cat": "News",
-   "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-   "desc": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
-  },
-  {
    "date": "2026-11-26",
    "region": "SG",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-168"
+  },
+  {
+   "date": "2026-11-11",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }
