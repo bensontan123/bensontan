@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:00:45.034Z",
+ "updated": "2026-12-05T09:00:46.536Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -367,26 +367,6 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     },
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-     "desc": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#x26;#39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java…",
-     "tags": [
-      "2026-12-04"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33576"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
-     "desc": "",
-     "tags": [
-      "2026-12-04"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33574"
-    },
-    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -395,6 +375,26 @@
       "2026-12-04"
      ],
      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+     "desc": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history…",
+     "tags": [
+      "2026-12-04"
+     ],
+     "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+     "desc": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company…",
+     "tags": [
+      "2026-12-04"
+     ],
+     "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
     }
    ]
   }
