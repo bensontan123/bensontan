@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:00:46.618Z",
+ "updated": "2026-12-05T16:00:45.708Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -388,12 +388,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-     "desc": "",
+     "title": "GL.iNet admits using reverse shells on routers during breach response",
+     "desc": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.",
      "tags": [
       "2026-12-05"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+     "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:52:19.368Z",
+ "updated": "2026-12-05T16:00:45.708Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -10,8 +10,8 @@
  "catalogCount": 1814,
  "counts": {
   "kev": 24,
-  "nvd": 13,
-  "ghsa": 11
+  "nvd": 14,
+  "ghsa": 10
  },
  "items": [
   {
@@ -533,6 +533,19 @@
    "epss": 0.007
   },
   {
+   "id": "CVE-2026-144937",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
+   "published": "2026-12-05",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937"
+  },
+  {
    "id": "CVE-2026-60051",
    "origin": "NVD",
    "product": "",
@@ -739,21 +752,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
    "ghsaId": "GHSA-5qxg-3g64-7g62",
-   "epss": 0.003
-  },
-  {
-   "id": "CVE-2026-144342",
-   "origin": "GHSA",
-   "product": "pip filelock",
-   "name": "filelock: Read-only local account can stall strict lock acquisition on Windows",
-   "desc": "filelock: Read-only local account can stall strict lock acquisition on Windows",
-   "published": "2026-12-04",
-   "cvss": 2.5,
-   "severity": "LOW",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
-   "ghsaId": "GHSA-jcqr-c9r9-vgjh",
    "epss": 0.003
   }
  ]
