@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:00:46.316Z",
+ "updated": "2026-12-05T07:00:45.034Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,6 +339,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+     "desc": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group…",
+     "tags": [
+      "2026-12-05"
+     ],
+     "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities…",
      "tags": [
@@ -385,16 +395,6 @@
       "2026-12-04"
      ],
      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-     "desc": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history…",
-     "tags": [
-      "2026-12-04"
-     ],
-     "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
     }
    ]
   }
