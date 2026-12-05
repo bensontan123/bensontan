@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:00:45.708Z",
+ "updated": "2026-12-05T19:00:41.786Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -338,6 +338,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+     "desc": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The…",
+     "tags": [
+      "2026-12-05"
+     ],
+     "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
      "desc": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan…",
      "tags": [
@@ -384,16 +394,6 @@
       "2026-12-05"
      ],
      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "GL.iNet admits using reverse shells on routers during breach response",
-     "desc": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.",
-     "tags": [
-      "2026-12-05"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
     }
    ]
   }
