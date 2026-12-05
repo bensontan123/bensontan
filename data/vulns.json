@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:00:43.155Z",
+ "updated": "2026-12-05T10:52:19.368Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -465,6 +465,32 @@
    "epss": 0.017
   },
   {
+   "id": "CVE-2026-142640",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and…",
+   "published": "2026-12-05",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
+  },
+  {
+   "id": "CVE-2026-142685",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied…",
+   "published": "2026-12-05",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
+  },
+  {
    "id": "CVE-2025-15660",
    "origin": "NVD",
    "product": "",
@@ -571,33 +597,6 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
-  },
-  {
-   "id": "CVE-2026-145359",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication…",
-   "published": "2026-12-04",
-   "cvss": 9.2,
-   "severity": "CRITICAL",
-   "vector": "Network / High / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145359"
-  },
-  {
-   "id": "CVE-2026-141471",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Mongoose is an embedded web server and network library. From 7.17 until 7.24, Mongoose's MG_TLS_BUILTIN client in src/tls_builtin.c can accept an attacker-controlled server certificate chain when configured with a single DER CA certificate and processing a peer-provided chain, because…",
-   "published": "2026-12-01",
-   "cvss": 9.1,
-   "severity": "CRITICAL",
-   "vector": "Network / High / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141471",
-   "epss": 0.004
   },
   {
    "id": "CVE-2026-145368",
