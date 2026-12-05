@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:00:41.786Z",
+ "updated": "2026-12-05T20:00:52.643Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -338,6 +338,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+     "desc": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in…",
+     "tags": [
+      "2026-12-05"
+     ],
+     "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
      "desc": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The…",
      "tags": [
@@ -384,16 +394,6 @@
       "2026-12-05"
      ],
      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities…",
-     "tags": [
-      "2026-12-05"
-     ],
-     "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
     }
    ]
   }
