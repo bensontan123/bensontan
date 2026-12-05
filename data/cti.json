@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:00:47.174Z",
+ "updated": "2026-12-05T15:00:46.618Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -386,14 +386,14 @@
      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
     },
     {
-     "cat": "CISA",
+     "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource…",
+     "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+     "desc": "",
      "tags": [
-      "2026-12-04"
+      "2026-12-05"
      ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+     "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
     }
    ]
   }
