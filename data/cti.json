@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:01:00.719Z",
+ "updated": "2026-12-05T01:00:47.391Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,6 +278,18 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "CVE-2026-140229 — node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "desc": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "tags": [
+      "npm tar",
+      "published 2026-12-05",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-9239-v992-p74f"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2026-145366 — Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
      "desc": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
      "tags": [
@@ -318,17 +330,6 @@
       "published 2026-12-04"
      ],
      "link": "https://github.com/advisories/GHSA-r567-vfff-9c27"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-145372 — istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
-     "desc": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
-     "tags": [
-      "go istio.io/istio",
-      "published 2026-12-04"
-     ],
-     "link": "https://github.com/advisories/GHSA-vwc3-94w5-r373"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:00:58.888Z",
+ "updated": "2026-12-05T01:00:47.391Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -670,6 +670,21 @@
    "ghsaId": "GHSA-7vw6-2xxx-fch6"
   },
   {
+   "id": "CVE-2026-140229",
+   "origin": "GHSA",
+   "product": "npm tar",
+   "name": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+   "desc": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+   "published": "2026-12-05",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
+   "ghsaId": "GHSA-9239-v992-p74f",
+   "epss": 0.008
+  },
+  {
    "id": "CVE-2026-145367",
    "origin": "GHSA",
    "product": "go istio.io/istio",
@@ -710,21 +725,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
    "ghsaId": "GHSA-fmp2-7mgr-gp5h",
-   "epss": 0.002
-  },
-  {
-   "id": "CVE-2026-144382",
-   "origin": "GHSA",
-   "product": "pip filelock",
-   "name": "filelock: Linux overflow UID can admit attacker-owned lock trees",
-   "desc": "filelock: Linux overflow UID can admit attacker-owned lock trees",
-   "published": "2026-12-04",
-   "cvss": 3.6,
-   "severity": "LOW",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
-   "ghsaId": "GHSA-7mx6-8qvh-pvc4",
    "epss": 0.002
   },
   {
