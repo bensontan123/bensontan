@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:00:52.643Z",
+ "updated": "2026-12-06T02:00:43.345Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -229,6 +229,26 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-145650 — advisory",
+     "desc": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version…",
+     "tags": [
+      "published 2026-12-06"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-145672 — advisory",
+     "desc": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file…",
+     "tags": [
+      "published 2026-12-06"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-18919 — advisory",
      "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
@@ -240,17 +260,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-132165 — advisory",
-     "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
-     "tags": [
-      "published 2026-11-26",
-      "EPSS 15.0%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-141455 — advisory",
      "desc": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient…",
      "tags": [
@@ -258,16 +267,6 @@
       "EPSS 1.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-142640 — advisory",
-     "desc": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and…",
-     "tags": [
-      "published 2026-12-05"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
     }
    ]
   },
