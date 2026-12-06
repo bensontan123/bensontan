@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:00:40.923Z",
+ "updated": "2026-12-06T19:00:42.805Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -337,6 +337,16 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "desc": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
+     "tags": [
+      "2026-12-06"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "FBI urges automated defenses against AI-powered cyberattacks",
      "desc": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these…",
      "tags": [
@@ -383,16 +393,6 @@
       "2026-12-05"
      ],
      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "The State of Cybersecurity in the Age of AI",
-     "desc": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack…",
-     "tags": [
-      "2026-12-05"
-     ],
-     "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
     }
    ]
   }
