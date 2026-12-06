@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:00:42.805Z",
+ "updated": "2026-12-06T21:55:50.326Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -335,6 +335,36 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+     "desc": "A new major Wireshark version was released: version 5.",
+     "tags": [
+      "2026-12-06"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33578"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+     "desc": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
+     "tags": [
+      "2026-12-06"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Liberty Mutual investigates data breach after hackers email customers",
+     "desc": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.",
+     "tags": [
+      "2026-12-06"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+    },
+    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -363,36 +393,6 @@
       "2026-12-06"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-     "desc": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in…",
-     "tags": [
-      "2026-12-05"
-     ],
-     "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-     "desc": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The…",
-     "tags": [
-      "2026-12-05"
-     ],
-     "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-     "desc": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan…",
-     "tags": [
-      "2026-12-05"
-     ],
-     "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
     }
    ]
   }
