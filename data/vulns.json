@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:00:54.973Z",
+ "updated": "2026-12-07T15:37:53.792Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -451,20 +451,6 @@
    "epss": 0.012
   },
   {
-   "id": "CVE-2026-145672",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file…",
-   "published": "2026-12-06",
-   "cvss": 10,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
-   "epss": 0.007
-  },
-  {
    "id": "CVE-2026-18919",
    "origin": "NVD",
    "product": "",
@@ -633,6 +619,20 @@
    "epss": 0.026
   },
   {
+   "id": "CVE-2026-144994",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the…",
+   "published": "2026-12-05",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
+   "epss": 0.026
+  },
+  {
    "id": "CVE-2026-145368",
    "origin": "GHSA",
    "product": "go istio.io/istio",
@@ -708,6 +708,36 @@
    "epss": 0.011
   },
   {
+   "id": "CVE-2026-140119",
+   "origin": "GHSA",
+   "product": "npm tar",
+   "name": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+   "desc": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+   "published": "2026-12-07",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
+   "ghsaId": "GHSA-5qxq-cgm8-6j7r",
+   "epss": 0.008
+  },
+  {
+   "id": "CVE-2026-140118",
+   "origin": "GHSA",
+   "product": "npm tar",
+   "name": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+   "desc": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+   "published": "2026-12-07",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
+   "ghsaId": "GHSA-343g-5v7x-x325",
+   "epss": 0.005
+  },
+  {
    "id": "CVE-2026-140229",
    "origin": "GHSA",
    "product": "npm tar",
@@ -736,36 +766,6 @@
    "url": "https://github.com/advisories/GHSA-2crx-44xc-8wq7",
    "ghsaId": "GHSA-2crx-44xc-8wq7",
    "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-145369",
-   "origin": "GHSA",
-   "product": "go istio.io/istio",
-   "name": "Istio Gateway can bypass strict gateway merging via internal annotations",
-   "desc": "Istio Gateway can bypass strict gateway merging via internal annotations",
-   "published": "2026-12-04",
-   "cvss": 6.4,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-94hp-7c48-x2x3",
-   "ghsaId": "GHSA-94hp-7c48-x2x3",
-   "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-144334",
-   "origin": "GHSA",
-   "product": "pip filelock",
-   "name": "filelock: Planted Windows path prevents private soft-lock recovery",
-   "desc": "filelock: Planted Windows path prevents private soft-lock recovery",
-   "published": "2026-12-04",
-   "cvss": 4.7,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
-   "ghsaId": "GHSA-fmp2-7mgr-gp5h",
-   "epss": 0.002
   }
  ]
 }

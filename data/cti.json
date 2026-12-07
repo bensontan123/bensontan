@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:00:54.973Z",
+ "updated": "2026-12-07T15:37:53.792Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -240,17 +240,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-145672 — advisory",
-     "desc": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file…",
-     "tags": [
-      "published 2026-12-06",
-      "EPSS 0.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-18919 — advisory",
      "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
@@ -269,12 +258,47 @@
       "EPSS 0.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-18155 — advisory",
+     "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
+     "tags": [
+      "published 2026-12-03",
+      "EPSS 0.8%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-140119 — node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+     "desc": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+     "tags": [
+      "npm tar",
+      "published 2026-12-07",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-140118 — node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "desc": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "tags": [
+      "npm tar",
+      "published 2026-12-07",
+      "EPSS 0.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-343g-5v7x-x325"
+    },
     {
      "cat": "GHSA",
      "sev": "HIGH",
@@ -310,30 +334,6 @@
       "EPSS 0.8%"
      ],
      "link": "https://github.com/advisories/GHSA-2crx-44xc-8wq7"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-145371 — Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
-     "desc": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
-     "tags": [
-      "go istio.io/istio",
-      "published 2026-12-04",
-      "EPSS 1.0%"
-     ],
-     "link": "https://github.com/advisories/GHSA-g435-phf9-7g5m"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-145368 — Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
-     "desc": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
-     "tags": [
-      "go istio.io/istio",
-      "published 2026-12-04",
-      "EPSS 1.1%"
-     ],
-     "link": "https://github.com/advisories/GHSA-r567-vfff-9c27"
     }
    ]
   },
@@ -349,6 +349,26 @@
       "2026-12-07"
      ],
      "link": "https://isc.sans.edu/diary/rss/33580"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+     "desc": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics…",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+     "desc": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690…",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
     },
     {
      "cat": "The Hacker News",
@@ -379,26 +399,6 @@
       "2026-12-07"
      ],
      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-     "desc": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "DoorDash hack allegedly exposed 274 million email addresses",
-     "desc": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
     }
    ]
   }
