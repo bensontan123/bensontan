@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:00:48.069Z",
+ "updated": "2026-12-07T15:00:54.973Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -233,7 +233,7 @@
      "desc": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version…",
      "tags": [
       "published 2026-12-06",
-      "EPSS 1.1%"
+      "EPSS 1.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
     },
@@ -393,12 +393,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "TeamViewer urges customers to patch max severity RCE chain",
-     "desc": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
+     "title": "DoorDash hack allegedly exposed 274 million email addresses",
+     "desc": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.",
      "tags": [
       "2026-12-07"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+     "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
     }
    ]
   }

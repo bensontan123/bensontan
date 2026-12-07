@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:00:44.882Z",
+ "updated": "2026-12-07T15:00:54.973Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -448,7 +448,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
-   "epss": 0.011
+   "epss": 0.012
   },
   {
    "id": "CVE-2026-145672",
