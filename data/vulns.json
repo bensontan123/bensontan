@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:00:45.353Z",
+ "updated": "2026-12-07T21:00:45.784Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -576,20 +576,6 @@
    "epss": 0.013
   },
   {
-   "id": "CVE-2026-144988",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the…",
-   "published": "2026-12-05",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
-   "epss": 0.011
-  },
-  {
    "id": "CVE-2026-144990",
    "origin": "NVD",
    "product": "",
@@ -601,20 +587,6 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
-   "epss": 0.026
-  },
-  {
-   "id": "CVE-2026-144994",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the…",
-   "published": "2026-12-05",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
    "epss": 0.026
   },
   {
@@ -632,6 +604,48 @@
    "epss": 0.005
   },
   {
+   "id": "CVE-2026-145767",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the public and may be…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
+   "epss": 0.021
+  },
+  {
+   "id": "CVE-2026-145769",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The exploit has been…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
+   "epss": 0.026
+  },
+  {
+   "id": "CVE-2026-104088",
+   "origin": "GHSA",
+   "product": "go github.com/openbao/openbao",
+   "name": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+   "desc": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+   "published": "2026-12-07",
+   "cvss": null,
+   "severity": "CRITICAL",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3",
+   "ghsaId": "GHSA-rh46-vc3j-w2w3"
+  },
+  {
    "id": "CVE-2026-145368",
    "origin": "GHSA",
    "product": "go istio.io/istio",
@@ -645,6 +659,20 @@
    "url": "https://github.com/advisories/GHSA-r567-vfff-9c27",
    "ghsaId": "GHSA-r567-vfff-9c27",
    "epss": 0.011
+  },
+  {
+   "id": "CVE-2026-115875",
+   "origin": "GHSA",
+   "product": "pip everos",
+   "name": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+   "desc": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+   "published": "2026-12-07",
+   "cvss": 8.2,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
+   "ghsaId": "GHSA-grm3-hcqf-hm28"
   },
   {
    "id": "CVE-2026-145366",
@@ -735,36 +763,6 @@
    "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
    "ghsaId": "GHSA-343g-5v7x-x325",
    "epss": 0.005
-  },
-  {
-   "id": "CVE-2026-140229",
-   "origin": "GHSA",
-   "product": "npm tar",
-   "name": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-   "desc": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-   "published": "2026-12-05",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
-   "ghsaId": "GHSA-9239-v992-p74f",
-   "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-145367",
-   "origin": "GHSA",
-   "product": "go istio.io/istio",
-   "name": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
-   "desc": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
-   "published": "2026-12-04",
-   "cvss": 6.8,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-2crx-44xc-8wq7",
-   "ghsaId": "GHSA-2crx-44xc-8wq7",
-   "epss": 0.008
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:00:45.353Z",
+ "updated": "2026-12-07T21:00:45.784Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,28 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "CVE-2026-115875 — EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+     "desc": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+     "tags": [
+      "pip everos",
+      "published 2026-12-07"
+     ],
+     "link": "https://github.com/advisories/GHSA-grm3-hcqf-hm28"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-104088 — OpenBao - Internal Operation Dispatching Leads to Token Creation",
+     "desc": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+     "tags": [
+      "go github.com/openbao/openbao",
+      "published 2026-12-07"
+     ],
+     "link": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2026-140119 — node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
      "desc": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
      "tags": [
@@ -309,36 +331,32 @@
       "EPSS 0.8%"
      ],
      "link": "https://github.com/advisories/GHSA-9239-v992-p74f"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-145366 — Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
-     "desc": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
-     "tags": [
-      "go istio.io/istio",
-      "published 2026-12-04",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-jjv7-h974-mjch"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-145367 — Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
-     "desc": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
-     "tags": [
-      "go istio.io/istio",
-      "published 2026-12-04",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-2crx-44xc-8wq7"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "desc": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation…",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+     "desc": "If you&#x26;#39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the…",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33582"
+    },
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
@@ -378,26 +396,6 @@
       "2026-12-07"
      ],
      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-     "desc": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-     "desc": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
     }
    ]
   }

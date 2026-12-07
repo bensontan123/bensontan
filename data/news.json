@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:00:52.211Z",
+ "updated": "2026-12-07T21:00:45.784Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -12,6 +12,17 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+  },
+  {
+   "date": "2026-12-07",
+   "region": "AU",
+   "cat": "News",
+   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+   "desc": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/australia-under-16-social-media-ban-meta"
   },
   {
    "date": "2026-12-07",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
-  },
-  {
-   "date": "2026-10-14",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases October 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
   }
  ]
 }
