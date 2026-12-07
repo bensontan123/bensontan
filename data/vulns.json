@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:37:53.792Z",
+ "updated": "2026-12-07T18:00:47.313Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -535,20 +535,6 @@
    "epss": 0.006
   },
   {
-   "id": "CVE-2026-145040",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER BY clause. Attackers can extract users.recoverPass password reset tokens to take over any account…",
-   "published": "2026-12-04",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
-   "epss": 0.007
-  },
-  {
    "id": "CVE-2026-145051",
    "origin": "NVD",
    "product": "",
@@ -631,6 +617,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
    "epss": 0.026
+  },
+  {
+   "id": "CVE-2026-145654",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual…",
+   "published": "2026-12-06",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+   "epss": 0.004
   },
   {
    "id": "CVE-2026-145368",
