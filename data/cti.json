@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:00:47.705Z",
+ "updated": "2026-12-07T13:00:48.069Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -353,6 +353,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+     "desc": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political…",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
      "desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson)…",
      "tags": [
@@ -383,22 +393,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "NRG Energy discloses data breach exposing customer information",
-     "desc": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
+     "title": "TeamViewer urges customers to patch max severity RCE chain",
+     "desc": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
      "tags": [
       "2026-12-07"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-     "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+     "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
     }
    ]
   }
