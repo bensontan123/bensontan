@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:00:44.306Z",
+ "updated": "2026-12-07T10:00:45.624Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -383,22 +383,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+     "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials.",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
      "desc": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.",
      "tags": [
       "2026-12-07"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-     "desc": "A new major Wireshark version was released: version 5.",
-     "tags": [
-      "2026-12-06"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33578"
     }
    ]
   }
