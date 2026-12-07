@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:00:44.882Z",
+ "updated": "2026-12-07T00:00:51.346Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -341,16 +341,6 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-     "desc": "A new major Wireshark version was released: version 5.",
-     "tags": [
-      "2026-12-06"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33578"
-    },
-    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -399,6 +389,16 @@
       "2026-12-06"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+     "desc": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in…",
+     "tags": [
+      "2026-12-05"
+     ],
+     "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     }
    ]
   }
