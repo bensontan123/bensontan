@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-07T17:00:51.640Z",
+ "updated": "2026-12-07T19:00:45.578Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
    "label": "Newly exploited — latest CISA KEV additions",
    "items": [
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-145693 — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+     "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session…",
+     "tags": [
+      "Microsoft Exchange Server",
+      "KEV added 2026-12-07",
+      "remediate by 2026-12-10"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+    },
     {
      "cat": "KEV",
      "sev": "CRITICAL",
@@ -13,8 +25,7 @@
      "tags": [
       "Microsoft Azure API Management (APIM)",
       "KEV added 2026-12-04",
-      "remediate by 2026-12-07",
-      "EPSS 2.8%"
+      "remediate by 2026-12-07"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
     },
@@ -26,8 +37,7 @@
      "tags": [
       "Ping Identity PingIDM",
       "KEV added 2026-12-04",
-      "remediate by 2026-12-07",
-      "EPSS 3.1%"
+      "remediate by 2026-12-07"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
     },
@@ -39,8 +49,7 @@
      "tags": [
       "Ping Identity PingIDM",
       "KEV added 2026-12-04",
-      "remediate by 2026-12-07",
-      "EPSS 2.5%"
+      "remediate by 2026-12-07"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
     },
@@ -52,23 +61,9 @@
      "tags": [
       "Acronis Acronis Backup",
       "KEV added 2026-12-03",
-      "remediate by 2026-12-17",
-      "EPSS 1.8%"
+      "remediate by 2026-12-17"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
-    },
-    {
-     "cat": "KEV",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-125160 — TYPO3 CMS Information Disclosure Vulnerability",
-     "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected…",
-     "tags": [
-      "TYPO3 TYPO3 CMS",
-      "KEV added 2026-11-30",
-      "remediate by 2026-12-14",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
     }
    ]
   },
@@ -143,76 +138,6 @@
    ]
   },
   {
-   "label": "Most likely to be exploited (top EPSS)",
-   "items": [
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133968 — Project MONAI MONAI Label Path Traversal Vulnerability",
-     "desc": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
-     "tags": [
-      "Project MONAI MONAI Label",
-      "KEV added 2026-11-23",
-      "remediate by 2026-11-26",
-      "EPSS 62.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-     "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
-     "tags": [
-      "Rejetto HTTP File Server (HFS)",
-      "KEV added 2026-11-30",
-      "remediate by 2026-12-03",
-      "EPSS 55.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "HIGH",
-     "title": "CVE-2026-120705 — OSGeo GeoServer XML Injection Vulnerability",
-     "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
-     "tags": [
-      "OSGeo GeoServer",
-      "KEV added 2026-11-27",
-      "remediate by 2026-11-30",
-      "EPSS 40.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "HIGH",
-     "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
-     "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
-     "tags": [
-      "OSGeo GeoServer",
-      "KEV added 2026-11-27",
-      "remediate by 2026-11-30",
-      "EPSS 38.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133469 — Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-     "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
-     "tags": [
-      "Vates Xen Orchestra",
-      "KEV added 2026-11-25",
-      "remediate by 2026-11-28",
-      "EPSS 33.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
-    }
-   ]
-  },
-  {
    "label": "High-severity CVEs just published (NVD)",
    "items": [
     {
@@ -221,8 +146,7 @@
      "title": "CVE-2026-13136 — advisory",
      "desc": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
-      "published 2026-12-03",
-      "EPSS 1.6%"
+      "published 2026-12-03"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
     },
@@ -232,8 +156,7 @@
      "title": "CVE-2026-145650 — advisory",
      "desc": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version…",
      "tags": [
-      "published 2026-12-06",
-      "EPSS 1.2%"
+      "published 2026-12-06"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
     },
@@ -243,8 +166,7 @@
      "title": "CVE-2026-18919 — advisory",
      "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
-      "published 2026-12-03",
-      "EPSS 0.8%"
+      "published 2026-12-03"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
     },
@@ -254,8 +176,7 @@
      "title": "CVE-2025-15660 — advisory",
      "desc": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
-      "published 2026-12-03",
-      "EPSS 0.8%"
+      "published 2026-12-03"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
     },
@@ -265,8 +186,7 @@
      "title": "CVE-2026-18155 — advisory",
      "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
      "tags": [
-      "published 2026-12-03",
-      "EPSS 0.8%"
+      "published 2026-12-03"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
     }
@@ -282,8 +202,7 @@
      "desc": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
      "tags": [
       "npm tar",
-      "published 2026-12-07",
-      "EPSS 0.8%"
+      "published 2026-12-07"
      ],
      "link": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r"
     },
@@ -294,8 +213,7 @@
      "desc": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
      "tags": [
       "npm tar",
-      "published 2026-12-07",
-      "EPSS 0.5%"
+      "published 2026-12-07"
      ],
      "link": "https://github.com/advisories/GHSA-343g-5v7x-x325"
     },
@@ -306,8 +224,7 @@
      "desc": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
      "tags": [
       "npm tar",
-      "published 2026-12-05",
-      "EPSS 0.8%"
+      "published 2026-12-05"
      ],
      "link": "https://github.com/advisories/GHSA-9239-v992-p74f"
     },
@@ -318,8 +235,7 @@
      "desc": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
      "tags": [
       "go istio.io/istio",
-      "published 2026-12-04",
-      "EPSS 0.5%"
+      "published 2026-12-04"
      ],
      "link": "https://github.com/advisories/GHSA-jjv7-h974-mjch"
     },
@@ -330,8 +246,7 @@
      "desc": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
      "tags": [
       "go istio.io/istio",
-      "published 2026-12-04",
-      "EPSS 0.8%"
+      "published 2026-12-04"
      ],
      "link": "https://github.com/advisories/GHSA-2crx-44xc-8wq7"
     }
@@ -349,6 +264,16 @@
       "2026-12-07"
      ],
      "link": "https://isc.sans.edu/diary/rss/33580"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+     "desc": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter…",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
     },
     {
      "cat": "The Hacker News",
@@ -389,16 +314,6 @@
       "2026-12-07"
      ],
      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-     "desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson)…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
     }
    ]
   }
