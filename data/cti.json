@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:00:46.109Z",
+ "updated": "2026-12-07T23:00:46.212Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,60 +277,57 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-115875 — EverOS: Path traversal in the knowledge document upload via unvalidated filename",
-     "desc": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+     "title": "CVE-2026-85281 — express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+     "desc": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
      "tags": [
-      "pip everos",
+      "npm express-restify-mongoose",
       "published 2026-12-07"
      ],
-     "link": "https://github.com/advisories/GHSA-grm3-hcqf-hm28"
+     "link": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw"
     },
     {
      "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-104088 — OpenBao - Internal Operation Dispatching Leads to Token Creation",
-     "desc": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-81492 — phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
+     "desc": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
      "tags": [
-      "go github.com/openbao/openbao",
+      "go github.com/nyaruka/phonenumbers",
       "published 2026-12-07"
      ],
-     "link": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
+     "link": "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-140119 — node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-     "desc": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+     "title": "CVE-2026-81193 — phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+     "desc": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
      "tags": [
-      "npm tar",
-      "published 2026-12-07",
-      "EPSS 0.8%"
+      "go github.com/nyaruka/phonenumbers",
+      "published 2026-12-07"
      ],
-     "link": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r"
+     "link": "https://github.com/advisories/GHSA-374v-j3m9-frpm"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-140118 — node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
-     "desc": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+     "title": "CVE-2026-77284 — Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+     "desc": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
      "tags": [
-      "npm tar",
-      "published 2026-12-07",
-      "EPSS 0.5%"
+      "pip morgan",
+      "published 2026-12-07"
      ],
-     "link": "https://github.com/advisories/GHSA-343g-5v7x-x325"
+     "link": "https://github.com/advisories/GHSA-c57w-9q2x-54pc"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-140229 — node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-     "desc": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-63008 — Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
+     "desc": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
      "tags": [
-      "npm tar",
-      "published 2026-12-05",
-      "EPSS 0.8%"
+      "composer kimai/kimai",
+      "published 2026-12-07"
      ],
-     "link": "https://github.com/advisories/GHSA-9239-v992-p74f"
+     "link": "https://github.com/advisories/GHSA-9cxw-hp3c-637x"
     }
    ]
   },
