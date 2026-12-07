@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:00:54.926Z",
+ "updated": "2026-12-07T03:00:49.582Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -343,6 +343,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+     "desc": "",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33580"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
      "desc": "A new major Wireshark version was released: version 5.",
      "tags": [
@@ -389,16 +399,6 @@
       "2026-12-06"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Monash IVF data breach exposes fertility, patient data",
-     "desc": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
-     "tags": [
-      "2026-12-06"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
     }
    ]
   }
