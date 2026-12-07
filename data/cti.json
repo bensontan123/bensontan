@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:37:53.792Z",
+ "updated": "2026-12-07T17:00:51.640Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -353,6 +353,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+     "desc": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All…",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
      "desc": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics…",
      "tags": [
@@ -389,16 +399,6 @@
       "2026-12-07"
      ],
      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-     "desc": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
     }
    ]
   }
