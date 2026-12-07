@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:00:45.624Z",
+ "updated": "2026-12-07T14:00:52.211Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -12,6 +12,17 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+  },
+  {
+   "date": "2026-12-07",
+   "region": "KR",
+   "cat": "News",
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "desc": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/lg-energy-cyberattack-factories"
   },
   {
    "date": "2026-12-06",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
-  },
-  {
-   "date": "2026-09-09",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-141)",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260026.html"
   }
  ]
 }
