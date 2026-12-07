@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:00:45.578Z",
+ "updated": "2026-12-07T20:00:45.353Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -28,7 +28,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+   "epss": 0.028
   },
   {
    "id": "CVE-2026-136716",
@@ -44,7 +45,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+   "epss": 0.056
   },
   {
    "id": "CVE-2026-103406",
@@ -60,7 +62,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+   "epss": 0.018
   },
   {
    "id": "CVE-2026-133469",
@@ -76,7 +79,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
+   "epss": 0.333
   },
   {
    "id": "CVE-2026-133303",
@@ -92,7 +96,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
+   "epss": 0.016
   },
   {
    "id": "CVE-2026-133323",
@@ -108,7 +113,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
+   "epss": 0.124
   },
   {
    "id": "CVE-2026-132165",
@@ -124,7 +130,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+   "epss": 0.15
   },
   {
    "id": "CVE-2026-133968",
@@ -140,7 +147,24 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
+   "epss": 0.629
+  },
+  {
+   "id": "CVE-2026-145693",
+   "origin": "KEV",
+   "product": "Microsoft Exchange Server",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session…",
+   "kevAdded": "2026-12-07",
+   "due": "2026-12-10",
+   "ransomware": false,
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / Required",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
   },
   {
    "id": "CVE-2026-80325",
@@ -156,7 +180,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+   "epss": 0.031
   },
   {
    "id": "CVE-2026-80326",
@@ -172,7 +197,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+   "epss": 0.025
   },
   {
    "id": "CVE-2026-61500",
@@ -188,7 +214,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "epss": 0.553
   },
   {
    "id": "CVE-2026-131914",
@@ -204,7 +231,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
+   "epss": 0.042
   },
   {
    "id": "CVE-2026-129243",
@@ -220,7 +248,8 @@
    "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+   "epss": 0.385
   },
   {
    "id": "CVE-2023-25914",
@@ -236,7 +265,8 @@
    "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
+   "epss": 0.022
   },
   {
    "id": "CVE-2023-25915",
@@ -252,7 +282,8 @@
    "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
+   "epss": 0.03
   },
   {
    "id": "CVE-2026-120705",
@@ -268,7 +299,8 @@
    "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+   "epss": 0.402
   },
   {
    "id": "CVE-2026-87887",
@@ -284,7 +316,8 @@
    "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "3.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+   "epss": 0.018
   },
   {
    "id": "CVE-2025-41450",
@@ -300,7 +333,8 @@
    "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
+   "epss": 0.051
   },
   {
    "id": "CVE-2026-132224",
@@ -316,7 +350,8 @@
    "severity": "HIGH",
    "vector": "Network / High / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-125160",
@@ -332,7 +367,8 @@
    "severity": "MEDIUM",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-133311",
@@ -348,7 +384,8 @@
    "severity": "MEDIUM",
    "vector": "Network / High / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-133324",
@@ -364,7 +401,8 @@
    "severity": "MEDIUM",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-133275",
@@ -380,23 +418,8 @@
    "severity": "MEDIUM",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
-  },
-  {
-   "id": "CVE-2026-145693",
-   "origin": "KEV",
-   "product": "Microsoft Exchange Server",
-   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session…",
-   "kevAdded": "2026-12-07",
-   "due": "2026-12-10",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-13136",
@@ -409,7 +432,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136",
+   "epss": 0.016
   },
   {
    "id": "CVE-2026-145650",
@@ -422,7 +446,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
+   "epss": 0.012
   },
   {
    "id": "CVE-2026-18919",
@@ -435,7 +460,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919",
+   "epss": 0.008
   },
   {
    "id": "CVE-2025-15660",
@@ -448,7 +474,8 @@
    "severity": "CRITICAL",
    "vector": "Adjacent_network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-18155",
@@ -461,7 +488,8 @@
    "severity": "CRITICAL",
    "vector": "Adjacent_network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-18160",
@@ -474,7 +502,8 @@
    "severity": "CRITICAL",
    "vector": "Adjacent_network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-144937",
@@ -487,7 +516,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-60051",
@@ -500,7 +530,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-145051",
@@ -513,7 +544,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-145055",
@@ -526,7 +558,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-144884",
@@ -539,7 +572,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884",
+   "epss": 0.013
   },
   {
    "id": "CVE-2026-144988",
@@ -552,7 +586,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-144990",
@@ -565,7 +600,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
+   "epss": 0.026
   },
   {
    "id": "CVE-2026-144994",
@@ -578,20 +614,22 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
+   "epss": 0.026
   },
   {
-   "id": "CVE-2026-145654",
+   "id": "CVE-2026-145659",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual…",
+   "desc": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach…",
    "published": "2026-12-06",
    "cvss": 9.3,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-145368",
@@ -605,7 +643,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-r567-vfff-9c27",
-   "ghsaId": "GHSA-r567-vfff-9c27"
+   "ghsaId": "GHSA-r567-vfff-9c27",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-145366",
@@ -619,7 +658,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch",
-   "ghsaId": "GHSA-jjv7-h974-mjch"
+   "ghsaId": "GHSA-jjv7-h974-mjch",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-145371",
@@ -633,7 +673,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m",
-   "ghsaId": "GHSA-g435-phf9-7g5m"
+   "ghsaId": "GHSA-g435-phf9-7g5m",
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-145372",
@@ -647,7 +688,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373",
-   "ghsaId": "GHSA-vwc3-94w5-r373"
+   "ghsaId": "GHSA-vwc3-94w5-r373",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-145370",
@@ -661,7 +703,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6",
-   "ghsaId": "GHSA-7vw6-2xxx-fch6"
+   "ghsaId": "GHSA-7vw6-2xxx-fch6",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-140119",
@@ -675,7 +718,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
-   "ghsaId": "GHSA-5qxq-cgm8-6j7r"
+   "ghsaId": "GHSA-5qxq-cgm8-6j7r",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-140118",
@@ -689,7 +733,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
-   "ghsaId": "GHSA-343g-5v7x-x325"
+   "ghsaId": "GHSA-343g-5v7x-x325",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-140229",
@@ -703,7 +748,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
-   "ghsaId": "GHSA-9239-v992-p74f"
+   "ghsaId": "GHSA-9239-v992-p74f",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-145367",
@@ -717,7 +763,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-2crx-44xc-8wq7",
-   "ghsaId": "GHSA-2crx-44xc-8wq7"
+   "ghsaId": "GHSA-2crx-44xc-8wq7",
+   "epss": 0.008
   }
  ]
 }
