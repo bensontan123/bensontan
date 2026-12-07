@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:00:49.582Z",
+ "updated": "2026-12-07T07:00:48.572Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -351,6 +351,26 @@
      "link": "https://isc.sans.edu/diary/rss/33580"
     },
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "desc": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the…",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+     "desc": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS…",
+     "tags": [
+      "2026-12-07"
+     ],
+     "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
@@ -379,26 +399,6 @@
       "2026-12-06"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-     "desc": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
-     "tags": [
-      "2026-12-06"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "FBI urges automated defenses against AI-powered cyberattacks",
-     "desc": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these…",
-     "tags": [
-      "2026-12-06"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
     }
    ]
   }
