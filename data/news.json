@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:00:50.755Z",
+ "updated": "2026-12-08T18:42:49.911Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -56,6 +56,17 @@
     "BleepingComputer"
    ],
    "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+  },
+  {
+   "date": "2026-12-08",
+   "region": "AU",
+   "cat": "News",
+   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+   "desc": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
   },
   {
    "date": "2026-12-07",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
-  },
-  {
-   "date": "2026-10-14",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases October 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
   }
  ]
 }
