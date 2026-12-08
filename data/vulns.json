@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:00:57.805Z",
+ "updated": "2026-12-08T18:00:50.493Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -662,21 +662,6 @@
    "epss": 0.013
   },
   {
-   "id": "CVE-2026-85281",
-   "origin": "GHSA",
-   "product": "npm express-restify-mongoose",
-   "name": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
-   "desc": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
-   "published": "2026-12-07",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw",
-   "ghsaId": "GHSA-5r4m-2pw8-7gvw",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-108391",
    "origin": "GHSA",
    "product": "npm @mobilenext/mobile-mcp",
@@ -734,21 +719,6 @@
    "ghsaId": "GHSA-2mh4-2jfx-3h7r"
   },
   {
-   "id": "CVE-2026-81492",
-   "origin": "GHSA",
-   "product": "go github.com/nyaruka/phonenumbers",
-   "name": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
-   "desc": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
-   "published": "2026-12-07",
-   "cvss": 5.9,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw",
-   "ghsaId": "GHSA-4h7c-rcfg-mqmw",
-   "epss": 0.007
-  },
-  {
    "id": "CVE-2026-145478",
    "origin": "GHSA",
    "product": "npm @wbce-d9/api",
@@ -761,6 +731,34 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-qchf-7rv9-8wmm",
    "ghsaId": "GHSA-qchf-7rv9-8wmm"
+  },
+  {
+   "id": "GHSA-8f7q-f7xm-6c38",
+   "origin": "GHSA",
+   "product": "npm @wbce-d9/api",
+   "name": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+   "desc": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+   "published": "2026-12-08",
+   "cvss": 4.6,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38",
+   "ghsaId": "GHSA-8f7q-f7xm-6c38"
+  },
+  {
+   "id": "GHSA-qmqf-6vxq-c7f4",
+   "origin": "GHSA",
+   "product": "npm @wbce-d9/api",
+   "name": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+   "desc": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+   "published": "2026-12-08",
+   "cvss": 4.3,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-qmqf-6vxq-c7f4",
+   "ghsaId": "GHSA-qmqf-6vxq-c7f4"
   }
  ]
 }

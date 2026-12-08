@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:00:57.805Z",
+ "updated": "2026-12-08T18:00:50.493Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,6 +278,29 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
+     "title": "GHSA-8f7q-f7xm-6c38 — d9: Directus Has Improper Permission Handling on Deleted Fields",
+     "desc": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-08"
+     ],
+     "link": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-115761 — Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed…",
+     "desc": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+     "tags": [
+      "go github.com/gruntwork-io/terragrunt",
+      "published 2026-12-08",
+      "EPSS 0.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-hcvx-6gpv-2x44"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
      "title": "GHSA-pmhq-qp9h-4gr9 — d9: Directus incorrectly handles `_in` filter",
      "desc": "d9: Directus incorrectly handles `_in` filter",
      "tags": [
@@ -308,28 +331,6 @@
       "EPSS 0.6%"
      ],
      "link": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-xhgj-x4mj-6c93 — d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
-     "desc": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-08"
-     ],
-     "link": "https://github.com/advisories/GHSA-xhgj-x4mj-6c93"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-f42p-ffpq-jh5c — d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL…",
-     "desc": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-08"
-     ],
-     "link": "https://github.com/advisories/GHSA-f42p-ffpq-jh5c"
     }
    ]
   },
