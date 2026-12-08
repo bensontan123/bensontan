@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:00:49.313Z",
+ "updated": "2026-12-08T11:00:48.848Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -78,17 +78,6 @@
     "The Record"
    ],
    "link": "https://therecord.media/australia-under-16-social-media-ban-meta"
-  },
-  {
-   "date": "2026-12-07",
-   "region": "KR",
-   "cat": "News",
-   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-   "desc": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/lg-energy-cyberattack-factories"
   },
   {
    "date": "2026-12-06",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-169"
+  },
+  {
+   "date": "2026-11-11",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }
