@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:00:47.806Z",
+ "updated": "2026-12-08T06:00:55.856Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -546,20 +546,6 @@
    "epss": 0.006
   },
   {
-   "id": "CVE-2026-60051",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
-   "published": "2026-12-03",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
-   "epss": 0.006
-  },
-  {
    "id": "CVE-2026-145051",
    "origin": "NVD",
    "product": "",
@@ -642,6 +628,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
    "epss": 0.021
+  },
+  {
+   "id": "CVE-2026-145769",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The exploit has been…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
+   "epss": 0.026
   },
   {
    "id": "CVE-2026-62970",
