@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:00:52.871Z",
+ "updated": "2026-12-08T23:00:48.566Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -274,6 +274,17 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-3j9g-mpfq-47pc — d9 exposes sensitive hash fields in item revision history",
+     "desc": "d9 exposes sensitive hash fields in item revision history",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-08"
+     ],
+     "link": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc"
+    },
+    {
+     "cat": "GHSA",
      "sev": "HIGH",
      "title": "CVE-2026-97388 — Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
      "desc": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
@@ -319,18 +330,6 @@
       "EPSS 0.3%"
      ],
      "link": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-104205 — HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
-     "desc": "HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
-     "tags": [
-      "npm html-minifier-next",
-      "published 2026-12-08",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-34rq-ghfm-r98r"
     }
    ]
   },
