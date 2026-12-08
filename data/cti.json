@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:00:48.155Z",
+ "updated": "2026-12-08T09:00:54.635Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -343,6 +343,36 @@
      "link": "https://isc.sans.edu/diary/rss/33586"
     },
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+     "desc": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\"…",
+     "tags": [
+      "2026-12-08"
+     ],
+     "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The…",
+     "tags": [
+      "2026-12-08"
+     ],
+     "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Woolworths shuts down website, online shopping after new breach",
+     "desc": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach.",
+     "tags": [
+      "2026-12-08"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+    },
+    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
@@ -361,36 +391,6 @@
       "2026-12-08"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-     "desc": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-     "desc": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33584"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-     "desc": "If you&#x26;#39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33582"
     }
    ]
   }
