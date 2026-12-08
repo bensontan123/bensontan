@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:00:50.159Z",
+ "updated": "2026-12-08T03:00:47.806Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -450,6 +450,19 @@
    "epss": 0.012
   },
   {
+   "id": "CVE-2026-120171",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high…",
+   "published": "2026-12-08",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
+  },
+  {
    "id": "CVE-2026-18919",
    "origin": "NVD",
    "product": "",
@@ -504,6 +517,19 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
    "epss": 0.007
+  },
+  {
+   "id": "CVE-2026-120166",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary JavaScript injection…",
+   "published": "2026-12-08",
+   "cvss": 9.6,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / Required",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166"
   },
   {
    "id": "CVE-2026-144937",
@@ -616,34 +642,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
    "epss": 0.021
-  },
-  {
-   "id": "CVE-2026-145769",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The exploit has been…",
-   "published": "2026-12-07",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
-   "epss": 0.026
-  },
-  {
-   "id": "CVE-2026-145771",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit has been released…",
-   "published": "2026-12-07",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771",
-   "epss": 0.026
   },
   {
    "id": "CVE-2026-62970",
