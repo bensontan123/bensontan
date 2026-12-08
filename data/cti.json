@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:00:45.851Z",
+ "updated": "2026-12-08T17:00:57.805Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,62 +278,58 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-97379 — Dragonfly: Content-Disposition CRLF Header Injection",
-     "desc": "Dragonfly: Content-Disposition CRLF Header Injection",
+     "title": "GHSA-pmhq-qp9h-4gr9 — d9: Directus incorrectly handles `_in` filter",
+     "desc": "d9: Directus incorrectly handles `_in` filter",
      "tags": [
-      "rubygems dragonfly",
-      "published 2026-12-07",
-      "EPSS 0.6%"
+      "npm @wbce-d9/utils",
+      "published 2026-12-08"
      ],
-     "link": "https://github.com/advisories/GHSA-m823-94r5-rmmj"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-84991 — whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
-     "desc": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
-     "tags": [
-      "npm whatsapp-api-js",
-      "published 2026-12-07",
-      "EPSS 1.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-647v-fx48-f595"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-85281 — express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
-     "desc": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
-     "tags": [
-      "npm express-restify-mongoose",
-      "published 2026-12-07",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw"
+     "link": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-81492 — phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
-     "desc": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
+     "title": "GHSA-qmqf-6vxq-c7f4 — d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+     "desc": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
      "tags": [
-      "go github.com/nyaruka/phonenumbers",
-      "published 2026-12-07",
-      "EPSS 0.7%"
+      "npm @wbce-d9/api",
+      "published 2026-12-08"
      ],
-     "link": "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw"
+     "link": "https://github.com/advisories/GHSA-qmqf-6vxq-c7f4"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-81193 — phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
-     "desc": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+     "title": "CVE-2026-108391 — Mobile Next: HTTP server mode is reachable from the network without authentication",
+     "desc": "Mobile Next: HTTP server mode is reachable from the network without authentication",
      "tags": [
-      "go github.com/nyaruka/phonenumbers",
-      "published 2026-12-07",
-      "EPSS 1.1%"
+      "npm @mobilenext/mobile-mcp",
+      "published 2026-12-08",
+      "EPSS 0.6%"
      ],
-     "link": "https://github.com/advisories/GHSA-374v-j3m9-frpm"
+     "link": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-xhgj-x4mj-6c93 — d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+     "desc": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-08"
+     ],
+     "link": "https://github.com/advisories/GHSA-xhgj-x4mj-6c93"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-f42p-ffpq-jh5c — d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL…",
+     "desc": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-08"
+     ],
+     "link": "https://github.com/advisories/GHSA-f42p-ffpq-jh5c"
     }
    ]
   },
@@ -341,64 +337,64 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
-     "desc": "",
+     "title": "Siemens Mendix OIDC Provider",
+     "desc": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest…",
      "tags": [
       "2026-12-08"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33586"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-     "desc": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for…",
+     "title": "CISA Malcolm",
+     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of…",
      "tags": [
       "2026-12-08"
      ],
-     "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-     "desc": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as…",
+     "title": "Hitachi Energy RTU500 series CMU",
+     "desc": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product…",
      "tags": [
       "2026-12-08"
      ],
-     "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-     "desc": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction…",
+     "title": "Siemens Desigo CC, Siveillance Control",
+     "desc": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked…",
      "tags": [
       "2026-12-08"
      ],
-     "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-     "desc": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's…",
+     "title": "CEFALY Connected",
+     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected…",
      "tags": [
       "2026-12-08"
      ],
-     "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-     "desc": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\"…",
+     "title": "Siemens Industrial Edge Management Pro/Virtual",
+     "desc": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this…",
      "tags": [
       "2026-12-08"
      ],
-     "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
     }
    ]
   }
