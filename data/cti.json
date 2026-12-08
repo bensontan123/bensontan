@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:00:46.212Z",
+ "updated": "2026-12-08T00:00:50.159Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -261,19 +261,41 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-18155 — advisory",
-     "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
+     "title": "CVE-2026-18160 — advisory",
+     "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
      "tags": [
       "published 2026-12-03",
-      "EPSS 0.8%"
+      "EPSS 0.7%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-97379 — Dragonfly: Content-Disposition CRLF Header Injection",
+     "desc": "Dragonfly: Content-Disposition CRLF Header Injection",
+     "tags": [
+      "rubygems dragonfly",
+      "published 2026-12-07"
+     ],
+     "link": "https://github.com/advisories/GHSA-m823-94r5-rmmj"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-84991 — whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+     "desc": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+     "tags": [
+      "npm whatsapp-api-js",
+      "published 2026-12-07"
+     ],
+     "link": "https://github.com/advisories/GHSA-647v-fx48-f595"
+    },
     {
      "cat": "GHSA",
      "sev": "HIGH",
@@ -306,28 +328,6 @@
       "published 2026-12-07"
      ],
      "link": "https://github.com/advisories/GHSA-374v-j3m9-frpm"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-77284 — Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
-     "desc": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
-     "tags": [
-      "pip morgan",
-      "published 2026-12-07"
-     ],
-     "link": "https://github.com/advisories/GHSA-c57w-9q2x-54pc"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-63008 — Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
-     "desc": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
-     "tags": [
-      "composer kimai/kimai",
-      "published 2026-12-07"
-     ],
-     "link": "https://github.com/advisories/GHSA-9cxw-hp3c-637x"
     }
    ]
   },
