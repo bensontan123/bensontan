@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:01:03.349Z",
+ "updated": "2026-12-08T15:00:50.755Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -13,7 +13,8 @@
      "tags": [
       "Microsoft Exchange Server",
       "KEV added 2026-12-07",
-      "remediate by 2026-12-10"
+      "remediate by 2026-12-10",
+      "EPSS 3.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
     },
@@ -26,7 +27,7 @@
       "Microsoft Azure API Management (APIM)",
       "KEV added 2026-12-04",
       "remediate by 2026-12-07",
-      "EPSS 2.8%"
+      "EPSS 4.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
     },
@@ -39,7 +40,7 @@
       "Ping Identity PingIDM",
       "KEV added 2026-12-04",
       "remediate by 2026-12-07",
-      "EPSS 3.1%"
+      "EPSS 32.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
     },
@@ -172,6 +173,19 @@
     },
     {
      "cat": "EPSS",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+     "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+     "tags": [
+      "Drupal Core",
+      "KEV added 2026-11-27",
+      "remediate by 2026-11-30",
+      "EPSS 54.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+    },
+    {
+     "cat": "EPSS",
      "sev": "HIGH",
      "title": "CVE-2026-120705 — OSGeo GeoServer XML Injection Vulnerability",
      "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
@@ -195,19 +209,6 @@
       "EPSS 38.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133469 — Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-     "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
-     "tags": [
-      "Vates Xen Orchestra",
-      "KEV added 2026-11-25",
-      "remediate by 2026-11-28",
-      "EPSS 33.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
     }
    ]
   },
@@ -242,7 +243,8 @@
      "title": "CVE-2026-120171 — advisory",
      "desc": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high…",
      "tags": [
-      "published 2026-12-08"
+      "published 2026-12-08",
+      "EPSS 0.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
     },
@@ -252,7 +254,8 @@
      "title": "CVE-2026-120164 — advisory",
      "desc": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the…",
      "tags": [
-      "published 2026-12-08"
+      "published 2026-12-08",
+      "EPSS 0.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164"
     },
@@ -279,7 +282,8 @@
      "desc": "Dragonfly: Content-Disposition CRLF Header Injection",
      "tags": [
       "rubygems dragonfly",
-      "published 2026-12-07"
+      "published 2026-12-07",
+      "EPSS 0.6%"
      ],
      "link": "https://github.com/advisories/GHSA-m823-94r5-rmmj"
     },
@@ -290,7 +294,8 @@
      "desc": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
      "tags": [
       "npm whatsapp-api-js",
-      "published 2026-12-07"
+      "published 2026-12-07",
+      "EPSS 1.3%"
      ],
      "link": "https://github.com/advisories/GHSA-647v-fx48-f595"
     },
@@ -301,7 +306,8 @@
      "desc": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
      "tags": [
       "npm express-restify-mongoose",
-      "published 2026-12-07"
+      "published 2026-12-07",
+      "EPSS 0.8%"
      ],
      "link": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw"
     },
@@ -312,7 +318,8 @@
      "desc": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
      "tags": [
       "go github.com/nyaruka/phonenumbers",
-      "published 2026-12-07"
+      "published 2026-12-07",
+      "EPSS 0.7%"
      ],
      "link": "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw"
     },
@@ -323,7 +330,8 @@
      "desc": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
      "tags": [
       "go github.com/nyaruka/phonenumbers",
-      "published 2026-12-07"
+      "published 2026-12-07",
+      "EPSS 1.1%"
      ],
      "link": "https://github.com/advisories/GHSA-374v-j3m9-frpm"
     }
