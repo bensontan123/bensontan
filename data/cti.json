@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:00:54.635Z",
+ "updated": "2026-12-08T10:00:49.313Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -345,6 +345,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+     "desc": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's…",
+     "tags": [
+      "2026-12-08"
+     ],
+     "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
      "desc": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\"…",
      "tags": [
@@ -365,32 +375,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Australia Post discloses data breach affecting 5 million customers",
+     "desc": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees.",
+     "tags": [
+      "2026-12-08"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Woolworths shuts down website, online shopping after new breach",
      "desc": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach.",
      "tags": [
       "2026-12-08"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-     "desc": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\"",
-     "tags": [
-      "2026-12-08"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "AARP takes systems offline over AI-related security concerns",
-     "desc": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services.",
-     "tags": [
-      "2026-12-08"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
     }
    ]
   }
