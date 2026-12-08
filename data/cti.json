@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:00:50.159Z",
+ "updated": "2026-12-08T02:00:48.863Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -335,6 +335,26 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+     "desc": "",
+     "tags": [
+      "2026-12-08"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33586"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "AARP takes systems offline over AI-related security concerns",
+     "desc": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services.",
+     "tags": [
+      "2026-12-08"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -373,26 +393,6 @@
       "2026-12-07"
      ],
      "link": "https://isc.sans.edu/diary/rss/33580"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-     "desc": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-     "desc": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
     }
    ]
   }
