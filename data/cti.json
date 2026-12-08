@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:42:49.911Z",
+ "updated": "2026-12-08T19:00:47.623Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,18 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "CVE-2026-104193 — Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
+     "desc": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
+     "tags": [
+      "go github.com/gruntwork-io/terragrunt",
+      "published 2026-12-08",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-mgh6-c957-m897"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2026-77576 — pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
      "desc": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
      "tags": [
@@ -318,17 +330,6 @@
       "published 2026-12-08"
      ],
      "link": "https://github.com/advisories/GHSA-636h-q6wh-5978"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-3xcw-6mj4-4c25 — d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
-     "desc": "d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-08"
-     ],
-     "link": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25"
     }
    ]
   },

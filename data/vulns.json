@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:42:49.911Z",
+ "updated": "2026-12-08T19:00:47.623Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -678,19 +678,19 @@
    "epss": 0.007
   },
   {
-   "id": "CVE-2026-108391",
+   "id": "CVE-2026-104193",
    "origin": "GHSA",
-   "product": "npm @mobilenext/mobile-mcp",
-   "name": "Mobile Next: HTTP server mode is reachable from the network without authentication",
-   "desc": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+   "product": "go github.com/gruntwork-io/terragrunt",
+   "name": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
+   "desc": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
    "published": "2026-12-08",
    "cvss": null,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw",
-   "ghsaId": "GHSA-7fcv-4hr6-54fw",
-   "epss": 0.006
+   "url": "https://github.com/advisories/GHSA-mgh6-c957-m897",
+   "ghsaId": "GHSA-mgh6-c957-m897",
+   "epss": 0.007
   },
   {
    "id": "GHSA-636h-q6wh-5978",
