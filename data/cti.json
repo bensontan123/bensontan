@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:00:47.623Z",
+ "updated": "2026-12-08T20:00:44.220Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -218,17 +218,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-13136 — advisory",
-     "desc": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-     "tags": [
-      "published 2026-12-03",
-      "EPSS 1.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-145650 — advisory",
      "desc": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version…",
      "tags": [
@@ -247,6 +236,16 @@
       "EPSS 0.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-130526 — advisory",
+     "desc": "ColdFusion is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not…",
+     "tags": [
+      "published 2026-12-08"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130526"
     },
     {
      "cat": "NVD",
@@ -276,6 +275,54 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-82401 — Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+     "desc": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+     "tags": [
+      "go gogs.io/gogs",
+      "published 2026-12-08",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-84362 — Gogs repository API revision argument injection exposes internal details to logs",
+     "desc": "Gogs repository API revision argument injection exposes internal details to logs",
+     "tags": [
+      "go gogs.io/gogs",
+      "published 2026-12-08",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-mxrh-2rxr-6mqc"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-86006 — Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl",
+     "desc": "Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl",
+     "tags": [
+      "maven com.ctrip.framework.apollo:apollo",
+      "published 2026-12-08",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-hc48-gfrw-vp96"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-102644 — Portainer: Authorization Bypass in Docker Dashboard Endpoint",
+     "desc": "Portainer: Authorization Bypass in Docker Dashboard Endpoint",
+     "tags": [
+      "go github.com/portainer/portainer",
+      "published 2026-12-08",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-xgxf-49p8-rqqp"
+    },
+    {
+     "cat": "GHSA",
      "sev": "HIGH",
      "title": "CVE-2026-104193 — Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
      "desc": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
@@ -285,51 +332,6 @@
       "EPSS 0.7%"
      ],
      "link": "https://github.com/advisories/GHSA-mgh6-c957-m897"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-77576 — pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
-     "desc": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
-     "tags": [
-      "pip pygeoapi",
-      "published 2026-12-08"
-     ],
-     "link": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-115582 — imgproxy source-address guard permits CGNAT addresses",
-     "desc": "imgproxy source-address guard permits CGNAT addresses",
-     "tags": [
-      "go github.com/imgproxy/imgproxy",
-      "published 2026-12-08",
-      "EPSS 0.7%"
-     ],
-     "link": "https://github.com/advisories/GHSA-8w7m-q6hg-mfqm"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-776f-wxg7-434f — d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
-     "desc": "d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-08"
-     ],
-     "link": "https://github.com/advisories/GHSA-776f-wxg7-434f"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-636h-q6wh-5978 — d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
-     "desc": "d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-08"
-     ],
-     "link": "https://github.com/advisories/GHSA-636h-q6wh-5978"
     }
    ]
   },

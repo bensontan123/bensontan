@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:00:47.623Z",
+ "updated": "2026-12-08T20:00:44.220Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -423,20 +423,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-13136",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-   "published": "2026-12-03",
-   "cvss": 10,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136",
-   "epss": 0.016
-  },
-  {
    "id": "CVE-2026-145650",
    "origin": "NVD",
    "product": "",
@@ -463,6 +449,19 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
    "epss": 0.004
+  },
+  {
+   "id": "CVE-2026-130526",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "ColdFusion is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not…",
+   "published": "2026-12-08",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130526"
   },
   {
    "id": "CVE-2026-18919",
@@ -503,45 +502,6 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141373"
-  },
-  {
-   "id": "CVE-2026-44816",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-   "published": "2026-12-08",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44816"
-  },
-  {
-   "id": "CVE-2026-45493",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.",
-   "published": "2026-12-08",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45493"
-  },
-  {
-   "id": "CVE-2026-96240",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-   "published": "2026-12-08",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96240"
   },
   {
    "id": "CVE-2026-118158",
@@ -635,6 +595,60 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134"
   },
   {
+   "id": "CVE-2026-130196",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
+   "published": "2026-12-08",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130196"
+  },
+  {
+   "id": "CVE-2026-131664",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+   "published": "2026-12-08",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131664"
+  },
+  {
+   "id": "CVE-2026-132566",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
+   "published": "2026-12-08",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132566"
+  },
+  {
+   "id": "CVE-2026-82401",
+   "origin": "GHSA",
+   "product": "go gogs.io/gogs",
+   "name": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+   "desc": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+   "published": "2026-12-08",
+   "cvss": 9.6,
+   "severity": "CRITICAL",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36",
+   "ghsaId": "GHSA-2grc-qr7q-6m36",
+   "epss": 0.008
+  },
+  {
    "id": "CVE-2026-77576",
    "origin": "GHSA",
    "product": "pip pygeoapi",
@@ -719,20 +733,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-wc4h-jrwv-c2rx",
    "ghsaId": "GHSA-wc4h-jrwv-c2rx"
-  },
-  {
-   "id": "GHSA-pmhq-qp9h-4gr9",
-   "origin": "GHSA",
-   "product": "npm @wbce-d9/utils",
-   "name": "d9: Directus incorrectly handles `_in` filter",
-   "desc": "d9: Directus incorrectly handles `_in` filter",
-   "published": "2026-12-08",
-   "cvss": 6.3,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9",
-   "ghsaId": "GHSA-pmhq-qp9h-4gr9"
   },
   {
    "id": "GHSA-776f-wxg7-434f",
