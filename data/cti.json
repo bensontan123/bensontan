@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:00:51.062Z",
+ "updated": "2026-12-08T05:00:47.988Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -334,6 +334,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+     "desc": "",
+     "tags": [
+      "2026-12-08"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33586"
+    },
+    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "AARP takes systems offline over AI-related security concerns",
@@ -354,44 +364,34 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-     "desc": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter…",
+     "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+     "desc": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on…",
      "tags": [
       "2026-12-07"
      ],
-     "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+     "link": "https://isc.sans.edu/diary/rss/33584"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-     "desc": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All…",
+     "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+     "desc": "If you&#x26;#39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the…",
      "tags": [
       "2026-12-07"
      ],
-     "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+     "link": "https://isc.sans.edu/diary/rss/33582"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-     "desc": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics…",
+     "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+     "desc": "",
      "tags": [
       "2026-12-07"
      ],
-     "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-     "desc": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690…",
-     "tags": [
-      "2026-12-07"
-     ],
-     "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+     "link": "https://isc.sans.edu/diary/rss/33580"
     }
    ]
   }
