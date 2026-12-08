@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:00:50.755Z",
+ "updated": "2026-12-08T16:00:45.851Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -251,17 +251,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-120164 — advisory",
-     "desc": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the…",
-     "tags": [
-      "published 2026-12-08",
-      "EPSS 0.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-18919 — advisory",
      "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "tags": [
@@ -269,6 +258,17 @@
       "EPSS 0.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2025-15660 — advisory",
+     "desc": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "tags": [
+      "published 2026-12-03",
+      "EPSS 0.8%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660"
     }
    ]
   },

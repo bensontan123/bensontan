@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:00:50.755Z",
+ "updated": "2026-12-08T16:00:45.851Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -465,20 +465,6 @@
    "epss": 0.004
   },
   {
-   "id": "CVE-2026-120164",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the…",
-   "published": "2026-12-08",
-   "cvss": 10,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164",
-   "epss": 0.005
-  },
-  {
    "id": "CVE-2026-18919",
    "origin": "NVD",
    "product": "",
@@ -491,19 +477,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919",
    "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-133354",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A privilege escalation flaw was found in OpenShift Operator Lifecycle Manager (OLMv0). When a ClusterServiceVersion lists a custom resource definition under customresourcedefinitions.owned, OLM generates a ClusterRole granting `admin`, `edit`, and `view` verbs on that CRD type. It labels the role…",
-   "published": "2026-12-08",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133354"
   },
   {
    "id": "CVE-2026-64854",
@@ -547,20 +520,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-120166",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary JavaScript injection…",
-   "published": "2026-12-08",
-   "cvss": 9.6,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / Required",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
-   "epss": 0.008
   },
   {
    "id": "CVE-2026-144937",
@@ -645,6 +604,48 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659",
    "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-145767",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the public and may be…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
+   "epss": 0.021
+  },
+  {
+   "id": "CVE-2026-145769",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The exploit has been…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
+   "epss": 0.026
+  },
+  {
+   "id": "CVE-2026-145771",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit has been released…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771",
+   "epss": 0.026
   },
   {
    "id": "CVE-2026-62970",
