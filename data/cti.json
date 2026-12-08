@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:00:46.119Z",
+ "updated": "2026-12-08T22:00:52.871Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -275,62 +275,62 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-110781 — ESPHome: XSS via malformed SSID in the captive portal",
-     "desc": "ESPHome: XSS via malformed SSID in the captive portal",
+     "title": "CVE-2026-97388 — Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
+     "desc": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
      "tags": [
-      "pip esphome",
+      "composer sylius/paypal-plugin",
       "published 2026-12-08",
-      "EPSS 0.6%"
+      "EPSS 0.7%"
      ],
-     "link": "https://github.com/advisories/GHSA-f5mx-f697-fcp9"
+     "link": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j"
     },
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-137007 — django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
-     "desc": "django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+     "sev": "HIGH",
+     "title": "CVE-2026-102355 — dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
+     "desc": "dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
      "tags": [
-      "pip django-cms",
+      "npm @phala/dcap-qvl",
       "published 2026-12-08",
       "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-82401 — Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
-     "desc": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
-     "tags": [
-      "go gogs.io/gogs",
-      "published 2026-12-08",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
+     "link": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-84362 — Gogs repository API revision argument injection exposes internal details to logs",
-     "desc": "Gogs repository API revision argument injection exposes internal details to logs",
+     "title": "CVE-2026-64673 — Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",
+     "desc": "Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",
      "tags": [
-      "go gogs.io/gogs",
+      "go github.com/gruntwork-io/terragrunt",
       "published 2026-12-08",
-      "EPSS 0.8%"
+      "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-mxrh-2rxr-6mqc"
+     "link": "https://github.com/advisories/GHSA-qchr-fph4-5x9f"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-67534 — frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+     "desc": "frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+     "tags": [
+      "npm frontmcp",
+      "published 2026-12-08",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-86006 — Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl",
-     "desc": "Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl",
+     "title": "CVE-2026-104205 — HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
+     "desc": "HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
      "tags": [
-      "maven com.ctrip.framework.apollo:apollo",
+      "npm html-minifier-next",
       "published 2026-12-08",
-      "EPSS 0.6%"
+      "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-hc48-gfrw-vp96"
+     "link": "https://github.com/advisories/GHSA-34rq-ghfm-r98r"
     }
    ]
   },
