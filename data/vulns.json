@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:00:55.856Z",
+ "updated": "2026-12-08T08:00:48.155Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -463,6 +463,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
   },
   {
+   "id": "CVE-2026-120164",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the…",
+   "published": "2026-12-08",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164"
+  },
+  {
    "id": "CVE-2026-18919",
    "origin": "NVD",
    "product": "",
@@ -628,20 +641,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
    "epss": 0.021
-  },
-  {
-   "id": "CVE-2026-145769",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The exploit has been…",
-   "published": "2026-12-07",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
-   "epss": 0.026
   },
   {
    "id": "CVE-2026-62970",
