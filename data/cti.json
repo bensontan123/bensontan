@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:00:47.058Z",
+ "updated": "2026-12-09T08:00:44.085Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -345,52 +345,52 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+     "desc": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+     "desc": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+     "desc": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+     "desc": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
      "desc": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage…",
      "tags": [
       "2026-12-09"
      ],
      "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
-    },
-    {
-     "cat": "Krebs on Security",
-     "sev": "NEWS",
-     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-     "desc": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Siemens Mendix OIDC Provider",
-     "desc": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest…",
-     "tags": [
-      "2026-12-08"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Malcolm",
-     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of…",
-     "tags": [
-      "2026-12-08"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Hitachi Energy RTU500 series CMU",
-     "desc": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product…",
-     "tags": [
-      "2026-12-08"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
     }
    ]
   }
