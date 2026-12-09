@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:00:48.566Z",
+ "updated": "2026-12-09T00:00:50.899Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -260,12 +260,12 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-122851 — advisory",
-     "desc": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
+     "title": "CVE-2026-128173 — advisory",
+     "desc": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
      "tags": [
       "published 2026-12-08"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
     }
    ]
   },
@@ -275,61 +275,58 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "GHSA-3j9g-mpfq-47pc — d9 exposes sensitive hash fields in item revision history",
-     "desc": "d9 exposes sensitive hash fields in item revision history",
+     "title": "GHSA-ppqv-h89f-6q9p — Django CMS wizard permits cross-site page creation through an unvalidated parent",
+     "desc": "Django CMS wizard permits cross-site page creation through an unvalidated parent",
      "tags": [
-      "npm @wbce-d9/api",
+      "pip django-cms",
       "published 2026-12-08"
      ],
-     "link": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-97388 — Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
-     "desc": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
-     "tags": [
-      "composer sylius/paypal-plugin",
-      "published 2026-12-08",
-      "EPSS 0.7%"
-     ],
-     "link": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-102355 — dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
-     "desc": "dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
-     "tags": [
-      "npm @phala/dcap-qvl",
-      "published 2026-12-08",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj"
+     "link": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-64673 — Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",
-     "desc": "Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",
+     "title": "GHSA-976q-w6ch-6w82 — Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
+     "desc": "Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
      "tags": [
-      "go github.com/gruntwork-io/terragrunt",
-      "published 2026-12-08",
-      "EPSS 0.5%"
+      "pip django-cms",
+      "published 2026-12-08"
      ],
-     "link": "https://github.com/advisories/GHSA-qchr-fph4-5x9f"
+     "link": "https://github.com/advisories/GHSA-976q-w6ch-6w82"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-67534 — frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
-     "desc": "frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+     "sev": "LOW",
+     "title": "GHSA-7fqg-chmv-c89g — django CMS page creation can disclose cross-site or restricted page-type content",
+     "desc": "django CMS page creation can disclose cross-site or restricted page-type content",
      "tags": [
-      "npm frontmcp",
-      "published 2026-12-08",
-      "EPSS 0.3%"
+      "pip django-cms",
+      "published 2026-12-08"
      ],
-     "link": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg"
+     "link": "https://github.com/advisories/GHSA-7fqg-chmv-c89g"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-m7hp-ffpv-6jhv — django-cms permission cache exposes other sites' page-tree metadata",
+     "desc": "django-cms permission cache exposes other sites' page-tree metadata",
+     "tags": [
+      "pip django-cms",
+      "published 2026-12-08"
+     ],
+     "link": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-126837 — MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+     "desc": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+     "tags": [
+      "npm mongodb",
+      "published 2026-12-08",
+      "EPSS 0.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"
     }
    ]
   },
