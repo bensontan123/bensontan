@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:00:52.348Z",
+ "updated": "2026-12-09T14:00:45.438Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -80,6 +80,28 @@
    "link": "https://www.hkcert.org/security-bulletin/sap-products-multiple-vulnerabilities_20261209"
   },
   {
+   "date": "2026-12-09",
+   "region": "JP",
+   "cat": "News",
+   "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+   "desc": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/japan-cyberattack-political-party"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "CN",
+   "cat": "News",
+   "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+   "desc": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI…",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/china-anthropic-mythos-kimi"
+  },
+  {
    "date": "2026-12-08",
    "region": "SG",
    "cat": "Advisory",
@@ -144,17 +166,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/teamviewer-remote-code-execution-vulnerability_20261208"
-  },
-  {
-   "date": "2026-12-08",
-   "region": "AU",
-   "cat": "News",
-   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-   "desc": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
   },
   {
    "date": "2026-12-07",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
-  },
-  {
-   "date": "2026-11-11",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }
