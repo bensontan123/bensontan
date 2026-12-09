@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:00:47.907Z",
+ "updated": "2026-12-09T23:00:49.272Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "LOW",
      "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
      "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message…",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability",
      "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the…",
      "tags": [
@@ -216,17 +216,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-145650 — advisory",
-     "desc": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version…",
-     "tags": [
-      "published 2026-12-06",
-      "EPSS 1.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-133300 — advisory",
      "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
      "tags": [
@@ -267,6 +256,17 @@
       "EPSS 1.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-147356 — advisory",
+     "desc": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results in stack-based…",
+     "tags": [
+      "published 2026-12-08",
+      "EPSS 0.8%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147356"
     }
    ]
   },
@@ -276,67 +276,78 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "GHSA-mgv8-5r6j-2gjq — django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
-     "desc": "django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
+     "title": "CVE-2026-129244 — GeoServer: WFS stored query exception discloses data directory path",
+     "desc": "GeoServer: WFS stored query exception discloses data directory path",
      "tags": [
-      "pip django-cms",
-      "published 2026-12-09"
+      "maven org.geoserver:gs-wfs-core",
+      "published 2026-12-09",
+      "EPSS 5.6%"
      ],
-     "link": "https://github.com/advisories/GHSA-mgv8-5r6j-2gjq"
+     "link": "https://github.com/advisories/GHSA-4v26-c537-jvxc"
     },
     {
      "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-110800 — ZITADEL: Server-Side Request Forgery (SSRF) in Organization Domain HTTP Verification",
-     "desc": "ZITADEL: Server-Side Request Forgery (SSRF) in Organization Domain HTTP Verification",
+     "sev": "HIGH",
+     "title": "CVE-2026-129242 — GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
+     "desc": "GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
      "tags": [
-      "go github.com/zitadel/zitadel",
+      "maven org.geoserver.security:gs-sec-jdbc",
       "published 2026-12-09",
-      "EPSS 0.4%"
+      "EPSS 3.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-93hm-8q29-c8cr"
+     "link": "https://github.com/advisories/GHSA-9wf2-fcgq-vxhq"
     },
     {
      "cat": "GHSA",
      "sev": "CRITICAL",
-     "title": "CVE-2026-110796 — ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
-     "desc": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
-     "tags": [
-      "go github.com/zitadel/zitadel",
-      "published 2026-12-09",
-      "EPSS 0.9%"
-     ],
-     "link": "https://github.com/advisories/GHSA-45f2-5q3r-xgg6"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-110801 — ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
-     "desc": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
-     "tags": [
-      "go github.com/zitadel/zitadel",
-      "published 2026-12-09",
-      "EPSS 1.1%"
-     ],
-     "link": "https://github.com/advisories/GHSA-738m-7888-jfv8"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-103934 — Enclave: Protection Mechanism Failure in @enclave-vm/core",
-     "desc": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
+     "title": "CVE-2026-129311 — Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
+     "desc": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
      "tags": [
       "npm @enclave-vm/core",
       "published 2026-12-09",
-      "EPSS 0.5%"
+      "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52"
+     "link": "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-129310 — Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
+     "desc": "Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
+     "tags": [
+      "npm @enclave-vm/core",
+      "published 2026-12-09",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-j3v4-xfqw-7r96"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-126195 — Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+     "desc": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+     "tags": [
+      "pip ray",
+      "published 2026-12-09",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+     "desc": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+    },
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
@@ -386,16 +397,6 @@
       "2026-12-09"
      ],
      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-     "desc": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
     }
    ]
   }
