@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:00:48.211Z",
+ "updated": "2026-12-09T15:00:58.151Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -27,7 +27,7 @@
       "Microsoft Azure API Management (APIM)",
       "KEV added 2026-12-04",
       "remediate by 2026-12-07",
-      "EPSS 4.0%"
+      "EPSS 9.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
     },
@@ -66,7 +66,7 @@
       "Acronis Acronis Backup",
       "KEV added 2026-12-03",
       "remediate by 2026-12-17",
-      "EPSS 1.8%"
+      "EPSS 4.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
     }
@@ -161,6 +161,19 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
+     "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+     "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+     "tags": [
+      "Drupal Core",
+      "KEV added 2026-11-27",
+      "remediate by 2026-11-30",
+      "EPSS 55.3%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
      "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
      "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
      "tags": [
@@ -170,19 +183,6 @@
       "EPSS 55.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-     "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-     "tags": [
-      "Drupal Core",
-      "KEV added 2026-11-27",
-      "remediate by 2026-11-30",
-      "EPSS 54.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
     },
     {
      "cat": "EPSS",
@@ -233,7 +233,7 @@
      "desc": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high…",
      "tags": [
       "published 2026-12-08",
-      "EPSS 0.4%"
+      "EPSS 0.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171"
     },
@@ -243,7 +243,8 @@
      "title": "CVE-2026-141501 — advisory",
      "desc": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of…",
      "tags": [
-      "published 2026-12-08"
+      "published 2026-12-08",
+      "EPSS 1.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501"
     },
@@ -253,7 +254,8 @@
      "title": "CVE-2026-118158 — advisory",
      "desc": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
      "tags": [
-      "published 2026-12-08"
+      "published 2026-12-08",
+      "EPSS 5.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158"
     },
@@ -263,7 +265,8 @@
      "title": "CVE-2026-128173 — advisory",
      "desc": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
      "tags": [
-      "published 2026-12-08"
+      "published 2026-12-08",
+      "EPSS 4.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
     }
