@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:00:50.948Z",
+ "updated": "2026-12-09T22:00:47.907Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -464,18 +464,18 @@
    "epss": 0.006
   },
   {
-   "id": "CVE-2026-128173",
+   "id": "CVE-2026-133300",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
-   "published": "2026-12-08",
+   "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+   "published": "2026-12-04",
    "cvss": 9.8,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173",
-   "epss": 0.047
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
+   "epss": 0.015
   },
   {
    "id": "CVE-2026-145700",
@@ -490,19 +490,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700",
    "epss": 0.016
-  },
-  {
-   "id": "CVE-2026-146629",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The Nav Menu Manager plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.2.7.1 This is due to the `Noakes_Menu_Manager::shortcode()` handler forwarding all shortcode attributes except `walker` verbatim to `wp_nav_menu()` with no allowlist, allowing the…",
-   "published": "2026-12-09",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146629"
   },
   {
    "id": "CVE-2026-18160",
@@ -659,6 +646,20 @@
    "epss": 0.026
   },
   {
+   "id": "CVE-2026-145858",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used.",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145858",
+   "epss": 0.021
+  },
+  {
    "id": "CVE-2026-110801",
    "origin": "GHSA",
    "product": "go github.com/zitadel/zitadel",
@@ -734,19 +735,18 @@
    "epss": 0.004
   },
   {
-   "id": "CVE-2026-77479",
+   "id": "GHSA-mgv8-5r6j-2gjq",
    "origin": "GHSA",
-   "product": "pip fittrackee",
-   "name": "FitTrackee: Map/route privacy bypass: precise GPS coordinates of a private route exposed via the chart_data API",
-   "desc": "FitTrackee: Map/route privacy bypass: precise GPS coordinates of a private route exposed via the chart_data API",
+   "product": "pip django-cms",
+   "name": "django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
+   "desc": "django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
    "published": "2026-12-09",
-   "cvss": 7.5,
-   "severity": "HIGH",
+   "cvss": 5.4,
+   "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-ccv3-xq4j-5gw7",
-   "ghsaId": "GHSA-ccv3-xq4j-5gw7",
-   "epss": 0.004
+   "url": "https://github.com/advisories/GHSA-mgv8-5r6j-2gjq",
+   "ghsaId": "GHSA-mgv8-5r6j-2gjq"
   },
   {
    "id": "CVE-2026-102286",

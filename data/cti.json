@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:00:50.948Z",
+ "updated": "2026-12-09T22:00:47.907Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -227,13 +227,13 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-128173 — advisory",
-     "desc": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+     "title": "CVE-2026-133300 — advisory",
+     "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
      "tags": [
-      "published 2026-12-08",
-      "EPSS 4.7%"
+      "published 2026-12-04",
+      "EPSS 1.5%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
     },
     {
      "cat": "NVD",
@@ -249,16 +249,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-146629 — advisory",
-     "desc": "The Nav Menu Manager plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.2.7.1 This is due to the `Noakes_Menu_Manager::shortcode()` handler forwarding all shortcode attributes except `walker` verbatim to `wp_nav_menu()` with no allowlist, allowing the…",
-     "tags": [
-      "published 2026-12-09"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146629"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-18160 — advisory",
      "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
      "tags": [
@@ -266,12 +256,34 @@
       "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-132874 — advisory",
+     "desc": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitation of this issue…",
+     "tags": [
+      "published 2026-12-08",
+      "EPSS 1.0%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-mgv8-5r6j-2gjq — django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
+     "desc": "django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
+     "tags": [
+      "pip django-cms",
+      "published 2026-12-09"
+     ],
+     "link": "https://github.com/advisories/GHSA-mgv8-5r6j-2gjq"
+    },
     {
      "cat": "GHSA",
      "sev": "LOW",
@@ -319,18 +331,6 @@
       "EPSS 0.5%"
      ],
      "link": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-102287 — Apollo Router: Stack overflow (DoS) in query planner via duplicate `@defer` labels",
-     "desc": "Apollo Router: Stack overflow (DoS) in query planner via duplicate `@defer` labels",
-     "tags": [
-      "rust apollo-router",
-      "published 2026-12-09",
-      "EPSS 1.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-gr6h-4wpf-xp52"
     }
    ]
   },
