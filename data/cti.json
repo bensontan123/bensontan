@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:00:47.197Z",
+ "updated": "2026-12-09T19:00:57.731Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -56,7 +56,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-145693 — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
      "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session…",
      "tags": [
@@ -74,7 +74,7 @@
    "items": [
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
      "tags": [
@@ -87,7 +87,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability",
      "desc": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
      "tags": [
@@ -100,7 +100,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-72898 — Metabase SQL Injection Vulnerability",
      "desc": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored…",
      "tags": [
@@ -113,7 +113,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-63077 — JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
      "desc": "JetBrains TeamCity contains a deserialization of untrusted data vulnerability that could allow unauthenticated remote code execution via the agent polling protocol.",
      "tags": [
@@ -126,7 +126,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "MEDIUM",
      "title": "CVE-2026-20316 — Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability",
      "desc": "Cisco Secure Firewall Management Center (FMC) formerly known as Firepower Management Center contains a use of hard-coded password vulnerability that could allow an unauthenticated, remote attacker to log in to an affected device using a low-privileged account to access sensitive data within the…",
      "tags": [
@@ -144,20 +144,7 @@
    "items": [
     {
      "cat": "EPSS",
-     "sev": "PENDING",
-     "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-     "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
-     "tags": [
-      "Rejetto HTTP File Server (HFS)",
-      "KEV added 2026-11-30",
-      "remediate by 2026-12-03",
-      "EPSS 55.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
      "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
      "tags": [
@@ -170,7 +157,20 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+     "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
+     "tags": [
+      "Rejetto HTTP File Server (HFS)",
+      "KEV added 2026-11-30",
+      "remediate by 2026-12-03",
+      "EPSS 55.3%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "HIGH",
      "title": "CVE-2026-120705 — OSGeo GeoServer XML Injection Vulnerability",
      "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
      "tags": [
@@ -183,7 +183,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
      "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
      "tags": [
@@ -196,7 +196,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-133469 — Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
      "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
      "tags": [
@@ -206,6 +206,65 @@
       "EPSS 33.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+    }
+   ]
+  },
+  {
+   "label": "High-severity CVEs just published (NVD)",
+   "items": [
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-145650 — advisory",
+     "desc": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version…",
+     "tags": [
+      "published 2026-12-06",
+      "EPSS 1.2%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-128173 — advisory",
+     "desc": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+     "tags": [
+      "published 2026-12-08",
+      "EPSS 4.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-145700 — advisory",
+     "desc": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
+     "tags": [
+      "published 2026-12-08",
+      "EPSS 1.6%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-86329 — advisory",
+     "desc": "A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud Object Gateway used in OpenShift Data Foundation. The management API fails to require authentication or verify existing administrative state before allowing the creation of new accounts. An unauthenticated remote…",
+     "tags": [
+      "published 2026-12-09",
+      "EPSS 1.1%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86329"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-146629 — advisory",
+     "desc": "The Nav Menu Manager plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.2.7.1 This is due to the `Noakes_Menu_Manager::shortcode()` handler forwarding all shortcode attributes except `walker` verbatim to `wp_nav_menu()` with no allowlist, allowing the…",
+     "tags": [
+      "published 2026-12-09"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146629"
     }
    ]
   },
@@ -285,12 +344,32 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+     "desc": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33594"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
      "desc": "",
      "tags": [
       "2026-12-09"
      ],
      "link": "https://isc.sans.edu/diary/rss/33590"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+     "desc": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR)…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
     },
     {
      "cat": "The Hacker News",
@@ -311,26 +390,6 @@
       "2026-12-09"
      ],
      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-     "desc": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-     "desc": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
     }
    ]
   }

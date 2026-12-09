@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:00:45.438Z",
+ "updated": "2026-12-09T19:00:57.731Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -78,6 +78,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/sap-products-multiple-vulnerabilities_20261209"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "APAC",
+   "cat": "News",
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "desc": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR)…",
+   "tags": [
+    "The Hacker News"
+   ],
+   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
   },
   {
    "date": "2026-12-09",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-172"
-  },
-  {
-   "date": "2026-12-01",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
   }
  ]
 }
