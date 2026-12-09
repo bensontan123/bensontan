@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:00:58.151Z",
+ "updated": "2026-12-09T16:00:48.558Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -338,6 +338,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+     "desc": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33592"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
      "desc": "",
      "tags": [
@@ -384,16 +394,6 @@
       "2026-12-09"
      ],
      "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-     "desc": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
     }
    ]
   }
