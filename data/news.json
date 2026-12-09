@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:00:44.085Z",
+ "updated": "2026-12-09T09:00:46.567Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -138,17 +138,6 @@
    "date": "2026-12-08",
    "region": "AU",
    "cat": "News",
-   "title": "Woolworths shuts down website, online shopping after new breach",
-   "desc": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach.",
-   "tags": [
-    "BleepingComputer"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
-  },
-  {
-   "date": "2026-12-08",
-   "region": "AU",
-   "cat": "News",
    "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
    "desc": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
    "tags": [
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-171"
+  },
+  {
+   "date": "2026-11-25",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Active Exploitation of Vulnerability in Cisco Expressway",
+   "desc": "Attackers are exploiting a critical vulnerability in Cisco Expressway to execute arbitrary operating system commands as root. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-170"
   }
  ]
 }
