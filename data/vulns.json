@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:00:48.457Z",
+ "updated": "2026-12-09T21:00:50.948Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -7,7 +7,7 @@
   "GHSA"
  ],
  "catalogVersion": "2026.12.09",
- "catalogCount": 1819,
+ "catalogCount": 1821,
  "counts": {
   "kev": 24,
   "nvd": 15,
@@ -98,40 +98,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
    "epss": 0.333
-  },
-  {
-   "id": "CVE-2026-133303",
-   "origin": "KEV",
-   "product": "Mitel MiCollab",
-   "name": "Mitel MiCollab XML Injection Vulnerability",
-   "desc": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
-   "kevAdded": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "published": "2026-11-19",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
-   "epss": 0.016
-  },
-  {
-   "id": "CVE-2026-133323",
-   "origin": "KEV",
-   "product": "Mitel MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "desc": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
-   "kevAdded": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "published": "2026-11-19",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
-   "epss": 0.124
   },
   {
    "id": "CVE-2026-145717",
@@ -336,6 +302,22 @@
    "epss": 0.051
   },
   {
+   "id": "CVE-2026-131530",
+   "origin": "KEV",
+   "product": "Cisco Secure Email Gateway",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain…",
+   "kevAdded": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "published": "2026-12-09",
+   "cvss": 6.5,
+   "severity": "MEDIUM",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+  },
+  {
    "id": "CVE-2026-125160",
    "origin": "KEV",
    "product": "TYPO3 TYPO3 CMS",
@@ -404,11 +386,28 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-131530",
+   "id": "CVE-2026-23871",
    "origin": "KEV",
-   "product": "Cisco Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain…",
+   "product": "Meta Platforms WhatsApp",
+   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message…",
+   "kevAdded": "2026-12-09",
+   "due": "2026-12-23",
+   "ransomware": false,
+   "published": "",
+   "cvss": null,
+   "severity": "PENDING",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+   "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-52910",
+   "origin": "KEV",
+   "product": "Linux Kernel",
+   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the…",
    "kevAdded": "2026-12-09",
    "due": "2026-12-12",
    "ransomware": false,
@@ -417,7 +416,8 @@
    "severity": "PENDING",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+   "epss": 0.002
   },
   {
    "id": "CVE-2026-145650",
@@ -490,20 +490,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700",
    "epss": 0.016
-  },
-  {
-   "id": "CVE-2026-86329",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud Object Gateway used in OpenShift Data Foundation. The management API fails to require authentication or verify existing administrative state before allowing the creation of new accounts. An unauthenticated remote…",
-   "published": "2026-12-09",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86329",
-   "epss": 0.011
   },
   {
    "id": "CVE-2026-146629",
@@ -589,34 +575,6 @@
    "epss": 0.008
   },
   {
-   "id": "CVE-2026-147358",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A security vulnerability has been detected in Edimax BR-6478AC 1.23. This issue affects the function formiNICbasic of the file /goform/formiNICbasic of the component POST Request Handler. The manipulation of the argument pskValue leads to stack-based buffer overflow. The attack may be initiated…",
-   "published": "2026-12-08",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147358",
-   "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-147650",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Froxlor 2.1.0 before 2.3.17 contains a link-following vulnerability in FileDir::makeCorrectDir(), which resolves only one level of symbolic links, so a two-hop symlink chain bypasses customer home directory containment. Authenticated customers with FTP or SSH access can plant such a chain and…",
-   "published": "2026-12-09",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147650",
-   "epss": 0.012
-  },
-  {
    "id": "CVE-2026-144884",
    "origin": "NVD",
    "product": "",
@@ -657,6 +615,48 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659",
    "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-145767",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the public and may be…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
+   "epss": 0.021
+  },
+  {
+   "id": "CVE-2026-145769",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The exploit has been…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
+   "epss": 0.026
+  },
+  {
+   "id": "CVE-2026-145771",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit has been released…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771",
+   "epss": 0.026
   },
   {
    "id": "CVE-2026-110801",

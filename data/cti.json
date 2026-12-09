@@ -1,10 +1,36 @@
 {
- "updated": "2026-12-09T20:00:48.457Z",
+ "updated": "2026-12-09T21:00:50.948Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
    "label": "Newly exploited — latest CISA KEV additions",
    "items": [
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+     "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message…",
+     "tags": [
+      "Meta Platforms WhatsApp",
+      "KEV added 2026-12-09",
+      "remediate by 2026-12-23",
+      "EPSS 0.5%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+    },
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+     "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the…",
+     "tags": [
+      "Linux Kernel",
+      "KEV added 2026-12-09",
+      "remediate by 2026-12-12",
+      "EPSS 0.2%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+    },
     {
      "cat": "KEV",
      "sev": "CRITICAL",
@@ -41,31 +67,6 @@
       "remediate by 2026-12-23"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
-    },
-    {
-     "cat": "KEV",
-     "sev": "PENDING",
-     "title": "CVE-2026-131530 — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-     "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain…",
-     "tags": [
-      "Cisco Secure Email Gateway",
-      "KEV added 2026-12-09",
-      "remediate by 2026-12-12"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
-    },
-    {
-     "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-145693 — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-     "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session…",
-     "tags": [
-      "Microsoft Exchange Server",
-      "KEV added 2026-12-07",
-      "remediate by 2026-12-10",
-      "EPSS 3.1%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
     }
    ]
   },
@@ -248,23 +249,23 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-86329 — advisory",
-     "desc": "A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud Object Gateway used in OpenShift Data Foundation. The management API fails to require authentication or verify existing administrative state before allowing the creation of new accounts. An unauthenticated remote…",
-     "tags": [
-      "published 2026-12-09",
-      "EPSS 1.1%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86329"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-146629 — advisory",
      "desc": "The Nav Menu Manager plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.2.7.1 This is due to the `Noakes_Menu_Manager::shortcode()` handler forwarding all shortcode attributes except `walker` verbatim to `wp_nav_menu()` with no allowlist, allowing the…",
      "tags": [
       "published 2026-12-09"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146629"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-18160 — advisory",
+     "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+     "tags": [
+      "published 2026-12-03",
+      "EPSS 0.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
     }
    ]
   },
