@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:00:46.567Z",
+ "updated": "2026-12-09T10:00:52.348Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -83,6 +83,28 @@
    "date": "2026-12-08",
    "region": "SG",
    "cat": "Advisory",
+   "title": "Critical Vulnerabilities in SAP Products",
+   "desc": "Attackers can exploit critical vulnerabilities in SAP products to bypass controls to gain unauthorised access to sensitive data and perform unauthorised operations. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-179"
+  },
+  {
+   "date": "2026-12-08",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Active Exploitation of Critical Vulnerabilities in Azure API Management and Microsoft Exchange Server",
+   "desc": "Attackers are exploiting critical vulnerabilities in Azure API Management and Microsoft Exchange Server to elevate privileges and access mail accounts. Affected users and administrators are advised to implement mitigation measures…",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
+  },
+  {
+   "date": "2026-12-08",
+   "region": "SG",
+   "cat": "Advisory",
    "title": "December 2026 Monthly Patch",
    "desc": "Microsoft has released security patches to address multiple vulnerabilities in their software and products.",
    "tags": [
@@ -122,17 +144,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/teamviewer-remote-code-execution-vulnerability_20261208"
-  },
-  {
-   "date": "2026-12-08",
-   "region": "AU",
-   "cat": "News",
-   "title": "Australia Post discloses data breach affecting 5 million customers",
-   "desc": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees.",
-   "tags": [
-    "BleepingComputer"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
   },
   {
    "date": "2026-12-08",
@@ -245,26 +256,15 @@
    "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
   },
   {
-   "date": "2026-11-26",
-   "region": "SG",
+   "date": "2026-11-11",
+   "region": "JP",
    "cat": "Advisory",
-   "title": "Critical Vulnerabilities in VMware Products",
-   "desc": "Attackers can exploit critical vulnerabilities in VMware products to bypass authentication and execute arbitrary code on affected systems. Patch immediately.",
+   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
+   "desc": "",
    "tags": [
-    "SingCERT"
+    "JPCERT/CC"
    ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-171"
-  },
-  {
-   "date": "2026-11-25",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Active Exploitation of Vulnerability in Cisco Expressway",
-   "desc": "Attackers are exploiting a critical vulnerability in Cisco Expressway to execute arbitrary operating system commands as root. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-170"
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }
