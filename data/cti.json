@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:00:47.061Z",
+ "updated": "2026-12-09T13:00:48.211Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -345,6 +345,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+     "desc": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
      "desc": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap…",
      "tags": [
@@ -381,16 +391,6 @@
       "2026-12-09"
      ],
      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-     "desc": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
     }
    ]
   }
