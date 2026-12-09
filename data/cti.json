@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:00:44.085Z",
+ "updated": "2026-12-09T12:00:47.061Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -345,6 +345,36 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+     "desc": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+     "desc": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+     "desc": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
      "desc": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the…",
      "tags": [
@@ -361,36 +391,6 @@
       "2026-12-09"
      ],
      "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-     "desc": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-     "desc": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-     "desc": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
     }
    ]
   }
