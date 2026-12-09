@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:00:50.899Z",
+ "updated": "2026-12-09T01:00:45.935Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -274,65 +274,74 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-ppqv-h89f-6q9p — Django CMS wizard permits cross-site page creation through an unvalidated parent",
-     "desc": "Django CMS wizard permits cross-site page creation through an unvalidated parent",
+     "sev": "HIGH",
+     "title": "GHSA-vwcw-r26r-22cc — Delegated django CMS administrators can take over superuser accounts",
+     "desc": "Delegated django CMS administrators can take over superuser accounts",
      "tags": [
       "pip django-cms",
-      "published 2026-12-08"
+      "published 2026-12-09"
      ],
-     "link": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p"
+     "link": "https://github.com/advisories/GHSA-vwcw-r26r-22cc"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "GHSA-976q-w6ch-6w82 — Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
-     "desc": "Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
+     "title": "GHSA-8rrx-5c4m-whxc — django-cms missing authorization exposes non-PageContent plugin content",
+     "desc": "django-cms missing authorization exposes non-PageContent plugin content",
      "tags": [
       "pip django-cms",
-      "published 2026-12-08"
+      "published 2026-12-09"
      ],
-     "link": "https://github.com/advisories/GHSA-976q-w6ch-6w82"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "GHSA-7fqg-chmv-c89g — django CMS page creation can disclose cross-site or restricted page-type content",
-     "desc": "django CMS page creation can disclose cross-site or restricted page-type content",
-     "tags": [
-      "pip django-cms",
-      "published 2026-12-08"
-     ],
-     "link": "https://github.com/advisories/GHSA-7fqg-chmv-c89g"
+     "link": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "GHSA-m7hp-ffpv-6jhv — django-cms permission cache exposes other sites' page-tree metadata",
-     "desc": "django-cms permission cache exposes other sites' page-tree metadata",
+     "title": "GHSA-cx9c-3cc5-gg94 — django-cms privilege escalation via global page permissions",
+     "desc": "django-cms privilege escalation via global page permissions",
      "tags": [
       "pip django-cms",
-      "published 2026-12-08"
+      "published 2026-12-09"
      ],
-     "link": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv"
+     "link": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94"
     },
     {
      "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-126837 — MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
-     "desc": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+     "sev": "MEDIUM",
+     "title": "GHSA-g52p-phr3-hvx9 — Django-cms page-add authorization bypass",
+     "desc": "Django-cms page-add authorization bypass",
      "tags": [
-      "npm mongodb",
-      "published 2026-12-08",
-      "EPSS 0.2%"
+      "pip django-cms",
+      "published 2026-12-09"
      ],
-     "link": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"
+     "link": "https://github.com/advisories/GHSA-g52p-phr3-hvx9"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-79vf-xh44-8cpm — django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+     "desc": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+     "tags": [
+      "pip django-cms",
+      "published 2026-12-09"
+     ],
+     "link": "https://github.com/advisories/GHSA-79vf-xh44-8cpm"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "Krebs on Security",
+     "sev": "NEWS",
+     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+     "desc": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    },
     {
      "cat": "CISA",
      "sev": "NEWS",
@@ -382,16 +391,6 @@
       "2026-12-08"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Siemens Industrial Edge Management Pro/Virtual",
-     "desc": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this…",
-     "tags": [
-      "2026-12-08"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
     }
    ]
   }

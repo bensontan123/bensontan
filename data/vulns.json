@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:00:50.899Z",
+ "updated": "2026-12-09T01:00:45.935Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -652,19 +652,32 @@
    "ghsaId": "GHSA-783c-g97w-mq7q"
   },
   {
-   "id": "CVE-2026-97388",
+   "id": "GHSA-vwcw-r26r-22cc",
    "origin": "GHSA",
-   "product": "composer sylius/paypal-plugin",
-   "name": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
-   "desc": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
-   "published": "2026-12-08",
-   "cvss": 8.2,
+   "product": "pip django-cms",
+   "name": "Delegated django CMS administrators can take over superuser accounts",
+   "desc": "Delegated django CMS administrators can take over superuser accounts",
+   "published": "2026-12-09",
+   "cvss": 7.2,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j",
-   "ghsaId": "GHSA-68x5-h4fj-7x4j",
-   "epss": 0.007
+   "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
+   "ghsaId": "GHSA-vwcw-r26r-22cc"
+  },
+  {
+   "id": "GHSA-79vf-xh44-8cpm",
+   "origin": "GHSA",
+   "product": "pip django-cms",
+   "name": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+   "desc": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+   "published": "2026-12-09",
+   "cvss": 7.1,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
+   "ghsaId": "GHSA-79vf-xh44-8cpm"
   },
   {
    "id": "CVE-2026-119179",
@@ -682,19 +695,18 @@
    "epss": 0.003
   },
   {
-   "id": "CVE-2026-102355",
+   "id": "GHSA-8rrx-5c4m-whxc",
    "origin": "GHSA",
-   "product": "npm @phala/dcap-qvl",
-   "name": "dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
-   "desc": "dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
-   "published": "2026-12-08",
-   "cvss": null,
-   "severity": "HIGH",
+   "product": "pip django-cms",
+   "name": "django-cms missing authorization exposes non-PageContent plugin content",
+   "desc": "django-cms missing authorization exposes non-PageContent plugin content",
+   "published": "2026-12-09",
+   "cvss": 6.5,
+   "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj",
-   "ghsaId": "GHSA-2cjj-h43h-m6xj",
-   "epss": 0.005
+   "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
+   "ghsaId": "GHSA-8rrx-5c4m-whxc"
   },
   {
    "id": "GHSA-976q-w6ch-6w82",
@@ -711,46 +723,32 @@
    "ghsaId": "GHSA-976q-w6ch-6w82"
   },
   {
-   "id": "GHSA-3j9g-mpfq-47pc",
+   "id": "GHSA-cx9c-3cc5-gg94",
    "origin": "GHSA",
-   "product": "npm @wbce-d9/api",
-   "name": "d9 exposes sensitive hash fields in item revision history",
-   "desc": "d9 exposes sensitive hash fields in item revision history",
-   "published": "2026-12-08",
-   "cvss": 6.5,
+   "product": "pip django-cms",
+   "name": "django-cms privilege escalation via global page permissions",
+   "desc": "django-cms privilege escalation via global page permissions",
+   "published": "2026-12-09",
+   "cvss": 6,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc",
-   "ghsaId": "GHSA-3j9g-mpfq-47pc"
+   "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
+   "ghsaId": "GHSA-cx9c-3cc5-gg94"
   },
   {
-   "id": "GHSA-f35j-rhxv-rf2j",
+   "id": "GHSA-g52p-phr3-hvx9",
    "origin": "GHSA",
-   "product": "npm @wbce-d9/api",
-   "name": "d9 exposes query-string access tokens in raw logs",
-   "desc": "d9 exposes query-string access tokens in raw logs",
-   "published": "2026-12-08",
-   "cvss": 5.8,
+   "product": "pip django-cms",
+   "name": "Django-cms page-add authorization bypass",
+   "desc": "Django-cms page-add authorization bypass",
+   "published": "2026-12-09",
+   "cvss": 4.3,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-f35j-rhxv-rf2j",
-   "ghsaId": "GHSA-f35j-rhxv-rf2j"
-  },
-  {
-   "id": "GHSA-qgpj-xrc4-vf62",
-   "origin": "GHSA",
-   "product": "npm @wbce-d9/api",
-   "name": "d9 exposes GraphQL schema metadata when introspection is disabled",
-   "desc": "d9 exposes GraphQL schema metadata when introspection is disabled",
-   "published": "2026-12-08",
-   "cvss": 5.3,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-qgpj-xrc4-vf62",
-   "ghsaId": "GHSA-qgpj-xrc4-vf62"
+   "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
+   "ghsaId": "GHSA-g52p-phr3-hvx9"
   }
  ]
 }
