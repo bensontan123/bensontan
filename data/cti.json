@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:00:57.731Z",
+ "updated": "2026-12-09T20:00:48.457Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-145717 — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
      "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the…",
      "tags": [
@@ -32,7 +32,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
      "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP…",
      "tags": [
@@ -273,58 +273,63 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-110800 — ZITADEL: Server-Side Request Forgery (SSRF) in Organization Domain HTTP Verification",
+     "desc": "ZITADEL: Server-Side Request Forgery (SSRF) in Organization Domain HTTP Verification",
+     "tags": [
+      "go github.com/zitadel/zitadel",
+      "published 2026-12-09",
+      "EPSS 0.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-93hm-8q29-c8cr"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-110796 — ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+     "desc": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+     "tags": [
+      "go github.com/zitadel/zitadel",
+      "published 2026-12-09",
+      "EPSS 0.9%"
+     ],
+     "link": "https://github.com/advisories/GHSA-45f2-5q3r-xgg6"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-110801 — ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+     "desc": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+     "tags": [
+      "go github.com/zitadel/zitadel",
+      "published 2026-12-09",
+      "EPSS 1.1%"
+     ],
+     "link": "https://github.com/advisories/GHSA-738m-7888-jfv8"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-103934 — Enclave: Protection Mechanism Failure in @enclave-vm/core",
+     "desc": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
+     "tags": [
+      "npm @enclave-vm/core",
+      "published 2026-12-09",
+      "EPSS 0.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52"
+    },
+    {
+     "cat": "GHSA",
      "sev": "HIGH",
-     "title": "GHSA-vwcw-r26r-22cc — Delegated django CMS administrators can take over superuser accounts",
-     "desc": "Delegated django CMS administrators can take over superuser accounts",
+     "title": "CVE-2026-102287 — Apollo Router: Stack overflow (DoS) in query planner via duplicate `@defer` labels",
+     "desc": "Apollo Router: Stack overflow (DoS) in query planner via duplicate `@defer` labels",
      "tags": [
-      "pip django-cms",
-      "published 2026-12-09"
+      "rust apollo-router",
+      "published 2026-12-09",
+      "EPSS 1.2%"
      ],
-     "link": "https://github.com/advisories/GHSA-vwcw-r26r-22cc"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-8rrx-5c4m-whxc — django-cms missing authorization exposes non-PageContent plugin content",
-     "desc": "django-cms missing authorization exposes non-PageContent plugin content",
-     "tags": [
-      "pip django-cms",
-      "published 2026-12-09"
-     ],
-     "link": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-cx9c-3cc5-gg94 — django-cms privilege escalation via global page permissions",
-     "desc": "django-cms privilege escalation via global page permissions",
-     "tags": [
-      "pip django-cms",
-      "published 2026-12-09"
-     ],
-     "link": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-g52p-phr3-hvx9 — Django-cms page-add authorization bypass",
-     "desc": "Django-cms page-add authorization bypass",
-     "tags": [
-      "pip django-cms",
-      "published 2026-12-09"
-     ],
-     "link": "https://github.com/advisories/GHSA-g52p-phr3-hvx9"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-79vf-xh44-8cpm — django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
-     "desc": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
-     "tags": [
-      "pip django-cms",
-      "published 2026-12-09"
-     ],
-     "link": "https://github.com/advisories/GHSA-79vf-xh44-8cpm"
+     "link": "https://github.com/advisories/GHSA-gr6h-4wpf-xp52"
     }
    ]
   },
