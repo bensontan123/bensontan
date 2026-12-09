@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:00:45.935Z",
+ "updated": "2026-12-09T02:00:47.699Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -333,6 +333,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+     "desc": "",
+     "tags": [
+      "2026-12-09"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33590"
+    },
+    {
      "cat": "Krebs on Security",
      "sev": "NEWS",
      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -381,16 +391,6 @@
       "2026-12-08"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CEFALY Connected",
-     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected…",
-     "tags": [
-      "2026-12-08"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
     }
    ]
   }
