@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:00:53.444Z",
+ "updated": "2026-12-10T10:00:57.032Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -474,6 +474,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130636"
   },
   {
+   "id": "CVE-2026-129842",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji Tanıtım ve Eğitim windesk.fm allows SQL Injection.\n\nThis issue affects windesk.fm: from 2026-02-27 through 2026-12-01.",
+   "published": "2026-12-10",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129842"
+  },
+  {
    "id": "CVE-2026-18160",
    "origin": "NVD",
    "product": "",
@@ -612,20 +625,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579",
    "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-148486",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
-   "published": "2026-12-09",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
-   "epss": 0.007
   },
   {
    "id": "CVE-2026-133293",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:00:50.565Z",
+ "updated": "2026-12-10T10:00:57.032Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -258,13 +258,12 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-18160 — advisory",
-     "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+     "title": "CVE-2026-129842 — advisory",
+     "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji Tanıtım ve Eğitim windesk.fm allows SQL Injection.\n\nThis issue affects windesk.fm: from 2026-02-27 through 2026-12-01.",
      "tags": [
-      "published 2026-12-03",
-      "EPSS 0.7%"
+      "published 2026-12-10"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129842"
     }
    ]
   },
@@ -379,22 +378,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+     "desc": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
      "desc": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices.",
      "tags": [
       "2026-12-10"
      ],
      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-     "desc": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit…",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
     }
    ]
   }

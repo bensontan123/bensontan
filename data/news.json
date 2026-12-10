@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:00:47.320Z",
+ "updated": "2026-12-10T10:00:57.032Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -67,6 +67,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/mozilla-products-multiple-vulnerabilities_20261210"
+  },
+  {
+   "date": "2026-12-10",
+   "region": "APAC",
+   "cat": "News",
+   "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
+   "desc": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan"
   },
   {
    "date": "2026-12-09",
@@ -144,17 +155,6 @@
     "The Record"
    ],
    "link": "https://therecord.media/japan-cyberattack-political-party"
-  },
-  {
-   "date": "2026-12-09",
-   "region": "CN",
-   "cat": "News",
-   "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-   "desc": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI…",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/china-anthropic-mythos-kimi"
   },
   {
    "date": "2026-12-08",
