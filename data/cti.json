@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:00:50.410Z",
+ "updated": "2026-12-10T18:00:53.674Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -218,6 +218,17 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-146677 — advisory",
+     "desc": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
+     "tags": [
+      "published 2026-12-07",
+      "EPSS 0.5%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146677"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-133300 — advisory",
      "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
      "tags": [
@@ -258,17 +269,6 @@
       "EPSS 0.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129842"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-94303 — advisory",
-     "desc": "The firmware update process checks a device-model identifier and an unkeyed MD5 checksum but does not verify a vendor signature. An unauthenticated  remote attacker who can deliver an image through the update paths can modify the image and its checksum, causing the device to install and execute…",
-     "tags": [
-      "published 2026-12-10",
-      "EPSS 0.4%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94303"
     }
    ]
   },
@@ -388,7 +388,7 @@
      "tags": [
       "2026-12-10"
      ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsma-26-344-01"
+     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
     },
     {
      "cat": "CISA",

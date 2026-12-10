@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:00:50.410Z",
+ "updated": "2026-12-10T18:00:53.674Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -423,6 +423,20 @@
    "epss": 0.015
   },
   {
+   "id": "CVE-2026-146677",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
+   "published": "2026-12-07",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146677",
+   "epss": 0.005
+  },
+  {
    "id": "CVE-2026-133300",
    "origin": "NVD",
    "product": "",
@@ -614,20 +628,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830",
    "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-143944",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persistently.",
-   "published": "2026-12-08",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
-   "epss": 0.006
   },
   {
    "id": "CVE-2026-133293",
