@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:00:53.885Z",
+ "updated": "2026-12-10T19:00:53.393Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -212,17 +212,6 @@
    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
   },
   {
-   "date": "2026-12-04",
-   "region": "CN",
-   "cat": "News",
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "desc": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
-  },
-  {
    "date": "2026-12-03",
    "region": "SG",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+  },
+  {
+   "date": "2026-11-11",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }
