@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:00:51.209Z",
+ "updated": "2026-12-10T06:00:47.320Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -67,6 +67,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/mozilla-products-multiple-vulnerabilities_20261210"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Critical Vulnerability in Microsoft IIS and ASP.NET Framework (NemesIIS)",
+   "desc": "Attackers can exploit a critical vulnerability in Microsoft Internet Information Services (IIS) and ASP.NET Framework to execute arbitrary code remotely without authentication or user interaction. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-180"
   },
   {
    "date": "2026-12-09",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-173"
-  },
-  {
-   "date": "2026-12-01",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Active Exploitation of Critical Vulnerabilities in Drupal Core",
-   "desc": "Attackers are exploiting critical vulnerabilities in Drupal core that could allow site takeover and remote code execution. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-172"
   }
  ]
 }
