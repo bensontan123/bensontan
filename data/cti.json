@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:00:53.444Z",
+ "updated": "2026-12-10T09:00:50.565Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,6 +339,36 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+     "desc": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and…",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+     "desc": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt…",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+     "desc": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4…",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
      "desc": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of…",
      "tags": [
@@ -349,52 +379,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+     "desc": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices.",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
      "desc": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit…",
      "tags": [
       "2026-12-10"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-     "desc": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday.",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux…",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-     "desc": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33592"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-     "desc": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
-     "tags": [
-      "2026-12-09"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33594"
     }
    ]
   }
