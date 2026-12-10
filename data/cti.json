@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:00:50.693Z",
+ "updated": "2026-12-10T23:00:49.766Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -46,7 +46,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
      "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and…",
      "tags": [

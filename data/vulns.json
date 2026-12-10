@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:00:50.693Z",
+ "updated": "2026-12-10T23:00:49.766Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -304,6 +304,22 @@
    "epss": 0.004
   },
   {
+   "id": "CVE-2026-105519",
+   "origin": "KEV",
+   "product": "Microsoft Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and…",
+   "kevAdded": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "published": "2026-12-10",
+   "cvss": 8.1,
+   "severity": "HIGH",
+   "vector": "Network / High / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+  },
+  {
    "id": "CVE-2026-52910",
    "origin": "KEV",
    "product": "Linux Kernel",
@@ -404,22 +420,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
    "epss": 0.015
-  },
-  {
-   "id": "CVE-2026-105519",
-   "origin": "KEV",
-   "product": "Microsoft Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and…",
-   "kevAdded": "2026-12-10",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
   },
   {
    "id": "CVE-2026-146677",

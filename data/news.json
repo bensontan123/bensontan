@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:00:53.393Z",
+ "updated": "2026-12-10T23:00:49.766Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -67,6 +67,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/mozilla-products-multiple-vulnerabilities_20261210"
+  },
+  {
+   "date": "2026-12-10",
+   "region": "TH",
+   "cat": "News",
+   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+   "desc": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand"
   },
   {
    "date": "2026-12-10",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
-  },
-  {
-   "date": "2026-11-11",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }
