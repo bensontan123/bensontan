@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:00:57.032Z",
+ "updated": "2026-12-10T11:00:51.246Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -378,22 +378,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Microsoft fixes printing issues triggered by security updates",
+     "desc": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates.",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
      "desc": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.",
      "tags": [
       "2026-12-10"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-     "desc": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices.",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
     }
    ]
   }
