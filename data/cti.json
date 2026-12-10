@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:00:51.749Z",
+ "updated": "2026-12-10T17:00:50.410Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
      "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept…",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
      "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
      "tags": [
@@ -33,7 +33,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
      "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
      "tags": [
@@ -262,13 +262,13 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-94302 — advisory",
-     "desc": "The device processes HTTP query parameters that write configuration variables before performing authentication and request routing. Unauthenticated clients can also write configuration through Modbus/TCP and RTU-over-TCP. An unauthenticated remote attacker can alter device and network settings…",
+     "title": "CVE-2026-94303 — advisory",
+     "desc": "The firmware update process checks a device-model identifier and an unkeyed MD5 checksum but does not verify a vendor signature. An unauthenticated  remote attacker who can deliver an image through the update paths can modify the image and its checksum, causing the device to install and execute…",
      "tags": [
       "published 2026-12-10",
-      "EPSS 0.7%"
+      "EPSS 0.4%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94302"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94303"
     }
    ]
   },
@@ -341,64 +341,64 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-     "desc": "",
+     "title": "Systerel S2OPC",
+     "desc": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5…",
      "tags": [
       "2026-12-10"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33598"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-     "desc": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score…",
+     "title": "Sungrow Logger1000A",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow…",
      "tags": [
       "2026-12-10"
      ],
-     "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-     "desc": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025…",
+     "title": "Dynon SkyView HDX EFIS",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of…",
      "tags": [
       "2026-12-10"
      ],
-     "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-     "desc": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct…",
+     "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel…",
      "tags": [
       "2026-12-10"
      ],
-     "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-     "desc": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and…",
+     "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7…",
      "tags": [
       "2026-12-10"
      ],
-     "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsma-26-344-01"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-     "desc": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt…",
+     "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition…",
      "tags": [
       "2026-12-10"
      ],
-     "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
     }
    ]
   }
