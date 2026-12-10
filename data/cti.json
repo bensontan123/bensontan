@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:00:51.246Z",
+ "updated": "2026-12-10T12:00:51.458Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -336,6 +336,36 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
+     "desc": "",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33598"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+     "desc": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025…",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+     "desc": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct…",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
@@ -364,36 +394,6 @@
       "2026-12-10"
      ],
      "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-     "desc": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of…",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Microsoft fixes printing issues triggered by security updates",
-     "desc": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates.",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-     "desc": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
     }
    ]
   }
