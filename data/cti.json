@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:00:53.674Z",
+ "updated": "2026-12-10T20:00:48.533Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -78,6 +78,19 @@
     {
      "cat": "Ransomware",
      "sev": "CRITICAL",
+     "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
+     "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+     "tags": [
+      "Microsoft .NET Framework",
+      "KEV added 2026-12-09",
+      "remediate by 2026-12-12",
+      "ransomware use"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    },
+    {
+     "cat": "Ransomware",
+     "sev": "CRITICAL",
      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
      "tags": [
@@ -126,19 +139,6 @@
       "ransomware use"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-63077"
-    },
-    {
-     "cat": "Ransomware",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-20316 — Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability",
-     "desc": "Cisco Secure Firewall Management Center (FMC) formerly known as Firepower Management Center contains a use of hard-coded password vulnerability that could allow an unauthenticated, remote attacker to log in to an affected device using a low-privileged account to access sensitive data within the…",
-     "tags": [
-      "Cisco Secure Firewall Management Center (FMC)",
-      "KEV added 2026-07-29",
-      "remediate by 2026-08-01",
-      "ransomware use"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-20316"
     }
    ]
   },
@@ -154,7 +154,8 @@
       "Microsoft .NET Framework",
       "KEV added 2026-12-09",
       "remediate by 2026-12-12",
-      "EPSS 99.1%"
+      "EPSS 99.1%",
+      "ransomware use"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
     },
@@ -229,6 +230,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-28333 — advisory",
+     "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
+     "tags": [
+      "published 2026-12-10"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-133300 — advisory",
      "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
      "tags": [
@@ -251,17 +262,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-130636 — advisory",
-     "desc": "The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.7.0 via the persistOneFile function. This is due to missing file-type validation in the persistOneFile function, which copies every raw $_FILES entry without any field-name…",
-     "tags": [
-      "published 2026-12-10",
-      "EPSS 1.1%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130636"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-129842 — advisory",
      "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji Tanıtım ve Eğitim windesk.fm allows SQL Injection.\n\nThis issue affects windesk.fm: from 2026-02-27 through 2026-12-01.",
      "tags": [
@@ -275,6 +275,18 @@
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-133296 — Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "published 2026-12-10",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-c5hg-8685-jpp7"
+    },
     {
      "cat": "GHSA",
      "sev": "HIGH",
@@ -322,18 +334,6 @@
       "EPSS 2.4%"
      ],
      "link": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-133299 — Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
-     "tags": [
-      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "published 2026-12-10",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-47mj-p88x-hjwc"
     }
    ]
   },

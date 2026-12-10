@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:00:53.674Z",
+ "updated": "2026-12-10T20:00:48.533Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -39,7 +39,7 @@
    "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
    "kevAdded": "2026-12-09",
    "due": "2026-12-12",
-   "ransomware": false,
+   "ransomware": true,
    "published": "2026-12-08",
    "cvss": 9.8,
    "severity": "CRITICAL",
@@ -437,6 +437,19 @@
    "epss": 0.005
   },
   {
+   "id": "CVE-2026-28333",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
+   "published": "2026-12-10",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333"
+  },
+  {
    "id": "CVE-2026-133300",
    "origin": "NVD",
    "product": "",
@@ -465,20 +478,6 @@
    "epss": 0.016
   },
   {
-   "id": "CVE-2026-130636",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.7.0 via the persistOneFile function. This is due to missing file-type validation in the persistOneFile function, which copies every raw $_FILES entry without any field-name…",
-   "published": "2026-12-10",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130636",
-   "epss": 0.011
-  },
-  {
    "id": "CVE-2026-129842",
    "origin": "NVD",
    "product": "",
@@ -505,6 +504,19 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94303",
    "epss": 0.004
+  },
+  {
+   "id": "CVE-2026-127238",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
+   "published": "2026-12-10",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
   },
   {
    "id": "CVE-2026-18160",
@@ -573,19 +585,6 @@
    "vector": "Network / Low / Passive",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149438"
-  },
-  {
-   "id": "CVE-2026-149491",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "OpenRemote core before 1.35.0 contains a stored cross-site scripting vulnerability that allows realm asset writers to inject markup by storing malicious direction or label values on located ThingAssets. When a superuser views the Map page, the unescaped marker HTML executes in the manager origin…",
-   "published": "2026-12-10",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / Passive",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149491"
   },
   {
    "id": "CVE-2026-145892",
@@ -720,21 +719,6 @@
    "epss": 0.02
   },
   {
-   "id": "CVE-2026-136572",
-   "origin": "GHSA",
-   "product": "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
-   "name": "Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability",
-   "desc": "Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability",
-   "published": "2026-12-10",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-xvjv-g278-r2pg",
-   "ghsaId": "GHSA-xvjv-g278-r2pg",
-   "epss": 0.019
-  },
-  {
    "id": "CVE-2026-136581",
    "origin": "GHSA",
    "product": "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
@@ -763,6 +747,21 @@
    "url": "https://github.com/advisories/GHSA-33rp-vg57-m8mm",
    "ghsaId": "GHSA-33rp-vg57-m8mm",
    "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-133287",
+   "origin": "GHSA",
+   "product": "nuget System.Net.Http.WinHttpHandler",
+   "name": "Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
+   "desc": "Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
+   "published": "2026-12-10",
+   "cvss": 5.9,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-8965-ccpx-x224",
+   "ghsaId": "GHSA-8965-ccpx-x224",
+   "epss": 0.006
   }
  ]
 }
