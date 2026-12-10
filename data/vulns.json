@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:00:48.533Z",
+ "updated": "2026-12-10T21:00:50.392Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -7,7 +7,7 @@
   "GHSA"
  ],
  "catalogVersion": "2026.12.10",
- "catalogCount": 1824,
+ "catalogCount": 1825,
  "counts": {
   "kev": 24,
   "nvd": 15,
@@ -253,23 +253,6 @@
    "epss": 0.221
   },
   {
-   "id": "CVE-2023-25915",
-   "origin": "KEV",
-   "product": "Danfoss AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-   "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
-   "kevAdded": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "published": "2023-08-21",
-   "cvss": 8.8,
-   "severity": "HIGH",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
-   "epss": 0.283
-  },
-  {
    "id": "CVE-2026-120705",
    "origin": "KEV",
    "product": "OSGeo GeoServer",
@@ -423,6 +406,22 @@
    "epss": 0.015
   },
   {
+   "id": "CVE-2026-105519",
+   "origin": "KEV",
+   "product": "Microsoft Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and…",
+   "kevAdded": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "published": "",
+   "cvss": null,
+   "severity": "PENDING",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+  },
+  {
    "id": "CVE-2026-146677",
    "origin": "NVD",
    "product": "",
@@ -464,20 +463,6 @@
    "epss": 0.045
   },
   {
-   "id": "CVE-2026-145700",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
-   "published": "2026-12-08",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700",
-   "epss": 0.016
-  },
-  {
    "id": "CVE-2026-129842",
    "origin": "NVD",
    "product": "",
@@ -489,20 +474,6 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129842",
-   "epss": 0.004
-  },
-  {
-   "id": "CVE-2026-94303",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The firmware update process checks a device-model identifier and an unkeyed MD5 checksum but does not verify a vendor signature. An unauthenticated  remote attacker who can deliver an image through the update paths can modify the image and its checksum, causing the device to install and execute…",
-   "published": "2026-12-10",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94303",
    "epss": 0.004
   },
   {
@@ -601,20 +572,6 @@
    "epss": 0.013
   },
   {
-   "id": "CVE-2026-146462",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
-   "published": "2026-12-08",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462",
-   "epss": 0.006
-  },
-  {
    "id": "CVE-2026-137830",
    "origin": "NVD",
    "product": "",
@@ -627,6 +584,48 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830",
    "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-143944",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persistently.",
+   "published": "2026-12-08",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
+   "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-76636",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests…",
+   "published": "2026-12-08",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636",
+   "epss": 0.01
+  },
+  {
+   "id": "CVE-2026-148486",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
+   "published": "2026-12-09",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-133293",
