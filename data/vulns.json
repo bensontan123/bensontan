@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:29:22.866Z",
+ "updated": "2026-12-10T14:00:53.001Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -555,20 +555,6 @@
    "epss": 0.008
   },
   {
-   "id": "CVE-2026-147357",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. Executing a manipulation of the argument pskValue can lead to stack-based buffer overflow. The attack can be launched…",
-   "published": "2026-12-08",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147357",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-145892",
    "origin": "NVD",
    "product": "",
@@ -623,6 +609,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
    "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-76636",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests…",
+   "published": "2026-12-08",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636",
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-133293",

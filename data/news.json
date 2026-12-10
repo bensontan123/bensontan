@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:00:57.032Z",
+ "updated": "2026-12-10T14:00:53.001Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -146,17 +146,6 @@
    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
   },
   {
-   "date": "2026-12-09",
-   "region": "JP",
-   "cat": "News",
-   "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-   "desc": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/japan-cyberattack-political-party"
-  },
-  {
    "date": "2026-12-08",
    "region": "SG",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-173"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: [Updated] Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
   }
  ]
 }
