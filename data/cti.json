@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:01:00.395Z",
+ "updated": "2026-12-10T01:00:54.789Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -275,63 +275,63 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-140117 — Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
-     "desc": "Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
+     "sev": "HIGH",
+     "title": "CVE-2026-133293 — Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability",
      "tags": [
-      "pip open-webui",
+      "nuget Microsoft.NETCore.App.Runtime.win-arm64",
       "published 2026-12-10",
-      "EPSS 0.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-vmv4-587g-282m"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-137194 — protobufjs: Unbounded recursion in Any.fromObject conversion",
-     "desc": "protobufjs: Unbounded recursion in Any.fromObject conversion",
-     "tags": [
-      "npm protobufjs",
-      "published 2026-12-09",
-      "EPSS 0.7%"
-     ],
-     "link": "https://github.com/advisories/GHSA-vr58-973w-rrxh"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-137193 — protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
-     "desc": "protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
-     "tags": [
-      "npm protobufjs",
-      "published 2026-12-09",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-137192 — protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
-     "desc": "protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
-     "tags": [
-      "npm protobufjs",
-      "published 2026-12-09",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-v773-3wx6-qc35"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-142597 — Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
-     "desc": "Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
-     "tags": [
-      "npm mongoose",
-      "published 2026-12-09",
       "EPSS 0.8%"
      ],
-     "link": "https://github.com/advisories/GHSA-5554-xpxf-j3jr"
+     "link": "https://github.com/advisories/GHSA-f3q6-ghr7-mw27"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-133287 — Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
+     "tags": [
+      "nuget System.Net.Http.WinHttpHandler",
+      "published 2026-12-10",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-8965-ccpx-x224"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-136572 — Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "published 2026-12-10",
+      "EPSS 1.9%"
+     ],
+     "link": "https://github.com/advisories/GHSA-xvjv-g278-r2pg"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-136580 — Microsoft Security Advisory CVE-2026-136580 - ASP.NET Core Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-136580 - ASP.NET Core Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "published 2026-12-10",
+      "EPSS 2.0%"
+     ],
+     "link": "https://github.com/advisories/GHSA-7r29-2rcm-vc52"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-133295 — Microsoft Security Advisory CVE-2026-133295 - ASP.NET Core Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133295 - ASP.NET Core Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.AspNetCore.Grpc.JsonTranscoding",
+      "published 2026-12-10",
+      "EPSS 1.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-r8j6-g85r-97q8"
     }
    ]
   },
