@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:00:49.272Z",
+ "updated": "2026-12-10T00:01:00.395Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,62 +276,62 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-129244 — GeoServer: WFS stored query exception discloses data directory path",
-     "desc": "GeoServer: WFS stored query exception discloses data directory path",
+     "title": "CVE-2026-140117 — Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
+     "desc": "Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
      "tags": [
-      "maven org.geoserver:gs-wfs-core",
-      "published 2026-12-09",
-      "EPSS 5.6%"
+      "pip open-webui",
+      "published 2026-12-10",
+      "EPSS 0.2%"
      ],
-     "link": "https://github.com/advisories/GHSA-4v26-c537-jvxc"
+     "link": "https://github.com/advisories/GHSA-vmv4-587g-282m"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-129242 — GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
-     "desc": "GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-137194 — protobufjs: Unbounded recursion in Any.fromObject conversion",
+     "desc": "protobufjs: Unbounded recursion in Any.fromObject conversion",
      "tags": [
-      "maven org.geoserver.security:gs-sec-jdbc",
-      "published 2026-12-09",
-      "EPSS 3.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-9wf2-fcgq-vxhq"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-129311 — Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
-     "desc": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
-     "tags": [
-      "npm @enclave-vm/core",
-      "published 2026-12-09",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-129310 — Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
-     "desc": "Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
-     "tags": [
-      "npm @enclave-vm/core",
-      "published 2026-12-09",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-j3v4-xfqw-7r96"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-126195 — Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
-     "desc": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
-     "tags": [
-      "pip ray",
+      "npm protobufjs",
       "published 2026-12-09",
       "EPSS 0.7%"
      ],
-     "link": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7"
+     "link": "https://github.com/advisories/GHSA-vr58-973w-rrxh"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-137193 — protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
+     "desc": "protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
+     "tags": [
+      "npm protobufjs",
+      "published 2026-12-09",
+      "EPSS 0.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-137192 — protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
+     "desc": "protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
+     "tags": [
+      "npm protobufjs",
+      "published 2026-12-09",
+      "EPSS 0.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-v773-3wx6-qc35"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-142597 — Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
+     "desc": "Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
+     "tags": [
+      "npm mongoose",
+      "published 2026-12-09",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-5554-xpxf-j3jr"
     }
    ]
   },
