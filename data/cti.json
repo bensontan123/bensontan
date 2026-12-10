@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:00:51.458Z",
+ "updated": "2026-12-10T15:00:53.885Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Meta Platforms WhatsApp",
       "KEV added 2026-12-09",
       "remediate by 2026-12-23",
-      "EPSS 0.5%"
+      "EPSS 1.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
     },
@@ -27,7 +27,7 @@
       "Linux Kernel",
       "KEV added 2026-12-09",
       "remediate by 2026-12-12",
-      "EPSS 0.2%"
+      "EPSS 0.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
     },
@@ -40,7 +40,7 @@
       "Microsoft .NET Framework",
       "KEV added 2026-12-09",
       "remediate by 2026-12-12",
-      "EPSS 9.2%"
+      "EPSS 99.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
     },
@@ -52,7 +52,8 @@
      "tags": [
       "F5 BIG-IP APM",
       "KEV added 2026-12-09",
-      "remediate by 2026-12-12"
+      "remediate by 2026-12-12",
+      "EPSS 4.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
     },
@@ -64,7 +65,8 @@
      "tags": [
       "F5 AI Guardrails and Red Team",
       "KEV added 2026-12-09",
-      "remediate by 2026-12-23"
+      "remediate by 2026-12-23",
+      "EPSS 2.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
     }
@@ -146,6 +148,19 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
+     "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
+     "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+     "tags": [
+      "Microsoft .NET Framework",
+      "KEV added 2026-12-09",
+      "remediate by 2026-12-12",
+      "EPSS 99.1%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
      "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
      "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
      "tags": [
@@ -194,19 +209,6 @@
       "EPSS 38.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133469 — Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-     "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
-     "tags": [
-      "Vates Xen Orchestra",
-      "KEV added 2026-11-25",
-      "remediate by 2026-11-28",
-      "EPSS 33.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
     }
    ]
   },
@@ -220,7 +222,7 @@
      "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
      "tags": [
       "published 2026-12-04",
-      "EPSS 1.5%"
+      "EPSS 4.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
     },
@@ -241,7 +243,8 @@
      "title": "CVE-2026-116625 — advisory",
      "desc": "The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.7.1 via the 'locate-anything-marker-symbol' parameter. This is due to missing authentication and nonce validation on both the directly accessible preview partial and the nopriv…",
      "tags": [
-      "published 2026-12-10"
+      "published 2026-12-10",
+      "EPSS 1.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-116625"
     },
@@ -251,7 +254,8 @@
      "title": "CVE-2026-130636 — advisory",
      "desc": "The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.7.0 via the persistOneFile function. This is due to missing file-type validation in the persistOneFile function, which copies every raw $_FILES entry without any field-name…",
      "tags": [
-      "published 2026-12-10"
+      "published 2026-12-10",
+      "EPSS 1.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130636"
     },
@@ -261,7 +265,8 @@
      "title": "CVE-2026-129842 — advisory",
      "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji Tanıtım ve Eğitim windesk.fm allows SQL Injection.\n\nThis issue affects windesk.fm: from 2026-02-27 through 2026-12-01.",
      "tags": [
-      "published 2026-12-10"
+      "published 2026-12-10",
+      "EPSS 0.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129842"
     }
@@ -348,6 +353,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+     "desc": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score…",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
      "desc": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025…",
      "tags": [
@@ -384,16 +399,6 @@
       "2026-12-10"
      ],
      "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-     "desc": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4…",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
     }
    ]
   }
