@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:00:45.130Z",
+ "updated": "2026-12-10T08:00:53.444Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -448,6 +448,32 @@
    "epss": 0.016
   },
   {
+   "id": "CVE-2026-116625",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.7.1 via the 'locate-anything-marker-symbol' parameter. This is due to missing authentication and nonce validation on both the directly accessible preview partial and the nopriv…",
+   "published": "2026-12-10",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116625"
+  },
+  {
+   "id": "CVE-2026-130636",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.7.0 via the persistOneFile function. This is due to missing file-type validation in the persistOneFile function, which copies every raw $_FILES entry without any field-name…",
+   "published": "2026-12-10",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130636"
+  },
+  {
    "id": "CVE-2026-18160",
    "origin": "NVD",
    "product": "",
@@ -600,32 +626,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-147791",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request…",
-   "published": "2026-12-09",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147791"
-  },
-  {
-   "id": "CVE-2026-147792",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the…",
-   "published": "2026-12-09",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792"
   },
   {
    "id": "CVE-2026-133293",
