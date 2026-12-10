@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:00:54.789Z",
+ "updated": "2026-12-10T02:00:48.920Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,62 +276,62 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-133293 — Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability",
+     "title": "CVE-2026-133298 — Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "published 2026-12-10",
+      "EPSS 1.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-c35g-x539-955v"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-133292 — Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.AspNetCore.Mvc.Formatters.Json",
+      "published 2026-12-10",
+      "EPSS 1.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-133285 — Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
      "tags": [
       "nuget Microsoft.NETCore.App.Runtime.win-arm64",
       "published 2026-12-10",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-f3q6-ghr7-mw27"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-133287 — Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
-     "tags": [
-      "nuget System.Net.Http.WinHttpHandler",
-      "published 2026-12-10",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-8965-ccpx-x224"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-136572 — Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability",
-     "tags": [
-      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "published 2026-12-10",
-      "EPSS 1.9%"
-     ],
-     "link": "https://github.com/advisories/GHSA-xvjv-g278-r2pg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-136580 — Microsoft Security Advisory CVE-2026-136580 - ASP.NET Core Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-136580 - ASP.NET Core Denial of Service Vulnerability",
-     "tags": [
-      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "published 2026-12-10",
-      "EPSS 2.0%"
-     ],
-     "link": "https://github.com/advisories/GHSA-7r29-2rcm-vc52"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-133295 — Microsoft Security Advisory CVE-2026-133295 - ASP.NET Core Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133295 - ASP.NET Core Denial of Service Vulnerability",
-     "tags": [
-      "nuget Microsoft.AspNetCore.Grpc.JsonTranscoding",
-      "published 2026-12-10",
       "EPSS 1.2%"
      ],
-     "link": "https://github.com/advisories/GHSA-r8j6-g85r-97q8"
+     "link": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-128145 — Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.NETCore.App.Runtime.win-arm64",
+      "published 2026-12-10",
+      "EPSS 2.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-133299 — Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "published 2026-12-10",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-47mj-p88x-hjwc"
     }
    ]
   },
