@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:00:57.032Z",
+ "updated": "2026-12-10T10:29:22.866Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -487,6 +487,32 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129842"
   },
   {
+   "id": "CVE-2026-94302",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The device processes HTTP query parameters that write configuration variables before performing authentication and request routing. Unauthenticated clients can also write configuration through Modbus/TCP and RTU-over-TCP. An unauthenticated remote attacker can alter device and network settings…",
+   "published": "2026-12-10",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94302"
+  },
+  {
+   "id": "CVE-2026-94303",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The firmware update process checks a device-model identifier and an unkeyed MD5 checksum but does not verify a vendor signature. An unauthenticated  remote attacker who can deliver an image through the update paths can modify the image and its checksum, causing the device to install and execute…",
+   "published": "2026-12-10",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94303"
+  },
+  {
    "id": "CVE-2026-18160",
    "origin": "NVD",
    "product": "",
@@ -597,34 +623,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
    "epss": 0.006
-  },
-  {
-   "id": "CVE-2026-76636",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests…",
-   "published": "2026-12-08",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636",
-   "epss": 0.01
-  },
-  {
-   "id": "CVE-2026-147579",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like…",
-   "published": "2026-12-08",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579",
-   "epss": 0.009
   },
   {
    "id": "CVE-2026-133293",
