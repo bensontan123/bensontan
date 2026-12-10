@@ -1,10 +1,49 @@
 {
- "updated": "2026-12-10T15:00:53.885Z",
+ "updated": "2026-12-10T16:00:51.749Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
    "label": "Newly exploited — latest CISA KEV additions",
    "items": [
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+     "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept…",
+     "tags": [
+      "JetBrains TeamCity",
+      "KEV added 2026-12-10",
+      "remediate by 2026-12-13",
+      "EPSS 1.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+    },
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+     "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+     "tags": [
+      "Fortinet FortiAnalyzer and FortiManager",
+      "KEV added 2026-12-10",
+      "remediate by 2026-12-13",
+      "EPSS 1.0%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+    },
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+     "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+     "tags": [
+      "Palo Alto Networks PAN-OS",
+      "KEV added 2026-12-10",
+      "remediate by 2026-12-24",
+      "EPSS 0.4%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+    },
     {
      "cat": "KEV",
      "sev": "LOW",
@@ -30,45 +69,6 @@
       "EPSS 0.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
-    },
-    {
-     "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
-     "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-     "tags": [
-      "Microsoft .NET Framework",
-      "KEV added 2026-12-09",
-      "remediate by 2026-12-12",
-      "EPSS 99.1%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
-    },
-    {
-     "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-145717 — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-     "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the…",
-     "tags": [
-      "F5 BIG-IP APM",
-      "KEV added 2026-12-09",
-      "remediate by 2026-12-12",
-      "EPSS 4.4%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
-    },
-    {
-     "cat": "KEV",
-     "sev": "HIGH",
-     "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-     "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP…",
-     "tags": [
-      "F5 AI Guardrails and Red Team",
-      "KEV added 2026-12-09",
-      "remediate by 2026-12-23",
-      "EPSS 2.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
     }
    ]
   },
@@ -240,17 +240,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-116625 — advisory",
-     "desc": "The LocateAndFilter plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.7.1 via the 'locate-anything-marker-symbol' parameter. This is due to missing authentication and nonce validation on both the directly accessible preview partial and the nopriv…",
-     "tags": [
-      "published 2026-12-10",
-      "EPSS 1.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-116625"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-130636 — advisory",
      "desc": "The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.7.0 via the persistOneFile function. This is due to missing file-type validation in the persistOneFile function, which copies every raw $_FILES entry without any field-name…",
      "tags": [
@@ -269,6 +258,17 @@
       "EPSS 0.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129842"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-94302 — advisory",
+     "desc": "The device processes HTTP query parameters that write configuration variables before performing authentication and request routing. Unauthenticated clients can also write configuration through Modbus/TCP and RTU-over-TCP. An unauthenticated remote attacker can alter device and network settings…",
+     "tags": [
+      "published 2026-12-10",
+      "EPSS 0.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94302"
     }
    ]
   },
