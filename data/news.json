@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:00:48.104Z",
+ "updated": "2026-12-11T10:00:48.748Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -127,8 +127,8 @@
    "date": "2026-12-09",
    "region": "SG",
    "cat": "Advisory",
-   "title": "Active Exploitation of Critical Vulnerability in Microsoft IIS and ASP.NET Framework (NemesIIS)",
-   "desc": "Attackers are exploiting a critical vulnerability in Microsoft Internet Information Services (IIS) and ASP.NET Framework to execute arbitrary code remotely without authentication or user interaction. Patch immediately.",
+   "title": "Multiple Vulnerabilities Affecting Microsoft Internet Information Services (IIS) Servers",
+   "desc": "Attackers can exploit vulnerabilities affecting Microsoft Internet Information Services (IIS) servers to execute arbitrary code remotely or disclose sensitive information. Patch immediately.",
    "tags": [
     "SingCERT"
    ],

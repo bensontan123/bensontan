@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:00:53.238Z",
+ "updated": "2026-12-11T10:00:48.748Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -503,6 +503,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
   },
   {
+   "id": "CVE-2026-144346",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it…",
+   "published": "2026-12-11",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
+  },
+  {
    "id": "CVE-2026-18160",
    "origin": "NVD",
    "product": "",
@@ -625,20 +638,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
    "epss": 0.022
-  },
-  {
-   "id": "CVE-2026-149132",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single token. Attackers can…",
-   "published": "2026-12-09",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132",
-   "epss": 0.025
   },
   {
    "id": "CVE-2026-82400",
