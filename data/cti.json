@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:01:02.646Z",
+ "updated": "2026-12-11T18:01:04.401Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,63 +278,63 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-85989 — tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
-     "desc": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+     "sev": "HIGH",
+     "title": "CVE-2026-85710 — middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+     "desc": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
      "tags": [
-      "npm @tinyhttp/res",
+      "npm middleware-if-unless",
       "published 2026-12-11",
-      "EPSS 0.6%"
+      "EPSS 0.7%"
      ],
-     "link": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-85722 — tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
-     "desc": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
-     "tags": [
-      "npm @tinyhttp/send",
-      "published 2026-12-11",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g"
+     "link": "https://github.com/advisories/GHSA-qh3v-q696-68m4"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-85276 — Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
-     "desc": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+     "title": "CVE-2026-85998 — sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
+     "desc": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
      "tags": [
-      "pip braintrust",
+      "go github.com/semihalev/sdns",
       "published 2026-12-11",
-      "EPSS 0.4%"
+      "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-xwg7-7579-vg67"
+     "link": "https://github.com/advisories/GHSA-g5mh-6738-qgh9"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-85273 — Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
-     "desc": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+     "title": "CVE-2026-85997 — sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
+     "desc": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
      "tags": [
-      "npm braintrust",
-      "published 2026-12-11",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-63631 — Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
-     "desc": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
-     "tags": [
-      "go github.com/kubeflow/hub",
+      "go github.com/semihalev/sdns",
       "published 2026-12-11",
       "EPSS 0.8%"
      ],
-     "link": "https://github.com/advisories/GHSA-r7g8-78wq-m666"
+     "link": "https://github.com/advisories/GHSA-mqfw-f48p-2vc8"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-67532 — FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+     "desc": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+     "tags": [
+      "npm @frontmcp/auth",
+      "published 2026-12-11",
+      "EPSS 0.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-hvvp-67p3-j379"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-85991 — deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume commands",
+     "desc": "deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume commands",
+     "tags": [
+      "go github.com/vshulcz/deja-vu",
+      "published 2026-12-11",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-x885-hr98-9crg"
     }
    ]
   },
@@ -384,22 +384,22 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+     "desc": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on…",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
      "desc": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5)…",
      "tags": [
       "2026-12-11"
      ],
      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-     "desc": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different…",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
     }
    ]
   }

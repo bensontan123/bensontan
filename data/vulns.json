@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:01:02.646Z",
+ "updated": "2026-12-11T18:01:04.401Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -648,6 +648,21 @@
    "epss": 0.025
   },
   {
+   "id": "CVE-2026-67532",
+   "origin": "GHSA",
+   "product": "npm @frontmcp/auth",
+   "name": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+   "desc": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+   "published": "2026-12-11",
+   "cvss": 8.1,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
+   "ghsaId": "GHSA-hvvp-67p3-j379",
+   "epss": 0.004
+  },
+  {
    "id": "CVE-2026-82400",
    "origin": "GHSA",
    "product": "npm @opena2a/aim-sdk",
@@ -693,6 +708,21 @@
    "epss": 0.004
   },
   {
+   "id": "CVE-2026-85998",
+   "origin": "GHSA",
+   "product": "go github.com/semihalev/sdns",
+   "name": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
+   "desc": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
+   "published": "2026-12-11",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-g5mh-6738-qgh9",
+   "ghsaId": "GHSA-g5mh-6738-qgh9",
+   "epss": 0.003
+  },
+  {
    "id": "CVE-2026-63185",
    "origin": "GHSA",
    "product": "pip bracex",
@@ -708,63 +738,33 @@
    "epss": 0.011
   },
   {
-   "id": "CVE-2026-62981",
+   "id": "CVE-2026-85710",
    "origin": "GHSA",
-   "product": "pip bracex",
-   "name": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
-   "desc": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+   "product": "npm middleware-if-unless",
+   "name": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+   "desc": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
    "published": "2026-12-11",
-   "cvss": 7.5,
+   "cvss": 7.4,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm",
-   "ghsaId": "GHSA-q3p5-v4g2-85hm",
-   "epss": 0.012
+   "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4",
+   "ghsaId": "GHSA-qh3v-q696-68m4",
+   "epss": 0.007
   },
   {
-   "id": "CVE-2026-62980",
+   "id": "CVE-2026-85997",
    "origin": "GHSA",
-   "product": "pip bracex",
-   "name": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
-   "desc": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+   "product": "go github.com/semihalev/sdns",
+   "name": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
+   "desc": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
    "published": "2026-12-11",
-   "cvss": 7.5,
+   "cvss": null,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r",
-   "ghsaId": "GHSA-88pj-cgpg-492r",
-   "epss": 0.013
-  },
-  {
-   "id": "CVE-2026-81512",
-   "origin": "GHSA",
-   "product": "pip holocron-sync",
-   "name": "Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
-   "desc": "Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
-   "published": "2026-12-11",
-   "cvss": 6.7,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-82ww-mx23-fmq6",
-   "ghsaId": "GHSA-82ww-mx23-fmq6",
-   "epss": 0.016
-  },
-  {
-   "id": "CVE-2026-85722",
-   "origin": "GHSA",
-   "product": "npm @tinyhttp/send",
-   "name": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
-   "desc": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
-   "published": "2026-12-11",
-   "cvss": 5.9,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g",
-   "ghsaId": "GHSA-6j45-w2wp-gg6g",
+   "url": "https://github.com/advisories/GHSA-mqfw-f48p-2vc8",
+   "ghsaId": "GHSA-mqfw-f48p-2vc8",
    "epss": 0.008
   }
  ]
