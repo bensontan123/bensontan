@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:00:48.722Z",
+ "updated": "2026-12-11T05:57:31.608Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -212,17 +212,6 @@
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176"
   },
   {
-   "date": "2026-12-04",
-   "region": "CN",
-   "cat": "News",
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "desc": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
-  },
-  {
    "date": "2026-12-03",
    "region": "SG",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+  },
+  {
+   "date": "2026-11-11",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }

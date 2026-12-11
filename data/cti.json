@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:00:49.225Z",
+ "updated": "2026-12-11T05:57:31.608Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -364,6 +364,16 @@
      "link": "https://isc.sans.edu/diary/rss/33602"
     },
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+     "desc": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote…",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -382,16 +392,6 @@
       "2026-12-10"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Sunhillo Sureline",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are…",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
     }
    ]
   }
