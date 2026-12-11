@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:57:31.608Z",
+ "updated": "2026-12-11T08:00:48.104Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -334,44 +334,54 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-     "desc": "",
+     "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+     "desc": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions…",
      "tags": [
       "2026-12-11"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33606"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-     "desc": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry…",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33604"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-     "desc": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#x26;#39;s earlier diary.",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33602"
+     "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+     "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+     "desc": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud…",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+     "desc": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs…",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
      "desc": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote…",
      "tags": [
       "2026-12-11"
      ],
      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+     "desc": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
     },
     {
      "cat": "CISA",
@@ -382,16 +392,6 @@
       "2026-12-10"
      ],
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Systerel S2OPC",
-     "desc": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5…",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
     }
    ]
   }
