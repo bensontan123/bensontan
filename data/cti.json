@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:00:49.247Z",
+ "updated": "2026-12-11T14:00:52.299Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -375,22 +375,22 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-     "desc": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to…",
+     "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+     "desc": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5)…",
      "tags": [
       "2026-12-11"
      ],
-     "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+     "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-     "desc": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends…",
+     "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+     "desc": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different…",
      "tags": [
       "2026-12-11"
      ],
-     "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+     "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
     }
    ]
   }
