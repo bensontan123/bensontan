@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:00:52.107Z",
+ "updated": "2026-12-11T05:00:49.225Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
      "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept…",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
      "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
      "tags": [
@@ -33,7 +33,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
      "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
      "tags": [
@@ -46,7 +46,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
      "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and…",
      "tags": [
@@ -58,7 +58,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "LOW",
      "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
      "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message…",
      "tags": [
@@ -76,7 +76,7 @@
    "items": [
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
      "tags": [
@@ -89,7 +89,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
      "tags": [
@@ -102,7 +102,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability",
      "desc": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
      "tags": [
@@ -115,7 +115,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-72898 — Metabase SQL Injection Vulnerability",
      "desc": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored…",
      "tags": [
@@ -128,7 +128,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-63077 — JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
      "desc": "JetBrains TeamCity contains a deserialization of untrusted data vulnerability that could allow unauthenticated remote code execution via the agent polling protocol.",
      "tags": [
@@ -146,7 +146,7 @@
    "items": [
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
      "tags": [
@@ -160,20 +160,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
-     "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-     "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
-     "tags": [
-      "Rejetto HTTP File Server (HFS)",
-      "KEV added 2026-11-30",
-      "remediate by 2026-12-03",
-      "EPSS 55.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
      "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
      "tags": [
@@ -186,7 +173,20 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+     "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
+     "tags": [
+      "Rejetto HTTP File Server (HFS)",
+      "KEV added 2026-11-30",
+      "remediate by 2026-12-03",
+      "EPSS 55.3%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "HIGH",
      "title": "CVE-2026-120705 — OSGeo GeoServer XML Injection Vulnerability",
      "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
      "tags": [
@@ -199,7 +199,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
      "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
      "tags": [
