@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:00:49.766Z",
+ "updated": "2026-12-11T00:00:53.194Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -504,20 +504,6 @@
    "epss": 0.01
   },
   {
-   "id": "CVE-2026-147356",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results in stack-based…",
-   "published": "2026-12-08",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147356",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-149437",
    "origin": "NVD",
    "product": "",
@@ -586,20 +572,6 @@
    "epss": 0.006
   },
   {
-   "id": "CVE-2026-76636",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests…",
-   "published": "2026-12-08",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636",
-   "epss": 0.01
-  },
-  {
    "id": "CVE-2026-148486",
    "origin": "NVD",
    "product": "",
@@ -628,19 +600,47 @@
    "epss": 0.02
   },
   {
-   "id": "CVE-2026-133293",
+   "id": "CVE-2026-147792",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the…",
+   "published": "2026-12-09",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
+   "epss": 0.022
+  },
+  {
+   "id": "CVE-2026-149132",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single token. Attackers can…",
+   "published": "2026-12-09",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132",
+   "epss": 0.025
+  },
+  {
+   "id": "CVE-2026-133289",
    "origin": "GHSA",
-   "product": "nuget Microsoft.NETCore.App.Runtime.win-arm64",
-   "name": "Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability",
-   "desc": "Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability",
+   "product": "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
+   "name": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+   "desc": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
    "published": "2026-12-10",
-   "cvss": 8.1,
+   "cvss": 7.5,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-f3q6-ghr7-mw27",
-   "ghsaId": "GHSA-f3q6-ghr7-mw27",
-   "epss": 0.008
+   "url": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr",
+   "ghsaId": "GHSA-fq9x-gv3c-8fxr",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-133298",
@@ -718,19 +718,19 @@
    "epss": 0.02
   },
   {
-   "id": "CVE-2026-136581",
+   "id": "CVE-2026-126835",
    "origin": "GHSA",
-   "product": "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
-   "name": "Microsoft Security Advisory CVE-2026-136581 - ASP.NET Core Denial of Service Vulnerability",
-   "desc": "Microsoft Security Advisory CVE-2026-136581 - ASP.NET Core Denial of Service Vulnerability",
+   "product": "npm mongodb",
+   "name": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+   "desc": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
    "published": "2026-12-10",
    "cvss": 6.5,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-47j5-f64q-w7xc",
-   "ghsaId": "GHSA-47j5-f64q-w7xc",
-   "epss": 0.019
+   "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
+   "ghsaId": "GHSA-c5cf-gf4q-92vj",
+   "epss": 0.004
   },
   {
    "id": "CVE-2026-133297",
@@ -748,19 +748,19 @@
    "epss": 0.005
   },
   {
-   "id": "CVE-2026-133287",
+   "id": "CVE-2026-133291",
    "origin": "GHSA",
-   "product": "nuget System.Net.Http.WinHttpHandler",
-   "name": "Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
-   "desc": "Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
+   "product": "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
+   "name": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+   "desc": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
    "published": "2026-12-10",
-   "cvss": 5.9,
+   "cvss": 5.3,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-8965-ccpx-x224",
-   "ghsaId": "GHSA-8965-ccpx-x224",
-   "epss": 0.006
+   "url": "https://github.com/advisories/GHSA-cxwx-m655-xx65",
+   "ghsaId": "GHSA-cxwx-m655-xx65",
+   "epss": 0.01
   }
  ]
 }

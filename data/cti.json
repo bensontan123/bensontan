@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:00:49.766Z",
+ "updated": "2026-12-11T00:00:53.194Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -275,6 +275,42 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-133289 — Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "published 2026-12-10",
+      "EPSS 1.1%"
+     ],
+     "link": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-133291 — Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+     "tags": [
+      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "published 2026-12-10",
+      "EPSS 1.0%"
+     ],
+     "link": "https://github.com/advisories/GHSA-cxwx-m655-xx65"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-126835 — MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+     "desc": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+     "tags": [
+      "npm mongodb",
+      "published 2026-12-10",
+      "EPSS 0.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj"
+    },
+    {
+     "cat": "GHSA",
      "sev": "LOW",
      "title": "CVE-2026-133296 — Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
      "desc": "Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
@@ -296,42 +332,6 @@
       "EPSS 1.4%"
      ],
      "link": "https://github.com/advisories/GHSA-c35g-x539-955v"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-133292 — Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
-     "tags": [
-      "nuget Microsoft.AspNetCore.Mvc.Formatters.Json",
-      "published 2026-12-10",
-      "EPSS 1.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-133285 — Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-     "tags": [
-      "nuget Microsoft.NETCore.App.Runtime.win-arm64",
-      "published 2026-12-10",
-      "EPSS 1.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-128145 — Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-     "tags": [
-      "nuget Microsoft.NETCore.App.Runtime.win-arm64",
-      "published 2026-12-10",
-      "EPSS 2.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
     }
    ]
   },
