@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:01:04.401Z",
+ "updated": "2026-12-11T19:00:49.288Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -344,6 +344,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+     "desc": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady…",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33616"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
      "desc": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry…",
      "tags": [
@@ -390,16 +400,6 @@
       "2026-12-11"
      ],
      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-     "desc": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5)…",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
     }
    ]
   }
