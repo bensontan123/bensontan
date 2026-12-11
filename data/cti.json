@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:00:53.238Z",
+ "updated": "2026-12-11T11:00:54.921Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -365,6 +365,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+     "desc": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to…",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
      "desc": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends…",
      "tags": [
@@ -381,16 +391,6 @@
       "2026-12-11"
      ],
      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-     "desc": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud…",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
     }
    ]
   }
