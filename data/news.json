@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-10T23:00:49.766Z",
+ "updated": "2026-12-11T03:00:48.722Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-11",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Microsoft Internet Information Services (IIS) Remote Code Execution Vulnerability",
+   "desc": "A vulnerability has been identified in Microsoft Internet Information Services (IIS). A remote attacker could exploit this vulnerability to trigger denial of service condition, security restriction bypass, sensitive information disclosure…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/microsoft-internet-information-services-iis-remote-code-execution-vulnerability_20261211"
+  },
+  {
+   "date": "2026-12-11",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Palo Alto Products Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Palo Alto Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition and remote code execution on the targeted system. Note: CVE-2026-0342 is…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/palo-alto-products-multiple-vulnerabilities_20261211"
+  },
   {
    "date": "2026-12-10",
    "region": "HK",
@@ -18,7 +40,7 @@
    "region": "HK",
    "cat": "Advisory",
    "title": "Cisco Secure Email Gateway Remote Code Execution Vulnerability",
-   "desc": "A vulnerability was identified in Cisco products. A remote attacker could exploit this vulnerability to trigger remote code execution on the targeted system. Impact Remote Code Execution System / Technologies affected Cisco Secure Email…",
+   "desc": "A vulnerability was identified in Cisco products. A remote attacker could exploit this vulnerability to trigger remote code execution on the targeted system. Note: CVE-2026-136716 is being exploited in the wild. A vulnerability in the…",
    "tags": [
     "HKCERT"
    ],
@@ -94,8 +116,8 @@
    "date": "2026-12-09",
    "region": "SG",
    "cat": "Advisory",
-   "title": "Critical Vulnerability in Microsoft IIS and ASP.NET Framework (NemesIIS)",
-   "desc": "Attackers can exploit a critical vulnerability in Microsoft Internet Information Services (IIS) and ASP.NET Framework to execute arbitrary code remotely without authentication or user interaction. Patch immediately.",
+   "title": "Active Exploitation of Critical Vulnerability in Microsoft IIS and ASP.NET Framework (NemesIIS)",
+   "desc": "Attackers are exploiting a critical vulnerability in Microsoft Internet Information Services (IIS) and ASP.NET Framework to execute arbitrary code remotely without authentication or user interaction. Patch immediately.",
    "tags": [
     "SingCERT"
    ],
@@ -122,28 +144,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260037.html"
-  },
-  {
-   "date": "2026-12-09",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Adobe Monthly Security Update (December 2026)",
-   "desc": "Adobe has released monthly security update for their products: Vulnerable Product Risk Level Impacts Notes Details (including CVE) Adobe ColdFusion Medium Risk Remote Code Execution Cross-site Scripting Elevation of Privilege Security…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/adobe-monthly-security-update-december-2026"
-  },
-  {
-   "date": "2026-12-09",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Google Chrome Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in Google Chrome. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, elevation of privilege, security restriction bypass…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261209"
   },
   {
    "date": "2026-12-09",

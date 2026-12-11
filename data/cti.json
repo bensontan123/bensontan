@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:00:46.638Z",
+ "updated": "2026-12-11T03:00:48.722Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -334,36 +334,6 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-     "desc": "",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33606"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-     "desc": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry…",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33604"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-     "desc": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#x26;#39;s earlier diary.",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33602"
-    },
-    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -392,6 +362,36 @@
       "2026-12-10"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+    },
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition…",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
+    },
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "Dynon SkyView HDX EFIS",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of…",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+    },
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "Sungrow Logger1000A",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow…",
+     "tags": [
+      "2026-12-10"
+     ],
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
     }
    ]
   }
