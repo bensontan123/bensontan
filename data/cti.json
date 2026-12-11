@@ -1,10 +1,23 @@
 {
- "updated": "2026-12-11T19:00:49.288Z",
+ "updated": "2026-12-11T21:00:47.779Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
    "label": "Newly exploited — latest CISA KEV additions",
    "items": [
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-140097 — Vite Improper Encoding or Escaping of Output Vulnerability",
+     "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+     "tags": [
+      "Vite Vite",
+      "KEV added 2026-12-11",
+      "remediate by 2026-12-14",
+      "EPSS 2.3%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    },
     {
      "cat": "KEV",
      "sev": "CRITICAL",
@@ -56,19 +69,6 @@
       "EPSS 9.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-    },
-    {
-     "cat": "KEV",
-     "sev": "LOW",
-     "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-     "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message…",
-     "tags": [
-      "Meta Platforms WhatsApp",
-      "KEV added 2026-12-09",
-      "remediate by 2026-12-23",
-      "EPSS 1.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
     }
    ]
   },
@@ -342,6 +342,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "desc": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is…",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
@@ -390,16 +400,6 @@
       "2026-12-11"
      ],
      "link": "https://isc.sans.edu/diary/rss/33602"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-     "desc": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on…",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
     }
    ]
   }

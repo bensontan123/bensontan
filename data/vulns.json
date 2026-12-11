@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-11T18:01:04.401Z",
+ "updated": "2026-12-11T21:00:47.779Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
   "NVD",
   "GHSA"
  ],
- "catalogVersion": "2026.12.10",
- "catalogCount": 1825,
+ "catalogVersion": "2026.12.11",
+ "catalogCount": 1826,
  "counts": {
   "kev": 24,
-  "nvd": 15,
-  "ghsa": 9
+  "nvd": 16,
+  "ghsa": 8
  },
  "items": [
   {
@@ -236,23 +236,6 @@
    "epss": 0.367
   },
   {
-   "id": "CVE-2023-25914",
-   "origin": "KEV",
-   "product": "Danfoss AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-   "desc": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
-   "kevAdded": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "published": "2023-08-21",
-   "cvss": 8.8,
-   "severity": "HIGH",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
-   "epss": 0.221
-  },
-  {
    "id": "CVE-2026-120705",
    "origin": "KEV",
    "product": "OSGeo GeoServer",
@@ -423,6 +406,23 @@
    "epss": 0.016
   },
   {
+   "id": "CVE-2026-140097",
+   "origin": "KEV",
+   "product": "Vite Vite",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+   "kevAdded": "2026-12-11",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "published": "",
+   "cvss": null,
+   "severity": "PENDING",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+   "epss": 0.023
+  },
+  {
    "id": "CVE-2026-146677",
    "origin": "NVD",
    "product": "",
@@ -550,102 +550,108 @@
    "epss": 0.004
   },
   {
-   "id": "CVE-2026-145892",
+   "id": "CVE-2026-150314",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been…",
-   "published": "2026-12-07",
-   "cvss": 9.3,
+   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. Attackers can set PATH through environment.* keys…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892",
-   "epss": 0.013
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150314"
   },
   {
-   "id": "CVE-2026-137830",
+   "id": "CVE-2026-150315",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
-   "published": "2026-12-08",
-   "cvss": 9.3,
+   "desc": "Incus from 6.0.0 before 6.0.8 contains a configuration injection vulnerability that allows restricted clients to inject liblxc directives by placing line breaks in instance configuration keys or values. Attackers can embed line feeds or carriage returns in linux.sysctl.*, environment.*, or…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830",
-   "epss": 0.009
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150315"
   },
   {
-   "id": "CVE-2026-143944",
+   "id": "CVE-2026-150319",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persistently.",
-   "published": "2026-12-08",
-   "cvss": 9.3,
+   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to mount attacker-built filesystems over any host path by importing a filesystem stream declared as block content. Attackers can set a chosen mount point that ZFS mounts as root persistently…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
-   "epss": 0.006
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150319"
   },
   {
-   "id": "CVE-2026-148486",
+   "id": "CVE-2026-150320",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
-   "published": "2026-12-09",
-   "cvss": 9.3,
+   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import images or backups containing block or character device nodes, then use file pull…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
-   "epss": 0.009
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150320"
   },
   {
-   "id": "CVE-2026-147791",
+   "id": "CVE-2026-150336",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request…",
-   "published": "2026-12-09",
-   "cvss": 9.3,
+   "desc": "Incus before 7.7.0 contains a file API and SFTP helper that enters an instance's root filesystem before the C library finishes initializing, so locale and name service modules are loaded from instance-controlled files by a root process on the host. A project-restricted client can push a crafted…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147791",
-   "epss": 0.02
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150336"
   },
   {
-   "id": "CVE-2026-147792",
+   "id": "CVE-2026-150338",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the…",
-   "published": "2026-12-09",
-   "cvss": 9.3,
+   "desc": "Incus before 7.7.0 contains a configuration injection vulnerability that allows clients to bypass project restrictions by shipping a liblxc configuration file in an image or backup volume. Attackers can create a container from a crafted image, even in restricted projects, or race profile renames to…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
-   "epss": 0.022
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150338"
   },
   {
-   "id": "CVE-2026-149132",
+   "id": "CVE-2026-150339",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single token. Attackers can…",
-   "published": "2026-12-09",
-   "cvss": 9.3,
+   "desc": "Incus incusd before 7.7.0 lets users confined to restricted projects reach the host because disk, unix and TPM device paths may contain '..', root-run QEMU tools follow guessed disk formats and QCOW2 backing files, and raw.idmap can bypass ID restrictions. Attackers, including local incus-user…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132",
-   "epss": 0.025
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150339"
+  },
+  {
+   "id": "CVE-2026-150340",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incus before 7.7.0 contains a path traversal and symlink-following vulnerability that allows project-scoped clients to read and write arbitrary host files as root through backups, image publishing, storage volumes and migration. Attackers can swap directories for symlinks during volume walks, abuse…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150340"
   },
   {
    "id": "CVE-2026-67532",
@@ -751,21 +757,6 @@
    "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4",
    "ghsaId": "GHSA-qh3v-q696-68m4",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-85997",
-   "origin": "GHSA",
-   "product": "go github.com/semihalev/sdns",
-   "name": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
-   "desc": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
-   "published": "2026-12-11",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-mqfw-f48p-2vc8",
-   "ghsaId": "GHSA-mqfw-f48p-2vc8",
-   "epss": 0.008
   }
  ]
 }
