@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:57:31.608Z",
+ "updated": "2026-12-11T09:00:53.238Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -477,6 +477,19 @@
    "epss": 0.045
   },
   {
+   "id": "CVE-2026-80468",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
+   "published": "2026-12-10",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
+  },
+  {
    "id": "CVE-2026-127238",
    "origin": "NVD",
    "product": "",
@@ -626,19 +639,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132",
    "epss": 0.025
-  },
-  {
-   "id": "CVE-2026-149307",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os…",
-   "published": "2026-12-10",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149307"
   },
   {
    "id": "CVE-2026-82400",
