@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:00:52.299Z",
+ "updated": "2026-12-11T15:01:00.035Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "JetBrains TeamCity",
       "KEV added 2026-12-10",
       "remediate by 2026-12-13",
-      "EPSS 1.7%"
+      "EPSS 10.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
     },
@@ -27,7 +27,7 @@
       "Fortinet FortiAnalyzer and FortiManager",
       "KEV added 2026-12-10",
       "remediate by 2026-12-13",
-      "EPSS 1.0%"
+      "EPSS 4.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
     },
@@ -40,7 +40,7 @@
       "Palo Alto Networks PAN-OS",
       "KEV added 2026-12-10",
       "remediate by 2026-12-24",
-      "EPSS 0.4%"
+      "EPSS 1.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
     },
@@ -52,7 +52,8 @@
      "tags": [
       "Microsoft Windows",
       "KEV added 2026-12-10",
-      "remediate by 2026-12-13"
+      "remediate by 2026-12-13",
+      "EPSS 9.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
     },
@@ -65,7 +66,7 @@
       "Meta Platforms WhatsApp",
       "KEV added 2026-12-09",
       "remediate by 2026-12-23",
-      "EPSS 1.5%"
+      "EPSS 1.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
     }
@@ -153,7 +154,7 @@
       "Microsoft .NET Framework",
       "KEV added 2026-12-09",
       "remediate by 2026-12-12",
-      "EPSS 99.1%",
+      "EPSS 100.0%",
       "ransomware use"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
@@ -206,7 +207,7 @@
       "OSGeo GeoServer",
       "KEV added 2026-11-27",
       "remediate by 2026-11-30",
-      "EPSS 38.5%"
+      "EPSS 36.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
     }
@@ -232,7 +233,8 @@
      "title": "CVE-2026-28333 — advisory",
      "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
      "tags": [
-      "published 2026-12-10"
+      "published 2026-12-10",
+      "EPSS 2.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333"
     },
@@ -253,7 +255,8 @@
      "title": "CVE-2026-80468 — advisory",
      "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
      "tags": [
-      "published 2026-12-10"
+      "published 2026-12-10",
+      "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
     },
@@ -263,7 +266,8 @@
      "title": "CVE-2026-127238 — advisory",
      "desc": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
      "tags": [
-      "published 2026-12-10"
+      "published 2026-12-10",
+      "EPSS 1.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
     }
@@ -279,7 +283,8 @@
      "desc": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
      "tags": [
       "npm @tinyhttp/res",
-      "published 2026-12-11"
+      "published 2026-12-11",
+      "EPSS 0.6%"
      ],
      "link": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83"
     },
@@ -290,7 +295,8 @@
      "desc": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
      "tags": [
       "npm @tinyhttp/send",
-      "published 2026-12-11"
+      "published 2026-12-11",
+      "EPSS 0.8%"
      ],
      "link": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g"
     },
@@ -301,7 +307,8 @@
      "desc": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
      "tags": [
       "pip braintrust",
-      "published 2026-12-11"
+      "published 2026-12-11",
+      "EPSS 0.4%"
      ],
      "link": "https://github.com/advisories/GHSA-xwg7-7579-vg67"
     },
@@ -312,7 +319,8 @@
      "desc": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
      "tags": [
       "npm braintrust",
-      "published 2026-12-11"
+      "published 2026-12-11",
+      "EPSS 0.4%"
      ],
      "link": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw"
     },
@@ -323,7 +331,8 @@
      "desc": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
      "tags": [
       "go github.com/kubeflow/hub",
-      "published 2026-12-11"
+      "published 2026-12-11",
+      "EPSS 0.8%"
      ],
      "link": "https://github.com/advisories/GHSA-r7g8-78wq-m666"
     }
