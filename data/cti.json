@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:00:47.779Z",
+ "updated": "2026-12-11T23:00:56.628Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-140097 — Vite Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
      "tags": [
@@ -278,63 +278,59 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-85710 — middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
-     "desc": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+     "sev": "MEDIUM",
+     "title": "GHSA-8fq9-3c25-x53p — d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+     "desc": "d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
      "tags": [
-      "npm middleware-if-unless",
-      "published 2026-12-11",
-      "EPSS 0.7%"
+      "npm @wbce-d9/api",
+      "published 2026-12-11"
      ],
-     "link": "https://github.com/advisories/GHSA-qh3v-q696-68m4"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-85998 — sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
-     "desc": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
-     "tags": [
-      "go github.com/semihalev/sdns",
-      "published 2026-12-11",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-g5mh-6738-qgh9"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-85997 — sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
-     "desc": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
-     "tags": [
-      "go github.com/semihalev/sdns",
-      "published 2026-12-11",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-mqfw-f48p-2vc8"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-67532 — FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
-     "desc": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
-     "tags": [
-      "npm @frontmcp/auth",
-      "published 2026-12-11",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-hvvp-67p3-j379"
+     "link": "https://github.com/advisories/GHSA-8fq9-3c25-x53p"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-85991 — deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume commands",
-     "desc": "deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume commands",
+     "title": "GHSA-8882-8vh7-g5jc — d9: Public registration sends the verification email to the submitted address instead of the matched account",
+     "desc": "d9: Public registration sends the verification email to the submitted address instead of the matched account",
      "tags": [
-      "go github.com/vshulcz/deja-vu",
-      "published 2026-12-11",
-      "EPSS 0.3%"
+      "npm @wbce-d9/api",
+      "published 2026-12-11"
      ],
-     "link": "https://github.com/advisories/GHSA-x885-hr98-9crg"
+     "link": "https://github.com/advisories/GHSA-8882-8vh7-g5jc"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-x9gr-mm2r-m58r — d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
+     "desc": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-11"
+     ],
+     "link": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "GHSA-xgmw-vgg5-rr4v — Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+     "desc": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+     "tags": [
+      "nuget Microsoft.NETCore.App.Runtime.win-arm64",
+      "published 2026-12-11"
+     ],
+     "link": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-135352 — MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
+     "desc": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
+     "tags": [
+      "nuget microsoft.native.quic.msquic.schannel",
+      "published 2026-12-11",
+      "EPSS 2.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv"
     }
    ]
   },
