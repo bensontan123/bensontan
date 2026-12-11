@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:00:53.194Z",
+ "updated": "2026-12-11T01:00:48.726Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -275,69 +275,84 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-133289 — Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-85989 — tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+     "desc": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
      "tags": [
-      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "published 2026-12-10",
-      "EPSS 1.1%"
+      "npm @tinyhttp/res",
+      "published 2026-12-11"
      ],
-     "link": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr"
+     "link": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-133291 — Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+     "title": "CVE-2026-85722 — tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
+     "desc": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
      "tags": [
-      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "published 2026-12-10",
-      "EPSS 1.0%"
+      "npm @tinyhttp/send",
+      "published 2026-12-11"
      ],
-     "link": "https://github.com/advisories/GHSA-cxwx-m655-xx65"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-126835 — MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
-     "desc": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
-     "tags": [
-      "npm mongodb",
-      "published 2026-12-10",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-133296 — Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
-     "tags": [
-      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "published 2026-12-10",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-c5hg-8685-jpp7"
+     "link": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-133298 — Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
+     "title": "CVE-2026-85276 — Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+     "desc": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
      "tags": [
-      "nuget Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "published 2026-12-10",
-      "EPSS 1.4%"
+      "pip braintrust",
+      "published 2026-12-11"
      ],
-     "link": "https://github.com/advisories/GHSA-c35g-x539-955v"
+     "link": "https://github.com/advisories/GHSA-xwg7-7579-vg67"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-85273 — Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+     "desc": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+     "tags": [
+      "npm braintrust",
+      "published 2026-12-11"
+     ],
+     "link": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-63631 — Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+     "desc": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+     "tags": [
+      "go github.com/kubeflow/hub",
+      "published 2026-12-11"
+     ],
+     "link": "https://github.com/advisories/GHSA-r7g8-78wq-m666"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+     "desc": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry…",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33604"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+     "desc": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#x26;#39;s earlier diary.",
+     "tags": [
+      "2026-12-11"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33602"
+    },
     {
      "cat": "CISA",
      "sev": "NEWS",
@@ -377,26 +392,6 @@
       "2026-12-10"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Dynon SkyView HDX EFIS",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of…",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Sungrow Logger1000A",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow…",
-     "tags": [
-      "2026-12-10"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
     }
    ]
   }
