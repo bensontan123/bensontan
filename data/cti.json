@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:00:56.628Z",
+ "updated": "2026-12-11T23:42:19.199Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,6 +278,39 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-3422-566c-6jgv — d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+     "desc": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-11"
+     ],
+     "link": "https://github.com/advisories/GHSA-3422-566c-6jgv"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-vj8w-6ggc-jp53 — d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+     "desc": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-11"
+     ],
+     "link": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-x6rf-prwv-q8pp — d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+     "desc": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-11"
+     ],
+     "link": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp"
+    },
+    {
+     "cat": "GHSA",
      "sev": "MEDIUM",
      "title": "GHSA-8fq9-3c25-x53p — d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
      "desc": "d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
@@ -297,40 +330,6 @@
       "published 2026-12-11"
      ],
      "link": "https://github.com/advisories/GHSA-8882-8vh7-g5jc"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-x9gr-mm2r-m58r — d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
-     "desc": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-11"
-     ],
-     "link": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "GHSA-xgmw-vgg5-rr4v — Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-     "desc": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-     "tags": [
-      "nuget Microsoft.NETCore.App.Runtime.win-arm64",
-      "published 2026-12-11"
-     ],
-     "link": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-135352 — MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
-     "desc": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
-     "tags": [
-      "nuget microsoft.native.quic.msquic.schannel",
-      "published 2026-12-11",
-      "EPSS 2.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:00:56.628Z",
+ "updated": "2026-12-11T23:42:19.199Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -577,32 +577,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150314"
   },
   {
-   "id": "CVE-2026-150315",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus from 6.0.0 before 6.0.8 contains a configuration injection vulnerability that allows restricted clients to inject liblxc directives by placing line breaks in instance configuration keys or values. Attackers can embed line feeds or carriage returns in linux.sysctl.*, environment.*, or…",
-   "published": "2026-12-11",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150315"
-  },
-  {
-   "id": "CVE-2026-150319",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to mount attacker-built filesystems over any host path by importing a filesystem stream declared as block content. Attackers can set a chosen mount point that ZFS mounts as root persistently…",
-   "published": "2026-12-11",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150319"
-  },
-  {
    "id": "CVE-2026-150320",
    "origin": "NVD",
    "product": "",
@@ -642,19 +616,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150338"
   },
   {
-   "id": "CVE-2026-150339",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus incusd before 7.7.0 lets users confined to restricted projects reach the host because disk, unix and TPM device paths may contain '..', root-run QEMU tools follow guessed disk formats and QCOW2 backing files, and raw.idmap can bypass ID restrictions. Attackers, including local incus-user…",
-   "published": "2026-12-11",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150339"
-  },
-  {
    "id": "CVE-2026-150340",
    "origin": "NVD",
    "product": "",
@@ -668,19 +629,43 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150340"
   },
   {
-   "id": "CVE-2026-95858",
-   "origin": "GHSA",
-   "product": "npm @circleci/mcp-server-circleci",
-   "name": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
-   "desc": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+   "id": "CVE-2026-150342",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked TLS clients to gain unrestricted access to the server. Attackers can renew certificates mid-request, edit their own project restrictions, or spoof cluster forwarding identity headers to obtain…",
    "published": "2026-12-11",
-   "cvss": null,
+   "cvss": 9.4,
    "severity": "CRITICAL",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4",
-   "ghsaId": "GHSA-xv5j-cwgj-22r4",
-   "epss": 0.003
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150342"
+  },
+  {
+   "id": "CVE-2026-150346",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incus before 7.7.0 fails to enforce the block.create_options restriction on instance root volumes, allowing restricted project users to pass arguments to a root-run filesystem formatter. Attackers can set the option through root disk initial. values, crafted instance backups, or migration source…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150346"
+  },
+  {
+   "id": "CVE-2026-150350",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incus before 7.7.0 contains an authorization bypass vulnerability that allows restricted clients to create custom volumes in the default project by importing instance backups declaring dependent disk volumes. Attackers in projects with features.storage.volumes disabled can bypass project…",
+   "published": "2026-12-11",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150350"
   },
   {
    "id": "CVE-2026-149199",
@@ -697,19 +682,46 @@
    "ghsaId": "GHSA-h4rx-7jm8-fr3g"
   },
   {
-   "id": "CVE-2026-87007",
+   "id": "GHSA-3422-566c-6jgv",
    "origin": "GHSA",
-   "product": "rust crw-renderer",
-   "name": "fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network Responses via Open…",
-   "desc": "fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network Responses via Open Redirect",
+   "product": "npm @wbce-d9/api",
+   "name": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+   "desc": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
    "published": "2026-12-11",
    "cvss": 7.5,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-5jp3-339h-vxqw",
-   "ghsaId": "GHSA-5jp3-339h-vxqw",
-   "epss": 0.013
+   "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+   "ghsaId": "GHSA-3422-566c-6jgv"
+  },
+  {
+   "id": "GHSA-vj8w-6ggc-jp53",
+   "origin": "GHSA",
+   "product": "npm @wbce-d9/api",
+   "name": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+   "desc": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+   "published": "2026-12-11",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
+   "ghsaId": "GHSA-vj8w-6ggc-jp53"
+  },
+  {
+   "id": "GHSA-x6rf-prwv-q8pp",
+   "origin": "GHSA",
+   "product": "npm @wbce-d9/api",
+   "name": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+   "desc": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+   "published": "2026-12-11",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
+   "ghsaId": "GHSA-x6rf-prwv-q8pp"
   },
   {
    "id": "GHSA-g5c8-w9fp-h5vm",
@@ -739,20 +751,6 @@
    "url": "https://github.com/advisories/GHSA-gxhm-8569-26mq",
    "ghsaId": "GHSA-gxhm-8569-26mq",
    "epss": 0.006
-  },
-  {
-   "id": "GHSA-x9gr-mm2r-m58r",
-   "origin": "GHSA",
-   "product": "npm @wbce-d9/api",
-   "name": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
-   "desc": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
-   "published": "2026-12-11",
-   "cvss": 6.8,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r",
-   "ghsaId": "GHSA-x9gr-mm2r-m58r"
   }
  ]
 }
