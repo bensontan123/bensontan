@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:00:50.426Z",
+ "updated": "2026-12-12T01:00:46.934Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -219,57 +219,56 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-146677 — advisory",
-     "desc": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
+     "title": "CVE-2026-80326 — advisory",
+     "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
      "tags": [
-      "published 2026-12-07",
-      "EPSS 0.5%"
+      "published 2026-12-02",
+      "EPSS 2.5%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146677"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-28333 — advisory",
-     "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
+     "title": "CVE-2026-150337 — advisory",
+     "desc": "Incus before 7.7.0 contains multiple flaws in incusd where root-run code trusts user-controlled resources, including unverified rsync transfer socket peers, path-based proxy socket ownership, attacker-set container directory ownership, and setuid-honoring disk staging mounts. Incus group members…",
      "tags": [
-      "published 2026-12-10",
-      "EPSS 2.3%"
+      "published 2026-12-11"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150337"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-133300 — advisory",
-     "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+     "title": "CVE-2026-147652 — advisory",
+     "desc": "Froxlor 2.2.0 before 2.3.17 contains a PHP code injection vulnerability in its installer, which writes the MySQL password unvalidated into a fixed EOT nowdoc in lib/userdata.inc.php. Unauthenticated attackers can submit a crafted password via install/install.php on an uninstalled instance…",
      "tags": [
-      "published 2026-12-04",
-      "EPSS 4.5%"
+      "published 2026-12-09",
+      "EPSS 1.0%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147652"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-80468 — advisory",
-     "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
+     "title": "CVE-2026-149030 — advisory",
+     "desc": "D-Link DSL-224 firmware 2.5.0 through 3.0.10 contains a stack-based buffer overflow in the /sbin/tr069 Connection Request Digest authentication handler on TCP port 8999. Unauthenticated attackers can send oversized nonce, nc, cnonce, or qop Authorization header fields to overflow a 200-byte stack…",
      "tags": [
-      "published 2026-12-10",
-      "EPSS 0.7%"
+      "published 2026-12-09",
+      "EPSS 1.2%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149030"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-127238 — advisory",
-     "desc": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
+     "title": "CVE-2026-142347 — advisory",
+     "desc": "InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the SMS management function that allows unauthenticated remote attackers to execute arbitrary commands as root by sending crafted SMS messages to the device SIM card. When…",
      "tags": [
       "published 2026-12-10",
       "EPSS 1.4%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142347"
     }
    ]
   },
@@ -278,58 +277,59 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-mf59-3w52-vvfv — d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
-     "desc": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+     "sev": "HIGH",
+     "title": "GHSA-qw8j-4xj7-6f28 — convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+     "desc": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
      "tags": [
-      "npm @wbce-d9/api",
+      "npm convex",
       "published 2026-12-12"
      ],
-     "link": "https://github.com/advisories/GHSA-mf59-3w52-vvfv"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-j4r8-p2w5-vqg7 — d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-     "desc": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-11"
-     ],
-     "link": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-xgcf-vwwf-555c — d9: Directus GraphQL Field Duplication Denial of Service",
-     "desc": "d9: Directus GraphQL Field Duplication Denial of Service",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-11"
-     ],
-     "link": "https://github.com/advisories/GHSA-xgcf-vwwf-555c"
+     "link": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "GHSA-3422-566c-6jgv — d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
-     "desc": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+     "title": "GHSA-p8mc-r577-q897 — convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+     "desc": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
      "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-11"
+      "npm convex",
+      "published 2026-12-12"
      ],
-     "link": "https://github.com/advisories/GHSA-3422-566c-6jgv"
+     "link": "https://github.com/advisories/GHSA-p8mc-r577-q897"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-gmj2-gq3j-vqmj — Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
+     "desc": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
+     "tags": [
+      "swift github.com/sparkle-project/Sparkle",
+      "published 2026-12-12"
+     ],
+     "link": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "GHSA-vj8w-6ggc-jp53 — d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
-     "desc": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+     "title": "CVE-2026-130175 — Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
+     "desc": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
      "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-11"
+      "composer snipe/snipe-it",
+      "published 2026-12-12",
+      "EPSS 0.9%"
      ],
-     "link": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53"
+     "link": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-wpxp-gqx6-4p5w — convex-helpers: Default-deny RLS bypass via ID-only database calls",
+     "desc": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
+     "tags": [
+      "npm convex-helpers",
+      "published 2026-12-12"
+     ],
+     "link": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w"
     }
    ]
   },
