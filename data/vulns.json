@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:53:58.398Z",
+ "updated": "2026-12-12T18:00:45.220Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -563,20 +563,6 @@
    "epss": 0.007
   },
   {
-   "id": "CVE-2026-150338",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus before 7.7.0 contains a configuration injection vulnerability that allows clients to bypass project restrictions by shipping a liblxc configuration file in an image or backup volume. Attackers can create a container from a crafted image, even in restricted projects, or race profile renames to…",
-   "published": "2026-12-11",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150338",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-150340",
    "origin": "NVD",
    "product": "",
@@ -589,20 +575,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150340",
    "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-150342",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked TLS clients to gain unrestricted access to the server. Attackers can renew certificates mid-request, edit their own project restrictions, or spoof cluster forwarding identity headers to obtain…",
-   "published": "2026-12-11",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150342",
-   "epss": 0.004
   },
   {
    "id": "CVE-2026-150346",
@@ -645,6 +617,32 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514",
    "epss": 0.004
+  },
+  {
+   "id": "CVE-2026-150683",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers…",
+   "published": "2026-12-12",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683"
+  },
+  {
+   "id": "CVE-2026-150684",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or…",
+   "published": "2026-12-12",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684"
   },
   {
    "id": "GHSA-hmvv-g278-4x95",

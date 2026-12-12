@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:00:46.368Z",
+ "updated": "2026-12-12T18:00:45.220Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -380,22 +380,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "EVE Online data breach exposes players' real-world identities",
+     "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.",
+     "tags": [
+      "2026-12-12"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
      "desc": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.",
      "tags": [
       "2026-12-12"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-     "desc": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections…",
-     "tags": [
-      "2026-12-12"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
     }
    ]
   }
