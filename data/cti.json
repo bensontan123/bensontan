@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:00:46.717Z",
+ "updated": "2026-12-12T12:00:44.845Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,6 +339,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+     "desc": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It…",
+     "tags": [
+      "2026-12-12"
+     ],
+     "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
      "desc": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command…",
      "tags": [
@@ -385,16 +395,6 @@
       "2026-12-11"
      ],
      "link": "https://isc.sans.edu/diary/rss/33604"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
-     "desc": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty…",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33608"
     }
    ]
   }
