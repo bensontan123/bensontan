@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:00:55.859Z",
+ "updated": "2026-12-12T11:00:46.717Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -190,17 +190,6 @@
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-177"
   },
   {
-   "date": "2026-12-07",
-   "region": "IN",
-   "cat": "News",
-   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson)…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
-  },
-  {
    "date": "2026-12-06",
    "region": "SG",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
+  },
+  {
+   "date": "2026-10-14",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases October 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:00:57.736Z",
+ "updated": "2026-12-12T11:00:46.717Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -263,13 +263,12 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-18160 — advisory",
-     "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+     "title": "CVE-2025-8387 — advisory",
+     "desc": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's…",
      "tags": [
-      "published 2026-12-03",
-      "EPSS 0.7%"
+      "published 2026-12-12"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387"
     }
    ]
   },
@@ -338,6 +337,26 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+     "desc": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command…",
+     "tags": [
+      "2026-12-12"
+     ],
+     "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+     "desc": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday…",
+     "tags": [
+      "2026-12-12"
+     ],
+     "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -376,26 +395,6 @@
       "2026-12-11"
      ],
      "link": "https://isc.sans.edu/diary/rss/33608"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-     "desc": "",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33606"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-     "desc": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#x26;#39;s earlier diary.",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33602"
     }
    ]
   }

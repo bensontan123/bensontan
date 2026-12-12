@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:00:49.999Z",
+ "updated": "2026-12-12T11:00:46.717Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -10,8 +10,8 @@
  "catalogCount": 1826,
  "counts": {
   "kev": 24,
-  "nvd": 15,
-  "ghsa": 9
+  "nvd": 16,
+  "ghsa": 8
  },
  "items": [
   {
@@ -479,6 +479,19 @@
    "epss": 0.014
   },
   {
+   "id": "CVE-2025-8387",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's…",
+   "published": "2026-12-12",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387"
+  },
+  {
    "id": "CVE-2026-18160",
    "origin": "NVD",
    "product": "",
@@ -736,20 +749,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
    "ghsaId": "GHSA-xgcf-vwwf-555c"
-  },
-  {
-   "id": "GHSA-gmj2-gq3j-vqmj",
-   "origin": "GHSA",
-   "product": "swift github.com/sparkle-project/Sparkle",
-   "name": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
-   "desc": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
-   "published": "2026-12-12",
-   "cvss": 6.3,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj",
-   "ghsaId": "GHSA-gmj2-gq3j-vqmj"
   }
  ]
 }
