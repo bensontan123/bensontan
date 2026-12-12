@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:00:52.333Z",
+ "updated": "2026-12-12T07:00:49.999Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -10,8 +10,8 @@
  "catalogCount": 1826,
  "counts": {
   "kev": 24,
-  "nvd": 16,
-  "ghsa": 8
+  "nvd": 15,
+  "ghsa": 9
  },
  "items": [
   {
@@ -437,20 +437,6 @@
    "epss": 0.005
   },
   {
-   "id": "CVE-2026-28333",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
-   "published": "2026-12-10",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333",
-   "epss": 0.023
-  },
-  {
    "id": "CVE-2026-133300",
    "origin": "NVD",
    "product": "",
@@ -477,20 +463,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-127238",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
-   "published": "2026-12-10",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238",
-   "epss": 0.014
   },
   {
    "id": "CVE-2026-144346",
@@ -639,6 +611,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150350"
   },
   {
+   "id": "CVE-2026-150514",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST…",
+   "published": "2026-12-12",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Adjacent / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514"
+  },
+  {
    "id": "GHSA-hmvv-g278-4x95",
    "origin": "GHSA",
    "product": "npm @convex-dev/auth",
@@ -751,6 +736,20 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
    "ghsaId": "GHSA-xgcf-vwwf-555c"
+  },
+  {
+   "id": "GHSA-gmj2-gq3j-vqmj",
+   "origin": "GHSA",
+   "product": "swift github.com/sparkle-project/Sparkle",
+   "name": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
+   "desc": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
+   "published": "2026-12-12",
+   "cvss": 6.3,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj",
+   "ghsaId": "GHSA-gmj2-gq3j-vqmj"
   }
  ]
 }

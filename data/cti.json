@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:00:52.333Z",
+ "updated": "2026-12-12T07:00:49.999Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -230,17 +230,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-28333 — advisory",
-     "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
-     "tags": [
-      "published 2026-12-10",
-      "EPSS 2.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-133300 — advisory",
      "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
      "tags": [
@@ -263,13 +252,24 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-127238 — advisory",
-     "desc": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
+     "title": "CVE-2026-144346 — advisory",
+     "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it…",
      "tags": [
-      "published 2026-12-10",
+      "published 2026-12-11",
       "EPSS 1.4%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-18160 — advisory",
+     "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+     "tags": [
+      "published 2026-12-03",
+      "EPSS 0.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160"
     }
    ]
   },
