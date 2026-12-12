@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:00:47.098Z",
+ "updated": "2026-12-12T14:53:58.398Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Vite Vite",
       "KEV added 2026-12-11",
       "remediate by 2026-12-14",
-      "EPSS 2.3%"
+      "EPSS 4.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
     },
@@ -66,7 +66,7 @@
       "Microsoft Windows",
       "KEV added 2026-12-10",
       "remediate by 2026-12-13",
-      "EPSS 9.5%"
+      "EPSS 55.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
     }
@@ -161,6 +161,19 @@
     },
     {
      "cat": "EPSS",
+     "sev": "HIGH",
+     "title": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+     "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and…",
+     "tags": [
+      "Microsoft Windows",
+      "KEV added 2026-12-10",
+      "remediate by 2026-12-13",
+      "EPSS 55.5%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+    },
+    {
+     "cat": "EPSS",
      "sev": "CRITICAL",
      "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
      "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
@@ -197,19 +210,6 @@
       "EPSS 40.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "HIGH",
-     "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
-     "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with…",
-     "tags": [
-      "OSGeo GeoServer",
-      "KEV added 2026-11-27",
-      "remediate by 2026-11-30",
-      "EPSS 36.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
     }
    ]
   },
@@ -266,7 +266,8 @@
      "title": "CVE-2025-8387 — advisory",
      "desc": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's…",
      "tags": [
-      "published 2026-12-12"
+      "published 2026-12-12",
+      "EPSS 0.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387"
     }
@@ -377,6 +378,16 @@
      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
     },
     {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+     "desc": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections…",
+     "tags": [
+      "2026-12-12"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -385,16 +396,6 @@
       "2026-12-11"
      ],
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-     "desc": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady…",
-     "tags": [
-      "2026-12-11"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33616"
     }
    ]
   }
