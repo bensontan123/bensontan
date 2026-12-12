@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:00:46.934Z",
+ "updated": "2026-12-12T02:00:52.333Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -219,56 +219,57 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-80326 — advisory",
-     "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+     "title": "CVE-2026-146677 — advisory",
+     "desc": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
      "tags": [
-      "published 2026-12-02",
-      "EPSS 2.5%"
+      "published 2026-12-07",
+      "EPSS 0.5%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146677"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-150337 — advisory",
-     "desc": "Incus before 7.7.0 contains multiple flaws in incusd where root-run code trusts user-controlled resources, including unverified rsync transfer socket peers, path-based proxy socket ownership, attacker-set container directory ownership, and setuid-honoring disk staging mounts. Incus group members…",
+     "title": "CVE-2026-28333 — advisory",
+     "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
      "tags": [
-      "published 2026-12-11"
+      "published 2026-12-10",
+      "EPSS 2.3%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150337"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-147652 — advisory",
-     "desc": "Froxlor 2.2.0 before 2.3.17 contains a PHP code injection vulnerability in its installer, which writes the MySQL password unvalidated into a fixed EOT nowdoc in lib/userdata.inc.php. Unauthenticated attackers can submit a crafted password via install/install.php on an uninstalled instance…",
+     "title": "CVE-2026-133300 — advisory",
+     "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
      "tags": [
-      "published 2026-12-09",
-      "EPSS 1.0%"
+      "published 2026-12-04",
+      "EPSS 4.5%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147652"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-149030 — advisory",
-     "desc": "D-Link DSL-224 firmware 2.5.0 through 3.0.10 contains a stack-based buffer overflow in the /sbin/tr069 Connection Request Digest authentication handler on TCP port 8999. Unauthenticated attackers can send oversized nonce, nc, cnonce, or qop Authorization header fields to overflow a 200-byte stack…",
+     "title": "CVE-2026-80468 — advisory",
+     "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
      "tags": [
-      "published 2026-12-09",
-      "EPSS 1.2%"
+      "published 2026-12-10",
+      "EPSS 0.7%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149030"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-142347 — advisory",
-     "desc": "InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the SMS management function that allows unauthenticated remote attackers to execute arbitrary commands as root by sending crafted SMS messages to the device SIM card. When…",
+     "title": "CVE-2026-127238 — advisory",
+     "desc": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
      "tags": [
       "published 2026-12-10",
       "EPSS 1.4%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142347"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238"
     }
    ]
   },
