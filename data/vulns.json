@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:42:19.199Z",
+ "updated": "2026-12-12T00:00:50.426Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -724,33 +724,32 @@
    "ghsaId": "GHSA-x6rf-prwv-q8pp"
   },
   {
-   "id": "GHSA-g5c8-w9fp-h5vm",
+   "id": "GHSA-x9gr-mm2r-m58r",
    "origin": "GHSA",
-   "product": "npm convex-helpers",
-   "name": "convex-helpers stream and paginator cursors can bypass index range constraints",
-   "desc": "convex-helpers stream and paginator cursors can bypass index range constraints",
+   "product": "npm @wbce-d9/api",
+   "name": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
+   "desc": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
    "published": "2026-12-11",
-   "cvss": null,
-   "severity": "HIGH",
+   "cvss": 6.8,
+   "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-g5c8-w9fp-h5vm",
-   "ghsaId": "GHSA-g5c8-w9fp-h5vm"
+   "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r",
+   "ghsaId": "GHSA-x9gr-mm2r-m58r"
   },
   {
-   "id": "CVE-2026-77566",
+   "id": "GHSA-j4r8-p2w5-vqg7",
    "origin": "GHSA",
-   "product": "go github.com/l3montree-dev/devguard",
-   "name": "DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webhook update/delete",
-   "desc": "DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webhook update/delete",
+   "product": "npm @wbce-d9/api",
+   "name": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+   "desc": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
    "published": "2026-12-11",
-   "cvss": null,
-   "severity": "HIGH",
+   "cvss": 6.5,
+   "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-gxhm-8569-26mq",
-   "ghsaId": "GHSA-gxhm-8569-26mq",
-   "epss": 0.006
+   "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+   "ghsaId": "GHSA-j4r8-p2w5-vqg7"
   }
  ]
 }

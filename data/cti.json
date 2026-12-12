@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:42:19.199Z",
+ "updated": "2026-12-12T00:00:50.426Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,6 +278,39 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-mf59-3w52-vvfv — d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+     "desc": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-12"
+     ],
+     "link": "https://github.com/advisories/GHSA-mf59-3w52-vvfv"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-j4r8-p2w5-vqg7 — d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+     "desc": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-11"
+     ],
+     "link": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-xgcf-vwwf-555c — d9: Directus GraphQL Field Duplication Denial of Service",
+     "desc": "d9: Directus GraphQL Field Duplication Denial of Service",
+     "tags": [
+      "npm @wbce-d9/api",
+      "published 2026-12-11"
+     ],
+     "link": "https://github.com/advisories/GHSA-xgcf-vwwf-555c"
+    },
+    {
+     "cat": "GHSA",
      "sev": "HIGH",
      "title": "GHSA-3422-566c-6jgv — d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
      "desc": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
@@ -297,39 +330,6 @@
       "published 2026-12-11"
      ],
      "link": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-x6rf-prwv-q8pp — d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
-     "desc": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-11"
-     ],
-     "link": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-8fq9-3c25-x53p — d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
-     "desc": "d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-11"
-     ],
-     "link": "https://github.com/advisories/GHSA-8fq9-3c25-x53p"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-8882-8vh7-g5jc — d9: Public registration sends the verification email to the submitted address instead of the matched account",
-     "desc": "d9: Public registration sends the verification email to the submitted address instead of the matched account",
-     "tags": [
-      "npm @wbce-d9/api",
-      "published 2026-12-11"
-     ],
-     "link": "https://github.com/advisories/GHSA-8882-8vh7-g5jc"
     }
    ]
   },
