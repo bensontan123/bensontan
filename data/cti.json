@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:00:45.220Z",
+ "updated": "2026-12-12T20:00:45.338Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -230,6 +230,26 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-124957 — advisory",
+     "desc": "A flaw was found in forklift-controller's handling of Conversion resources. A user permitted to create a Conversion can select a target namespace, Secret reference and container image. The controller creates the requested Pod using its own privileges without checking the user's authority over the…",
+     "tags": [
+      "published 2026-12-09"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124957"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-130877 — advisory",
+     "desc": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An…",
+     "tags": [
+      "published 2026-12-12"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-133300 — advisory",
      "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
      "tags": [
@@ -248,28 +268,6 @@
       "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-144346 — advisory",
-     "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it…",
-     "tags": [
-      "published 2026-12-11",
-      "EPSS 1.4%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2025-8387 — advisory",
-     "desc": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's…",
-     "tags": [
-      "published 2026-12-12",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387"
     }
    ]
   },
