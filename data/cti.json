@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:00:47.186Z",
+ "updated": "2026-12-13T16:00:47.268Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -338,6 +338,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+     "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and…",
+     "tags": [
+      "2026-12-13"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33618"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
@@ -346,6 +356,16 @@
       "2026-12-13"
      ],
      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+     "desc": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.",
+     "tags": [
+      "2026-12-13"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
     },
     {
      "cat": "The Hacker News",
@@ -376,26 +396,6 @@
       "2026-12-12"
      ],
      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-     "desc": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday…",
-     "tags": [
-      "2026-12-12"
-     ],
-     "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "EVE Online data breach exposes players' real-world identities",
-     "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.",
-     "tags": [
-      "2026-12-12"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
     }
    ]
   }
