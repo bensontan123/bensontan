@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:00:47.186Z",
+ "updated": "2026-12-13T21:00:46.601Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -507,20 +507,6 @@
    "epss": 0.01
   },
   {
-   "id": "CVE-2026-18160",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
-   "published": "2026-12-03",
-   "cvss": 9.6,
-   "severity": "CRITICAL",
-   "vector": "Adjacent_network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
-   "epss": 0.007
-  },
-  {
    "id": "CVE-2026-149437",
    "origin": "NVD",
    "product": "",
@@ -645,6 +631,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
    "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-150684",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or…",
+   "published": "2026-12-12",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
+   "epss": 0.004
   },
   {
    "id": "GHSA-hmvv-g278-4x95",
