@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:00:45.338Z",
+ "updated": "2026-12-13T03:00:49.158Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -437,19 +437,6 @@
    "epss": 0.005
   },
   {
-   "id": "CVE-2026-124957",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A flaw was found in forklift-controller's handling of Conversion resources. A user permitted to create a Conversion can select a target namespace, Secret reference and container image. The controller creates the requested Pod using its own privileges without checking the user's authority over the…",
-   "published": "2026-12-09",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124957"
-  },
-  {
    "id": "CVE-2026-130877",
    "origin": "NVD",
    "product": "",
@@ -643,6 +630,19 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514",
    "epss": 0.004
+  },
+  {
+   "id": "CVE-2026-150683",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers…",
+   "published": "2026-12-12",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683"
   },
   {
    "id": "GHSA-hmvv-g278-4x95",
