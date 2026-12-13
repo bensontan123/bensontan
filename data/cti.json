@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:00:49.158Z",
+ "updated": "2026-12-13T07:00:47.299Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,6 +339,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+     "desc": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been…",
+     "tags": [
+      "2026-12-13"
+     ],
+     "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
      "desc": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older…",
      "tags": [
@@ -385,16 +395,6 @@
       "2026-12-12"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-     "desc": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.",
-     "tags": [
-      "2026-12-12"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
     }
    ]
   }
