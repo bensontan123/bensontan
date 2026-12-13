@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:00:49.158Z",
+ "updated": "2026-12-13T15:00:47.186Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -216,7 +216,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-   "epss": 0.046
+   "epss": 0.043
   },
   {
    "id": "CVE-2026-136858",
@@ -447,7 +447,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
+   "epss": 0.008
   },
   {
    "id": "CVE-2026-133300",
@@ -489,7 +490,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346",
-   "epss": 0.014
+   "epss": 0.019
   },
   {
    "id": "CVE-2025-8387",
@@ -503,7 +504,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387",
-   "epss": 0.009
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-18160",
@@ -642,7 +643,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
+   "epss": 0.006
   },
   {
    "id": "GHSA-hmvv-g278-4x95",

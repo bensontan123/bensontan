@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:00:47.299Z",
+ "updated": "2026-12-13T15:00:47.186Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Vite Vite",
       "KEV added 2026-12-11",
       "remediate by 2026-12-14",
-      "EPSS 4.6%"
+      "EPSS 4.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
     },
@@ -233,7 +233,8 @@
      "title": "CVE-2026-130877 — advisory",
      "desc": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An…",
      "tags": [
-      "published 2026-12-12"
+      "published 2026-12-12",
+      "EPSS 0.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
     },
@@ -266,7 +267,7 @@
      "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it…",
      "tags": [
       "published 2026-12-11",
-      "EPSS 1.4%"
+      "EPSS 1.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
     }
