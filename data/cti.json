@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:00:52.520Z",
+ "updated": "2026-12-14T20:00:51.010Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -230,6 +230,17 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-150496 — advisory",
+     "desc": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant…",
+     "tags": [
+      "published 2026-12-12",
+      "EPSS 0.9%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-130877 — advisory",
      "desc": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An…",
      "tags": [
@@ -258,17 +269,6 @@
       "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-144346 — advisory",
-     "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it…",
-     "tags": [
-      "published 2026-12-11",
-      "EPSS 1.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
     }
    ]
   },

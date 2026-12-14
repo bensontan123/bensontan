@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:00:52.520Z",
+ "updated": "2026-12-14T20:00:51.010Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -437,6 +437,20 @@
    "epss": 0.005
   },
   {
+   "id": "CVE-2026-150496",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant…",
+   "published": "2026-12-12",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496",
+   "epss": 0.009
+  },
+  {
    "id": "CVE-2026-130877",
    "origin": "NVD",
    "product": "",
@@ -520,20 +534,6 @@
    "epss": 0.004
   },
   {
-   "id": "CVE-2026-150314",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. Attackers can set PATH through environment.* keys…",
-   "published": "2026-12-11",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150314",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-150320",
    "origin": "NVD",
    "product": "",
@@ -576,62 +576,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-150346",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus before 7.7.0 fails to enforce the block.create_options restriction on instance root volumes, allowing restricted project users to pass arguments to a root-run filesystem formatter. Attackers can set the option through root disk initial. values, crafted instance backups, or migration source…",
-   "published": "2026-12-11",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150346",
-   "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-150350",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus before 7.7.0 contains an authorization bypass vulnerability that allows restricted clients to create custom volumes in the default project by importing instance backups declaring dependent disk volumes. Attackers in projects with features.storage.volumes disabled can bypass project…",
-   "published": "2026-12-11",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150350",
-   "epss": 0.006
-  },
-  {
-   "id": "CVE-2026-150514",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST…",
-   "published": "2026-12-12",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Adjacent / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514",
-   "epss": 0.004
-  },
-  {
-   "id": "CVE-2026-150683",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member with headers…",
-   "published": "2026-12-12",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
-   "epss": 0.006
-  },
-  {
    "id": "CVE-2026-150684",
    "origin": "NVD",
    "product": "",
@@ -644,6 +588,62 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
    "epss": 0.004
+  },
+  {
+   "id": "CVE-2026-150428",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early…",
+   "published": "2026-12-12",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
+   "epss": 0.033
+  },
+  {
+   "id": "CVE-2026-145892",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been…",
+   "published": "2026-12-07",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892",
+   "epss": 0.013
+  },
+  {
+   "id": "CVE-2026-137830",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
+   "published": "2026-12-08",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830",
+   "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-143944",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persistently.",
+   "published": "2026-12-08",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
+   "epss": 0.006
   },
   {
    "id": "GHSA-v5f6-vr9p-5pr6",
