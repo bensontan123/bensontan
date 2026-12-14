@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:00:53.992Z",
+ "updated": "2026-12-14T13:00:51.938Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -360,6 +360,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+     "desc": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged…",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
      "desc": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into…",
      "tags": [
@@ -386,16 +396,6 @@
       "2026-12-14"
      ],
      "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-     "desc": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI…",
-     "tags": [
-      "2026-12-14"
-     ],
-     "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
     }
    ]
   }
