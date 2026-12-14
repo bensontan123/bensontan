@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:00:52.796Z",
+ "updated": "2026-12-14T12:00:53.992Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -360,6 +360,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+     "desc": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into…",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
      "desc": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known…",
      "tags": [
@@ -386,16 +396,6 @@
       "2026-12-14"
      ],
      "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-     "desc": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are…",
-     "tags": [
-      "2026-12-14"
-     ],
-     "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
     }
    ]
   }
