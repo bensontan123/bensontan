@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:00:51.010Z",
+ "updated": "2026-12-14T23:00:49.291Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,6 +278,18 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "CVE-2026-150442 — tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+     "desc": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+     "tags": [
+      "npm tedious",
+      "published 2026-12-14",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2026-150447 — parse-nested-form-data vulnerable to denial of service via large array indices",
      "desc": "parse-nested-form-data vulnerable to denial of service via large array indices",
      "tags": [
@@ -319,17 +331,6 @@
       "published 2026-12-14"
      ],
      "link": "https://github.com/advisories/GHSA-x7w9-v9f4-288p"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-9mw5-7p28-rvv4 — Convex CLI improperly validates local deployment backend versions",
-     "desc": "Convex CLI improperly validates local deployment backend versions",
-     "tags": [
-      "npm convex",
-      "published 2026-12-14"
-     ],
-     "link": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4"
     }
    ]
   },

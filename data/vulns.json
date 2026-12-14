@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:00:59.931Z",
+ "updated": "2026-12-14T23:00:49.291Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -492,20 +492,6 @@
    "epss": 0.007
   },
   {
-   "id": "CVE-2026-144346",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it…",
-   "published": "2026-12-11",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346",
-   "epss": 0.019
-  },
-  {
    "id": "CVE-2026-149437",
    "origin": "NVD",
    "product": "",
@@ -574,6 +560,19 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
    "epss": 0.033
+  },
+  {
+   "id": "CVE-2026-151911",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch. Attackers can run commands as uid 10001 in the panel container to read other engagements' credentials from…",
+   "published": "2026-12-14",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / Passive",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151911"
   },
   {
    "id": "CVE-2026-145892",
@@ -674,20 +673,6 @@
    "ghsaId": "GHSA-8294-qrgq-r2pw"
   },
   {
-   "id": "GHSA-hmvv-g278-4x95",
-   "origin": "GHSA",
-   "product": "npm @convex-dev/auth",
-   "name": "Convex-dev/auth: Account takeover via verification-code brute force",
-   "desc": "Convex-dev/auth: Account takeover via verification-code brute force",
-   "published": "2026-12-12",
-   "cvss": null,
-   "severity": "CRITICAL",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
-   "ghsaId": "GHSA-hmvv-g278-4x95"
-  },
-  {
    "id": "CVE-2026-130175",
    "origin": "GHSA",
    "product": "composer snipe/snipe-it",
@@ -730,6 +715,21 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
    "ghsaId": "GHSA-579h-4cfp-fh53"
+  },
+  {
+   "id": "CVE-2026-150442",
+   "origin": "GHSA",
+   "product": "npm tedious",
+   "name": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+   "desc": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+   "published": "2026-12-14",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
+   "ghsaId": "GHSA-2mw9-3rwf-qwcg",
+   "epss": 0.007
   },
   {
    "id": "GHSA-x7w9-v9f4-288p",
