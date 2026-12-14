@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-13T07:00:47.299Z",
+ "updated": "2026-12-14T04:00:51.814Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-14",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "F5 Products Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in F5 Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, sensitive information disclosure and data manipulation on the targeted system…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/f5-products-multiple-vulnerabilities_20261214"
+  },
   {
    "date": "2026-12-13",
    "region": "CN",
@@ -111,17 +122,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/mongodb-multiple-vulnerabilities_20261210"
-  },
-  {
-   "date": "2026-12-10",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Mozilla Products Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in Mozilla Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/mozilla-products-multiple-vulnerabilities_20261210"
   },
   {
    "date": "2026-12-09",
