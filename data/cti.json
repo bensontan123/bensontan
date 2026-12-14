@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:00:53.911Z",
+ "updated": "2026-12-14T18:00:50.312Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -337,6 +337,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+     "desc": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national…",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
@@ -359,42 +369,32 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-     "desc": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse…",
+     "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+     "desc": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users'…",
      "tags": [
       "2026-12-14"
      ],
-     "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+     "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-     "desc": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package…",
+     "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+     "desc": "An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The…",
      "tags": [
       "2026-12-14"
      ],
-     "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+     "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-     "desc": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged…",
+     "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+     "desc": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over…",
      "tags": [
       "2026-12-14"
      ],
-     "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-     "desc": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into…",
-     "tags": [
-      "2026-12-14"
-     ],
-     "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+     "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
     }
    ]
   }
