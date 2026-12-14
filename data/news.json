@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:00:52.796Z",
+ "updated": "2026-12-14T21:00:59.931Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -23,6 +23,17 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
+  },
+  {
+   "date": "2026-12-14",
+   "region": "NZ",
+   "cat": "News",
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "desc": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/ransomware-kazu-morocco-arrest"
   },
   {
    "date": "2026-12-13",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-173"
-  },
-  {
-   "date": "2026-12-01",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: [Updated] Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
   }
  ]
 }

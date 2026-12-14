@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:00:51.010Z",
+ "updated": "2026-12-14T21:00:59.931Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -506,20 +506,6 @@
    "epss": 0.019
   },
   {
-   "id": "CVE-2025-8387",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's…",
-   "published": "2026-12-12",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387",
-   "epss": 0.01
-  },
-  {
    "id": "CVE-2026-149437",
    "origin": "NVD",
    "product": "",
@@ -576,20 +562,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-150684",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics certificates, or…",
-   "published": "2026-12-12",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
-   "epss": 0.004
-  },
-  {
    "id": "CVE-2026-150428",
    "origin": "NVD",
    "product": "",
@@ -644,6 +616,34 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
    "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-148486",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
+   "published": "2026-12-09",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
+   "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-147792",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the…",
+   "published": "2026-12-09",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
+   "epss": 0.022
   },
   {
    "id": "GHSA-v5f6-vr9p-5pr6",
