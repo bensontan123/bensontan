@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:00:51.536Z",
+ "updated": "2026-12-14T15:01:00.051Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -194,7 +194,7 @@
       "Rejetto HTTP File Server (HFS)",
       "KEV added 2026-11-30",
       "remediate by 2026-12-03",
-      "EPSS 55.3%"
+      "EPSS 53.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
     },
