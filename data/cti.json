@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:00:51.330Z",
+ "updated": "2026-12-14T11:00:52.796Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -360,8 +360,28 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+     "desc": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known…",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+     "desc": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are…",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-     "desc": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex…",
+     "desc": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI…",
      "tags": [
       "2026-12-14"
      ],
@@ -376,26 +396,6 @@
       "2026-12-14"
      ],
      "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-     "desc": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.",
-     "tags": [
-      "2026-12-14"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
-    },
-    {
-     "cat": "The Record",
-     "sev": "NEWS",
-     "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
-     "desc": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
-     "tags": [
-      "2026-12-14"
-     ],
-     "link": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack"
     }
    ]
   }
