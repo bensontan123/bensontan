@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:00:47.704Z",
+ "updated": "2026-12-14T02:00:48.328Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,6 +340,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+     "desc": "",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33620"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
      "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and…",
      "tags": [
@@ -386,16 +396,6 @@
       "2026-12-12"
      ],
      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-     "desc": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command…",
-     "tags": [
-      "2026-12-12"
-     ],
-     "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
     }
    ]
   }
