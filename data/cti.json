@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:00:46.763Z",
+ "updated": "2026-12-14T07:00:50.180Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,6 +340,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+     "desc": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33622"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
      "desc": "",
      "tags": [
@@ -386,16 +396,6 @@
       "2026-12-12"
      ],
      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-     "desc": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It…",
-     "tags": [
-      "2026-12-12"
-     ],
-     "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
     }
    ]
   }
