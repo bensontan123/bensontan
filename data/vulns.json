@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:00:53.911Z",
+ "updated": "2026-12-14T19:00:52.520Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -451,6 +451,19 @@
    "epss": 0.008
   },
   {
+   "id": "CVE-2026-151681",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Source review identified potential unauthorized operator installation in Automation Portal Operator. A tenant-created portal resource can cause a Subscription in openshift-operators or a cluster-scoped ClusterExtension to install the RHDH operator. This uses broader installation authority than the…",
+   "published": "2026-12-14",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151681"
+  },
+  {
    "id": "CVE-2026-80468",
    "origin": "NVD",
    "product": "",
@@ -633,20 +646,6 @@
    "epss": 0.004
   },
   {
-   "id": "CVE-2026-150428",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early…",
-   "published": "2026-12-12",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
-   "epss": 0.033
-  },
-  {
    "id": "GHSA-v5f6-vr9p-5pr6",
    "origin": "GHSA",
    "product": "npm @convex-dev/auth",
@@ -704,18 +703,19 @@
    "epss": 0.009
   },
   {
-   "id": "GHSA-g8h8-gjm6-rcx9",
+   "id": "CVE-2026-150447",
    "origin": "GHSA",
-   "product": "nuget Microsoft.NETCore.App.Runtime.win-arm64",
-   "name": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
-   "desc": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
-   "published": "2026-12-12",
-   "cvss": 8.1,
+   "product": "npm parse-nested-form-data",
+   "name": "parse-nested-form-data vulnerable to denial of service via large array indices",
+   "desc": "parse-nested-form-data vulnerable to denial of service via large array indices",
+   "published": "2026-12-14",
+   "cvss": 7.5,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9",
-   "ghsaId": "GHSA-g8h8-gjm6-rcx9"
+   "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
+   "ghsaId": "GHSA-27g4-8gfp-mm2j",
+   "epss": 0.01
   },
   {
    "id": "GHSA-579h-4cfp-fh53",
