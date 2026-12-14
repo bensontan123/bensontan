@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:01:00.051Z",
+ "updated": "2026-12-14T17:00:53.911Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,59 +278,58 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-qw8j-4xj7-6f28 — convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
-     "desc": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+     "sev": "CRITICAL",
+     "title": "GHSA-v5f6-vr9p-5pr6 — Convex Auth v1: Account takeover with phone sign-in",
+     "desc": "Convex Auth v1: Account takeover with phone sign-in",
      "tags": [
-      "npm convex",
-      "published 2026-12-12"
+      "npm @convex-dev/auth",
+      "published 2026-12-14"
      ],
-     "link": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28"
+     "link": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "GHSA-8294-qrgq-r2pw — Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+     "desc": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+     "tags": [
+      "npm @convex-dev/auth",
+      "published 2026-12-14"
+     ],
+     "link": "https://github.com/advisories/GHSA-8294-qrgq-r2pw"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "GHSA-p8mc-r577-q897 — convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-     "desc": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+     "title": "GHSA-x7w9-v9f4-288p — Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+     "desc": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
      "tags": [
       "npm convex",
-      "published 2026-12-12"
+      "published 2026-12-14"
      ],
-     "link": "https://github.com/advisories/GHSA-p8mc-r577-q897"
+     "link": "https://github.com/advisories/GHSA-x7w9-v9f4-288p"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "GHSA-gmj2-gq3j-vqmj — Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
-     "desc": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
+     "title": "GHSA-9mw5-7p28-rvv4 — Convex CLI improperly validates local deployment backend versions",
+     "desc": "Convex CLI improperly validates local deployment backend versions",
      "tags": [
-      "swift github.com/sparkle-project/Sparkle",
-      "published 2026-12-12"
+      "npm convex",
+      "published 2026-12-14"
      ],
-     "link": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj"
+     "link": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-130175 — Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
-     "desc": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
+     "title": "GHSA-579h-4cfp-fh53 — convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+     "desc": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
      "tags": [
-      "composer snipe/snipe-it",
-      "published 2026-12-12",
-      "EPSS 0.9%"
+      "npm @convex-dev/auth",
+      "published 2026-12-14"
      ],
-     "link": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-wpxp-gqx6-4p5w — convex-helpers: Default-deny RLS bypass via ID-only database calls",
-     "desc": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
-     "tags": [
-      "npm convex-helpers",
-      "published 2026-12-12"
-     ],
-     "link": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w"
+     "link": "https://github.com/advisories/GHSA-579h-4cfp-fh53"
     }
    ]
   },

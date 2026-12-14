@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:01:00.051Z",
+ "updated": "2026-12-14T17:00:53.911Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -647,6 +647,34 @@
    "epss": 0.033
   },
   {
+   "id": "GHSA-v5f6-vr9p-5pr6",
+   "origin": "GHSA",
+   "product": "npm @convex-dev/auth",
+   "name": "Convex Auth v1: Account takeover with phone sign-in",
+   "desc": "Convex Auth v1: Account takeover with phone sign-in",
+   "published": "2026-12-14",
+   "cvss": null,
+   "severity": "CRITICAL",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+   "ghsaId": "GHSA-v5f6-vr9p-5pr6"
+  },
+  {
+   "id": "GHSA-8294-qrgq-r2pw",
+   "origin": "GHSA",
+   "product": "npm @convex-dev/auth",
+   "name": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+   "desc": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+   "published": "2026-12-14",
+   "cvss": null,
+   "severity": "CRITICAL",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+   "ghsaId": "GHSA-8294-qrgq-r2pw"
+  },
+  {
    "id": "GHSA-hmvv-g278-4x95",
    "origin": "GHSA",
    "product": "npm @convex-dev/auth",
@@ -690,19 +718,32 @@
    "ghsaId": "GHSA-g8h8-gjm6-rcx9"
   },
   {
-   "id": "CVE-2026-139922",
+   "id": "GHSA-579h-4cfp-fh53",
    "origin": "GHSA",
-   "product": "nuget microsoft.native.quic.msquic.schannel",
-   "name": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
-   "desc": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
-   "published": "2026-12-12",
-   "cvss": 8.1,
+   "product": "npm @convex-dev/auth",
+   "name": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+   "desc": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+   "published": "2026-12-14",
+   "cvss": 7.5,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-cq3q-3qc2-2cpx",
-   "ghsaId": "GHSA-cq3q-3qc2-2cpx",
-   "epss": 0.014
+   "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
+   "ghsaId": "GHSA-579h-4cfp-fh53"
+  },
+  {
+   "id": "GHSA-x7w9-v9f4-288p",
+   "origin": "GHSA",
+   "product": "npm convex",
+   "name": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+   "desc": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+   "published": "2026-12-14",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+   "ghsaId": "GHSA-x7w9-v9f4-288p"
   },
   {
    "id": "GHSA-qw8j-4xj7-6f28",
@@ -717,48 +758,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
    "ghsaId": "GHSA-qw8j-4xj7-6f28"
-  },
-  {
-   "id": "GHSA-p8mc-r577-q897",
-   "origin": "GHSA",
-   "product": "npm convex",
-   "name": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-   "desc": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-   "published": "2026-12-12",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
-   "ghsaId": "GHSA-p8mc-r577-q897"
-  },
-  {
-   "id": "GHSA-j4r8-p2w5-vqg7",
-   "origin": "GHSA",
-   "product": "npm @wbce-d9/api",
-   "name": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-   "desc": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-   "published": "2026-12-11",
-   "cvss": 6.5,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
-   "ghsaId": "GHSA-j4r8-p2w5-vqg7"
-  },
-  {
-   "id": "GHSA-xgcf-vwwf-555c",
-   "origin": "GHSA",
-   "product": "npm @wbce-d9/api",
-   "name": "d9: Directus GraphQL Field Duplication Denial of Service",
-   "desc": "d9: Directus GraphQL Field Duplication Denial of Service",
-   "published": "2026-12-11",
-   "cvss": 6.5,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
-   "ghsaId": "GHSA-xgcf-vwwf-555c"
   }
  ]
 }
