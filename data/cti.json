@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:00:47.268Z",
+ "updated": "2026-12-14T01:00:47.704Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -241,17 +241,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-133300 — advisory",
-     "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-     "tags": [
-      "published 2026-12-04",
-      "EPSS 4.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-80468 — advisory",
      "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
      "tags": [
@@ -270,6 +259,17 @@
       "EPSS 1.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2025-8387 — advisory",
+     "desc": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's…",
+     "tags": [
+      "published 2026-12-12",
+      "EPSS 1.0%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387"
     }
    ]
   },

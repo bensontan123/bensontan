@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:00:46.601Z",
+ "updated": "2026-12-14T01:00:47.704Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -451,20 +451,6 @@
    "epss": 0.008
   },
   {
-   "id": "CVE-2026-133300",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-   "published": "2026-12-04",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
-   "epss": 0.045
-  },
-  {
    "id": "CVE-2026-80468",
    "origin": "NVD",
    "product": "",
@@ -645,6 +631,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
    "epss": 0.004
+  },
+  {
+   "id": "CVE-2026-150428",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early…",
+   "published": "2026-12-12",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
+   "epss": 0.033
   },
   {
    "id": "GHSA-hmvv-g278-4x95",
