@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:00:50.007Z",
+ "updated": "2026-12-14T10:00:51.330Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -388,14 +388,14 @@
      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "The Record",
      "sev": "NEWS",
-     "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-     "desc": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and…",
+     "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+     "desc": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
      "tags": [
-      "2026-12-13"
+      "2026-12-14"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33618"
+     "link": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack"
     }
    ]
   }
