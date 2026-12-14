@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:00:50.180Z",
+ "updated": "2026-12-14T09:00:50.007Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -358,6 +358,36 @@
      "link": "https://isc.sans.edu/diary/rss/33620"
     },
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+     "desc": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex…",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+     "desc": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are…",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+     "desc": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
@@ -366,36 +396,6 @@
       "2026-12-13"
      ],
      "link": "https://isc.sans.edu/diary/rss/33618"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-     "desc": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been…",
-     "tags": [
-      "2026-12-13"
-     ],
-     "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-     "desc": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.",
-     "tags": [
-      "2026-12-13"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-     "desc": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older…",
-     "tags": [
-      "2026-12-12"
-     ],
-     "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
     }
    ]
   }
