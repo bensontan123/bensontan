@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:00:48.558Z",
+ "updated": "2026-12-15T22:00:48.901Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,29 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-137201 — node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+     "desc": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+     "tags": [
+      "npm semver",
+      "published 2026-12-15"
+     ],
+     "link": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-69154 — Coder VS Code extension allowed workspace settings to trigger command execution",
+     "desc": "Coder VS Code extension allowed workspace settings to trigger command execution",
+     "tags": [
+      "npm coder.coder-remote",
+      "published 2026-12-15",
+      "EPSS 0.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg"
+    },
+    {
+     "cat": "GHSA",
      "sev": "HIGH",
      "title": "CVE-2026-56810 — Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
      "desc": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
@@ -308,29 +331,6 @@
       "published 2026-12-15"
      ],
      "link": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-m4jg-6w3q-gm86 — Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
-     "desc": "Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
-     "tags": [
-      "npm network-ai",
-      "published 2026-12-15"
-     ],
-     "link": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-58226 — hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
-     "desc": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
-     "tags": [
-      "erlang hpax",
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-jj2p-32j7-whj2"
     }
    ]
   },

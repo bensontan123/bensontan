@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:00:47.568Z",
+ "updated": "2026-12-15T22:00:48.901Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -688,6 +688,21 @@
    "ghsaId": "GHSA-3jf7-33vc-hgf4"
   },
   {
+   "id": "CVE-2026-69154",
+   "origin": "GHSA",
+   "product": "npm coder.coder-remote",
+   "name": "Coder VS Code extension allowed workspace settings to trigger command execution",
+   "desc": "Coder VS Code extension allowed workspace settings to trigger command execution",
+   "published": "2026-12-15",
+   "cvss": 7.8,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
+   "ghsaId": "GHSA-9q2g-22gh-hmgg",
+   "epss": 0.002
+  },
+  {
    "id": "CVE-2026-150447",
    "origin": "GHSA",
    "product": "npm parse-nested-form-data",
@@ -701,20 +716,6 @@
    "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
    "ghsaId": "GHSA-27g4-8gfp-mm2j",
    "epss": 0.01
-  },
-  {
-   "id": "GHSA-579h-4cfp-fh53",
-   "origin": "GHSA",
-   "product": "npm @convex-dev/auth",
-   "name": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
-   "desc": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
-   "published": "2026-12-14",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
-   "ghsaId": "GHSA-579h-4cfp-fh53"
   },
   {
    "id": "CVE-2026-56810",
