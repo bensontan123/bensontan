@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:00:53.027Z",
+ "updated": "2026-12-15T17:00:55.052Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -263,19 +263,63 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-150320 — advisory",
-     "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import images or backups containing block or character device nodes, then use file pull…",
+     "title": "CVE-2026-127227 — advisory",
+     "desc": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to…",
      "tags": [
-      "published 2026-12-11",
-      "EPSS 0.7%"
+      "published 2026-12-15"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150320"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127227"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-vp5h-xh25-44wf — MPP EVM payment proofs can be replayed across challenges",
+     "desc": "MPP EVM payment proofs can be replayed across challenges",
+     "tags": [
+      "erlang mpp",
+      "published 2026-12-15"
+     ],
+     "link": "https://github.com/advisories/GHSA-vp5h-xh25-44wf"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-3jf7-33vc-hgf4 — network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+     "desc": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+     "tags": [
+      "npm network-ai",
+      "published 2026-12-15"
+     ],
+     "link": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-m4jg-6w3q-gm86 — Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+     "desc": "Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+     "tags": [
+      "npm network-ai",
+      "published 2026-12-15"
+     ],
+     "link": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-58226 — hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
+     "desc": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
+     "tags": [
+      "erlang hpax",
+      "published 2026-12-15",
+      "EPSS 0.6%"
+     ],
+     "link": "https://github.com/advisories/GHSA-jj2p-32j7-whj2"
+    },
     {
      "cat": "GHSA",
      "sev": "HIGH",
@@ -287,51 +331,6 @@
       "EPSS 0.7%"
      ],
      "link": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-150447 — parse-nested-form-data vulnerable to denial of service via large array indices",
-     "desc": "parse-nested-form-data vulnerable to denial of service via large array indices",
-     "tags": [
-      "npm parse-nested-form-data",
-      "published 2026-12-14",
-      "EPSS 1.0%"
-     ],
-     "link": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "GHSA-v5f6-vr9p-5pr6 — Convex Auth v1: Account takeover with phone sign-in",
-     "desc": "Convex Auth v1: Account takeover with phone sign-in",
-     "tags": [
-      "npm @convex-dev/auth",
-      "published 2026-12-14"
-     ],
-     "link": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "GHSA-8294-qrgq-r2pw — Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-     "desc": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-     "tags": [
-      "npm @convex-dev/auth",
-      "published 2026-12-14"
-     ],
-     "link": "https://github.com/advisories/GHSA-8294-qrgq-r2pw"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-x7w9-v9f4-288p — Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-     "desc": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-     "tags": [
-      "npm convex",
-      "published 2026-12-14"
-     ],
-     "link": "https://github.com/advisories/GHSA-x7w9-v9f4-288p"
     }
    ]
   },
