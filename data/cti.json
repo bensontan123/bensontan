@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:00:52.631Z",
+ "updated": "2026-12-15T16:00:53.027Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,64 +339,64 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-     "desc": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
+     "title": "Siemens Polarion",
+     "desc": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and…",
      "tags": [
       "2026-12-15"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33626"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-     "desc": "",
+     "title": "Siemens COMOS",
+     "desc": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or…",
      "tags": [
       "2026-12-15"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33624"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-     "desc": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new…",
+     "title": "Siemens WIBU CodeMeter Runtime",
+     "desc": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released…",
      "tags": [
       "2026-12-15"
      ],
-     "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-     "desc": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what…",
+     "title": "Schneider Electric PowerLogic Engineering Suite",
+     "desc": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control…",
      "tags": [
       "2026-12-15"
      ],
-     "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-     "desc": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which…",
+     "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+     "desc": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory…",
      "tags": [
       "2026-12-15"
      ],
-     "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "CISA",
      "sev": "NEWS",
-     "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-     "desc": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new…",
+     "title": "Siemens SIMATIC S7 PLCs Web Server",
+     "desc": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes…",
      "tags": [
       "2026-12-15"
      ],
-     "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
     }
    ]
   }
