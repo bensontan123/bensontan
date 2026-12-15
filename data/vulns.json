@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:00:49.291Z",
+ "updated": "2026-12-15T00:01:00.399Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -492,20 +492,6 @@
    "epss": 0.007
   },
   {
-   "id": "CVE-2026-149437",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers can deliver a crafted .sy.zip import whose field identifier executes script when the calendar view…",
-   "published": "2026-12-10",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / Passive",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437",
-   "epss": 0.004
-  },
-  {
    "id": "CVE-2026-150320",
    "origin": "NVD",
    "product": "",
@@ -643,6 +629,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
    "epss": 0.022
+  },
+  {
+   "id": "CVE-2026-149309",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be…",
+   "published": "2026-12-10",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
+   "epss": 0.026
   },
   {
    "id": "GHSA-v5f6-vr9p-5pr6",
