@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:01:00.399Z",
+ "updated": "2026-12-15T07:00:51.501Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -492,6 +492,19 @@
    "epss": 0.007
   },
   {
+   "id": "CVE-2026-83529",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a user's identity prior to updating their details like change arbitrary users' email addresses and…",
+   "published": "2026-12-15",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83529"
+  },
+  {
    "id": "CVE-2026-150320",
    "origin": "NVD",
    "product": "",
@@ -629,20 +642,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
    "epss": 0.022
-  },
-  {
-   "id": "CVE-2026-149309",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be…",
-   "published": "2026-12-10",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
-   "epss": 0.026
   },
   {
    "id": "GHSA-v5f6-vr9p-5pr6",

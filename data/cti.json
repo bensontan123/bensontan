@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:00:54.925Z",
+ "updated": "2026-12-15T07:00:51.501Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -381,7 +381,7 @@
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-     "desc": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users'…",
+     "desc": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users'…",
      "tags": [
       "2026-12-14"
      ],

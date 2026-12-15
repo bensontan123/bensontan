@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:00:52.530Z",
+ "updated": "2026-12-15T07:00:51.501Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -12,6 +12,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/xen-multiple-vulnerabilities_20261215"
+  },
+  {
+   "date": "2026-12-14",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Critical Vulnerabilities in Ivanti IT Service Management and Ivanti Virtual Traffic Manager",
+   "desc": "Attackers can exploit critical vulnerabilities in Ivanti IT Service Management and Ivanti Virtual Traffic Manager to achieve remote code execution and gain full administrative access. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-181"
   },
   {
    "date": "2026-12-14",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-174"
-  },
-  {
-   "date": "2026-12-02",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Critical Vulnerability in Linux Kernel NFS Server",
-   "desc": "Attackers can exploit a critical vulnerability in the Linux kernel NFS server to gain root privileges without authentication. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-173"
   }
  ]
 }
