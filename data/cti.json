@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:00:47.321Z",
+ "updated": "2026-12-15T09:00:50.268Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -338,14 +338,24 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
+     "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-     "desc": "",
+     "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+     "desc": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.",
      "tags": [
       "2026-12-15"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33624"
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+     "desc": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.",
+     "tags": [
+      "2026-12-15"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
     },
     {
      "cat": "BleepingComputer",
@@ -368,26 +378,6 @@
      "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises"
     },
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
-     "desc": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
-     "tags": [
-      "2026-12-14"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33622"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-     "desc": "",
-     "tags": [
-      "2026-12-14"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33620"
-    },
-    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
@@ -396,6 +386,16 @@
       "2026-12-14"
      ],
      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+     "desc": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in…",
+     "tags": [
+      "2026-12-14"
+     ],
+     "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
     }
    ]
   }
