@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:00:51.501Z",
+ "updated": "2026-12-15T08:00:47.321Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -348,6 +348,16 @@
      "link": "https://isc.sans.edu/diary/rss/33624"
     },
     {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Barnes & Noble discloses data breach exposing customer info",
+     "desc": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.",
+     "tags": [
+      "2026-12-15"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
@@ -386,16 +396,6 @@
       "2026-12-14"
      ],
      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-     "desc": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in…",
-     "tags": [
-      "2026-12-14"
-     ],
-     "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:00:51.501Z",
+ "updated": "2026-12-15T08:00:47.321Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -12,6 +12,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/xen-multiple-vulnerabilities_20261215"
+  },
+  {
+   "date": "2026-12-14",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Active Exploitation of Vulnerability in F5 BIG-IP Access Policy Manager",
+   "desc": "Attackers are exploiting a critical vulnerability in F5 BIG-IP Access Policy Manager to execute arbitrary code remotely. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-182"
   },
   {
    "date": "2026-12-14",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175"
-  },
-  {
-   "date": "2026-12-03",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Critical Vulnerability in Juniper Session Smart Conductor",
-   "desc": "Attackers are exploiting a critical vulnerability in Juniper Session Smart Conductor to execute arbitrary commands with root privileges. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-174"
   }
  ]
 }
