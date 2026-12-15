@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:00:47.321Z",
+ "updated": "2026-12-15T12:47:05.596Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -465,19 +465,6 @@
    "epss": 0.008
   },
   {
-   "id": "CVE-2026-151681",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Source review identified potential unauthorized operator installation in Automation Portal Operator. A tenant-created portal resource can cause a Subscription in openshift-operators or a cluster-scoped ClusterExtension to install the RHDH operator. This uses broader installation authority than the…",
-   "published": "2026-12-14",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151681"
-  },
-  {
    "id": "CVE-2026-80468",
    "origin": "NVD",
    "product": "",
@@ -490,32 +477,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-83529",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a user's identity prior to updating their details like change arbitrary users' email addresses and…",
-   "published": "2026-12-15",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83529"
-  },
-  {
-   "id": "CVE-2026-120523",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the…",
-   "published": "2026-12-15",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523"
   },
   {
    "id": "CVE-2026-150320",
@@ -641,6 +602,48 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
    "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-147792",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the…",
+   "published": "2026-12-09",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
+   "epss": 0.022
+  },
+  {
+   "id": "CVE-2026-149309",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be…",
+   "published": "2026-12-10",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
+   "epss": 0.026
+  },
+  {
+   "id": "CVE-2026-149991",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped IPv6 addresses that…",
+   "published": "2026-12-11",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991",
+   "epss": 0.012
   },
   {
    "id": "GHSA-v5f6-vr9p-5pr6",

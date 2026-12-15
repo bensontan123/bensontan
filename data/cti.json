@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:00:50.225Z",
+ "updated": "2026-12-15T12:47:05.596Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -252,16 +252,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-151681 — advisory",
-     "desc": "Source review identified potential unauthorized operator installation in Automation Portal Operator. A tenant-created portal resource can cause a Subscription in openshift-operators or a cluster-scoped ClusterExtension to install the RHDH operator. This uses broader installation authority than the…",
-     "tags": [
-      "published 2026-12-14"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151681"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-80468 — advisory",
      "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
      "tags": [
@@ -269,6 +259,17 @@
       "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-150320 — advisory",
+     "desc": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import images or backups containing block or character device nodes, then use file pull…",
+     "tags": [
+      "published 2026-12-11",
+      "EPSS 0.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150320"
     }
    ]
   },
@@ -350,6 +351,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+     "desc": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new…",
+     "tags": [
+      "2026-12-15"
+     ],
+     "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
      "desc": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score…",
      "tags": [
@@ -386,16 +397,6 @@
       "2026-12-15"
      ],
      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-     "desc": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.",
-     "tags": [
-      "2026-12-15"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
     }
    ]
   }
