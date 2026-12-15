@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:00:49.080Z",
+ "updated": "2026-12-15T11:00:55.214Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -338,6 +338,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+     "desc": "",
+     "tags": [
+      "2026-12-15"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33624"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
@@ -386,16 +396,6 @@
       "2026-12-15"
      ],
      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Barnes & Noble discloses data breach exposing customer info",
-     "desc": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.",
-     "tags": [
-      "2026-12-15"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
     }
    ]
   }
