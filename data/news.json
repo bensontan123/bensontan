@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-14T21:00:59.931Z",
+ "updated": "2026-12-15T05:00:52.530Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-15",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Xen Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities have been identified in Xen. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition. Impact Denial of Service System / Technologies affected CVE-2026-142568: Xen…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/xen-multiple-vulnerabilities_20261215"
+  },
   {
    "date": "2026-12-14",
    "region": "HK",
@@ -133,17 +144,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/gitlab-multiple-vulnerabilities_20261210"
-  },
-  {
-   "date": "2026-12-10",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "MongoDB Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in MongoDB. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/mongodb-multiple-vulnerabilities_20261210"
   },
   {
    "date": "2026-12-09",
