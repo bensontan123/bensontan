@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:00:48.901Z",
+ "updated": "2026-12-15T23:00:52.728Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -219,6 +219,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-152979 — advisory",
+     "desc": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call…",
+     "tags": [
+      "published 2026-12-15"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152979"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-146677 — advisory",
      "desc": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
      "tags": [
@@ -258,23 +268,23 @@
       "published 2026-12-15"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152697"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-80468 — advisory",
-     "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
-     "tags": [
-      "published 2026-12-10",
-      "EPSS 0.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-6jjj-57g2-ph6c — go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
+     "desc": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
+     "tags": [
+      "go go.qbee.io/transport",
+      "published 2026-12-15"
+     ],
+     "link": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c"
+    },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
@@ -320,17 +330,6 @@
       "published 2026-12-15"
      ],
      "link": "https://github.com/advisories/GHSA-vp5h-xh25-44wf"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-3jf7-33vc-hgf4 — network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-     "desc": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-     "tags": [
-      "npm network-ai",
-      "published 2026-12-15"
-     ],
-     "link": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
     }
    ]
   },
