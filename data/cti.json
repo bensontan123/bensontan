@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:00:50.798Z",
+ "updated": "2026-12-15T15:00:52.631Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Vite Vite",
       "KEV added 2026-12-11",
       "remediate by 2026-12-14",
-      "EPSS 4.3%"
+      "EPSS 4.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
     },
@@ -27,7 +27,7 @@
       "JetBrains TeamCity",
       "KEV added 2026-12-10",
       "remediate by 2026-12-13",
-      "EPSS 10.8%"
+      "EPSS 68.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
     },
@@ -66,7 +66,7 @@
       "Microsoft Windows",
       "KEV added 2026-12-10",
       "remediate by 2026-12-13",
-      "EPSS 55.5%"
+      "EPSS 87.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
     }
@@ -168,9 +168,22 @@
       "Microsoft Windows",
       "KEV added 2026-12-10",
       "remediate by 2026-12-13",
-      "EPSS 55.5%"
+      "EPSS 87.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+     "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept…",
+     "tags": [
+      "JetBrains TeamCity",
+      "KEV added 2026-12-10",
+      "remediate by 2026-12-13",
+      "EPSS 68.5%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
     },
     {
      "cat": "EPSS",
@@ -197,19 +210,6 @@
       "EPSS 53.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "HIGH",
-     "title": "CVE-2026-120705 — OSGeo GeoServer XML Injection Vulnerability",
-     "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored…",
-     "tags": [
-      "OSGeo GeoServer",
-      "KEV added 2026-11-27",
-      "remediate by 2026-11-30",
-      "EPSS 40.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
     }
    ]
   },
@@ -361,6 +361,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+     "desc": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new…",
+     "tags": [
+      "2026-12-15"
+     ],
+     "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
      "desc": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what…",
      "tags": [
@@ -387,16 +397,6 @@
       "2026-12-15"
      ],
      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-     "desc": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score…",
-     "tags": [
-      "2026-12-15"
-     ],
-     "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
     }
    ]
   }
