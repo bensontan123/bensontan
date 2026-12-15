@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:00:55.052Z",
+ "updated": "2026-12-15T18:00:51.640Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -7,7 +7,7 @@
   "GHSA"
  ],
  "catalogVersion": "2026.12.15",
- "catalogCount": 1826,
+ "catalogCount": 1828,
  "counts": {
   "kev": 24,
   "nvd": 16,
@@ -98,23 +98,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
    "epss": 0.018
-  },
-  {
-   "id": "CVE-2026-133469",
-   "origin": "KEV",
-   "product": "Vates Xen Orchestra",
-   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-   "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
-   "kevAdded": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "published": "2026-11-23",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
-   "epss": 0.333
   },
   {
    "id": "CVE-2026-145717",
@@ -355,23 +338,6 @@
    "epss": 0.048
   },
   {
-   "id": "CVE-2025-41450",
-   "origin": "KEV",
-   "product": "Danfoss AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-   "desc": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
-   "kevAdded": "2026-11-25",
-   "due": "2026-12-09",
-   "ransomware": false,
-   "published": "2025-05-08",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
-   "epss": 0.051
-  },
-  {
    "id": "CVE-2026-131530",
    "origin": "KEV",
    "product": "Cisco Secure Email Gateway",
@@ -421,6 +387,40 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
    "epss": 0.027
+  },
+  {
+   "id": "CVE-2026-142119",
+   "origin": "KEV",
+   "product": "ONLYOFFICE Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the…",
+   "kevAdded": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false,
+   "published": "",
+   "cvss": null,
+   "severity": "PENDING",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+   "epss": 0.059
+  },
+  {
+   "id": "CVE-2026-123903",
+   "origin": "KEV",
+   "product": "Broadcom VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially…",
+   "kevAdded": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false,
+   "published": "",
+   "cvss": null,
+   "severity": "PENDING",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+   "epss": 0.207
   },
   {
    "id": "CVE-2026-146677",

@@ -1,10 +1,36 @@
 {
- "updated": "2026-12-15T17:00:55.052Z",
+ "updated": "2026-12-15T18:00:51.640Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
    "label": "Newly exploited — latest CISA KEV additions",
    "items": [
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-142119 — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+     "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the…",
+     "tags": [
+      "ONLYOFFICE Workspace",
+      "KEV added 2026-12-15",
+      "remediate by 2026-12-18",
+      "EPSS 5.9%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+    },
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-123903 — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+     "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially…",
+     "tags": [
+      "Broadcom VMware vCenter Server",
+      "KEV added 2026-12-15",
+      "remediate by 2026-12-18",
+      "EPSS 20.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+    },
     {
      "cat": "KEV",
      "sev": "CRITICAL",
@@ -43,32 +69,6 @@
       "EPSS 4.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
-    },
-    {
-     "cat": "KEV",
-     "sev": "HIGH",
-     "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-     "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-     "tags": [
-      "Palo Alto Networks PAN-OS",
-      "KEV added 2026-12-10",
-      "remediate by 2026-12-24",
-      "EPSS 1.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
-    },
-    {
-     "cat": "KEV",
-     "sev": "HIGH",
-     "title": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-     "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and…",
-     "tags": [
-      "Microsoft Windows",
-      "KEV added 2026-12-10",
-      "remediate by 2026-12-13",
-      "EPSS 87.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
     }
    ]
   },
