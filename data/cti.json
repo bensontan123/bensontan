@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:00:51.640Z",
+ "updated": "2026-12-15T20:00:48.558Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-142119 — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
      "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the…",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-123903 — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
      "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially…",
      "tags": [
@@ -252,6 +252,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-152697 — advisory",
+     "desc": "A privilege escalation flaw was found in the Compliance Operator. A user with permission to create or modify certain Compliance Operator custom resources in a namespace watched by the operator can cause it to perform cluster-level actions using its privileged service account. For example, a crafted…",
+     "tags": [
+      "published 2026-12-15"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152697"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-80468 — advisory",
      "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
      "tags": [
@@ -259,22 +269,24 @@
       "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127227 — advisory",
-     "desc": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to…",
-     "tags": [
-      "published 2026-12-15"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127227"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-56810 — Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+     "desc": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+     "tags": [
+      "erlang mint",
+      "published 2026-12-15",
+      "EPSS 0.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-c59h-fq4p-r36r"
+    },
     {
      "cat": "GHSA",
      "sev": "HIGH",
@@ -319,18 +331,6 @@
       "EPSS 0.6%"
      ],
      "link": "https://github.com/advisories/GHSA-jj2p-32j7-whj2"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-150442 — tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-     "desc": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-     "tags": [
-      "npm tedious",
-      "published 2026-12-14",
-      "EPSS 0.7%"
-     ],
-     "link": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"
     }
    ]
   },
@@ -390,12 +390,12 @@
     {
      "cat": "CISA",
      "sev": "NEWS",
-     "title": "Siemens SIMATIC S7 PLCs Web Server",
-     "desc": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes…",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119…",
      "tags": [
       "2026-12-15"
      ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     }
    ]
   }

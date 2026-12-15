@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:00:50.225Z",
+ "updated": "2026-12-15T20:00:48.558Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -23,6 +23,17 @@
     "BleepingComputer"
    ],
    "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+  },
+  {
+   "date": "2026-12-15",
+   "region": "CN",
+   "cat": "News",
+   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+   "desc": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services"
   },
   {
    "date": "2026-12-14",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-177"
-  },
-  {
-   "date": "2026-12-06",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Critical Vulnerability in Apache Submarine",
-   "desc": "Attackers can exploit a critical vulnerability in Apache Submarine to bypass authentication controls and perform unauthorised operations. Users and administrators are advised to migrate to alternatives that are supported at the earliest…",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176"
   }
  ]
 }

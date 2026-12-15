@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:00:51.249Z",
+ "updated": "2026-12-15T20:00:48.558Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -14,6 +14,40 @@
   "ghsa": 8
  },
  "items": [
+  {
+   "id": "CVE-2026-142119",
+   "origin": "KEV",
+   "product": "ONLYOFFICE Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the…",
+   "kevAdded": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false,
+   "published": "2026-12-07",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+   "epss": 0.059
+  },
+  {
+   "id": "CVE-2026-123903",
+   "origin": "KEV",
+   "product": "Broadcom VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially…",
+   "kevAdded": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false,
+   "published": "2026-11-26",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+   "epss": 0.207
+  },
   {
    "id": "CVE-2026-147577",
    "origin": "KEV",
@@ -389,40 +423,6 @@
    "epss": 0.027
   },
   {
-   "id": "CVE-2026-142119",
-   "origin": "KEV",
-   "product": "ONLYOFFICE Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the…",
-   "kevAdded": "2026-12-15",
-   "due": "2026-12-18",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-   "epss": 0.059
-  },
-  {
-   "id": "CVE-2026-123903",
-   "origin": "KEV",
-   "product": "Broadcom VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially…",
-   "kevAdded": "2026-12-15",
-   "due": "2026-12-18",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-   "epss": 0.207
-  },
-  {
    "id": "CVE-2026-146677",
    "origin": "NVD",
    "product": "",
@@ -465,6 +465,19 @@
    "epss": 0.008
   },
   {
+   "id": "CVE-2026-152697",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A privilege escalation flaw was found in the Compliance Operator. A user with permission to create or modify certain Compliance Operator custom resources in a namespace watched by the operator can cause it to perform cluster-level actions using its privileged service account. For example, a crafted…",
+   "published": "2026-12-15",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152697"
+  },
+  {
    "id": "CVE-2026-80468",
    "origin": "NVD",
    "product": "",
@@ -477,19 +490,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-127227",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to…",
-   "published": "2026-12-15",
-   "cvss": 9.6,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127227"
   },
   {
    "id": "CVE-2026-150320",
@@ -717,6 +717,21 @@
    "ghsaId": "GHSA-579h-4cfp-fh53"
   },
   {
+   "id": "CVE-2026-56810",
+   "origin": "GHSA",
+   "product": "erlang mint",
+   "name": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+   "desc": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+   "published": "2026-12-15",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
+   "ghsaId": "GHSA-c59h-fq4p-r36r",
+   "epss": 0.004
+  },
+  {
    "id": "GHSA-vp5h-xh25-44wf",
    "origin": "GHSA",
    "product": "erlang mpp",
@@ -744,21 +759,6 @@
    "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2",
    "ghsaId": "GHSA-jj2p-32j7-whj2",
    "epss": 0.006
-  },
-  {
-   "id": "CVE-2026-150442",
-   "origin": "GHSA",
-   "product": "npm tedious",
-   "name": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-   "desc": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-   "published": "2026-12-14",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
-   "ghsaId": "GHSA-2mw9-3rwf-qwcg",
-   "epss": 0.007
   }
  ]
 }
