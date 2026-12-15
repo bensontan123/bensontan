@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:00:55.214Z",
+ "updated": "2026-12-15T12:00:50.225Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -370,6 +370,16 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Woolworths reports $180 million sales loss after cyberattacks",
+     "desc": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week.",
+     "tags": [
+      "2026-12-15"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
      "desc": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates.",
      "tags": [
@@ -386,16 +396,6 @@
       "2026-12-15"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-     "desc": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.",
-     "tags": [
-      "2026-12-15"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
     }
    ]
   }

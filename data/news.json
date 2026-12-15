@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:00:47.321Z",
+ "updated": "2026-12-15T12:00:50.225Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -12,6 +12,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/xen-multiple-vulnerabilities_20261215"
+  },
+  {
+   "date": "2026-12-15",
+   "region": "AU",
+   "cat": "News",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "desc": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week.",
+   "tags": [
+    "BleepingComputer"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
   },
   {
    "date": "2026-12-14",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176"
-  },
-  {
-   "date": "2026-12-03",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Critical Vulnerabilities in SolarWinds Serv-U",
-   "desc": "Attackers can exploit critical vulnerabilities in SolarWinds Serv-U to escalate privileges, gain root access on Linux systems and access or modify protected files. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175"
   }
  ]
 }
