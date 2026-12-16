@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:01:01.279Z",
+ "updated": "2026-12-16T18:00:54.419Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -219,6 +219,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-131524 — advisory",
+     "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper…",
+     "tags": [
+      "published 2026-12-16"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-146677 — advisory",
      "desc": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
      "tags": [
@@ -259,23 +269,24 @@
       "EPSS 0.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127470 — advisory",
-     "desc": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-140097 — Vite: Network-exposed development server permits remote code execution",
+     "desc": "Vite: Network-exposed development server permits remote code execution",
+     "tags": [
+      "npm vite",
+      "published 2026-12-16",
+      "EPSS 56.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
+    },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
@@ -322,17 +333,6 @@
       "EPSS 0.4%"
      ],
      "link": "https://github.com/advisories/GHSA-c59h-fq4p-r36r"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-vp5h-xh25-44wf — MPP EVM payment proofs can be replayed across challenges",
-     "desc": "MPP EVM payment proofs can be replayed across challenges",
-     "tags": [
-      "erlang mpp",
-      "published 2026-12-15"
-     ],
-     "link": "https://github.com/advisories/GHSA-vp5h-xh25-44wf"
     }
    ]
   },
@@ -372,32 +372,32 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+     "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost…",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+     "desc": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The…",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
      "desc": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an…",
      "tags": [
       "2026-12-16"
      ],
      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-     "desc": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Rebuild the planet",
-     "desc": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://thehackernews.com/2026/12/rebuild-planet.html"
     }
    ]
   }

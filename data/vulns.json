@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:01:01.279Z",
+ "updated": "2026-12-16T18:00:54.419Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -423,6 +423,19 @@
    "epss": 0.027
   },
   {
+   "id": "CVE-2026-131524",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper…",
+   "published": "2026-12-16",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+  },
+  {
    "id": "CVE-2026-146677",
    "origin": "NVD",
    "product": "",
@@ -533,20 +546,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-125284",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.23 via the upload function. This is due to missing executable-extension validation in the upload function, which bypasses WordPress file upload APIs…",
-   "published": "2026-12-16",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125284",
-   "epss": 0.015
   },
   {
    "id": "CVE-2026-133427",
@@ -661,20 +660,6 @@
    "ghsaId": "GHSA-v5f6-vr9p-5pr6"
   },
   {
-   "id": "GHSA-8294-qrgq-r2pw",
-   "origin": "GHSA",
-   "product": "npm @convex-dev/auth",
-   "name": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-   "desc": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-   "published": "2026-12-14",
-   "cvss": null,
-   "severity": "CRITICAL",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
-   "ghsaId": "GHSA-8294-qrgq-r2pw"
-  },
-  {
    "id": "GHSA-3jf7-33vc-hgf4",
    "origin": "GHSA",
    "product": "npm network-ai",
@@ -761,6 +746,21 @@
    "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2",
    "ghsaId": "GHSA-jj2p-32j7-whj2",
    "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-150442",
+   "origin": "GHSA",
+   "product": "npm tedious",
+   "name": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+   "desc": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+   "published": "2026-12-14",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
+   "ghsaId": "GHSA-2mw9-3rwf-qwcg",
+   "epss": 0.01
   }
  ]
 }
