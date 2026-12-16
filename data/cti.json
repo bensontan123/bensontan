@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:00:50.522Z",
+ "updated": "2026-12-16T13:00:52.751Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -358,6 +358,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Rebuild the planet",
+     "desc": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked…",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://thehackernews.com/2026/12/rebuild-planet.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
      "desc": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as…",
      "tags": [
@@ -384,16 +394,6 @@
       "2026-12-16"
      ],
      "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-     "desc": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
     }
    ]
   }
