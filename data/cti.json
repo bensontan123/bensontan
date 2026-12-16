@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:00:52.728Z",
+ "updated": "2026-12-16T01:00:50.258Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -337,6 +337,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+     "desc": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33628"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "Siemens Polarion",
@@ -385,16 +395,6 @@
       "2026-12-15"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119…",
-     "tags": [
-      "2026-12-15"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     }
    ]
   }
