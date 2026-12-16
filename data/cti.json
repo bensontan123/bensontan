@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:00:54.419Z",
+ "updated": "2026-12-16T18:59:27.607Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,68 +7,68 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-142119 — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-     "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the…",
+     "sev": "PENDING",
+     "title": "CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+     "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
      "tags": [
-      "ONLYOFFICE Workspace",
-      "KEV added 2026-12-15",
-      "remediate by 2026-12-18",
-      "EPSS 26.5%"
+      "Apple Multiple Products",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 1.2%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-123903 — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-     "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially…",
+     "sev": "PENDING",
+     "title": "CVE-2022-26771 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+     "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
      "tags": [
-      "Broadcom VMware vCenter Server",
-      "KEV added 2026-12-15",
-      "remediate by 2026-12-18",
-      "EPSS 85.2%"
+      "Apple Multiple Products",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 1.1%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-140097 — Vite Improper Encoding or Escaping of Output Vulnerability",
-     "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+     "sev": "PENDING",
+     "title": "CVE-2024-3157 — Google Chromium Out-of-Bounds Write Vulnerability",
+     "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize…",
      "tags": [
-      "Vite Vite",
-      "KEV added 2026-12-11",
-      "remediate by 2026-12-14",
-      "EPSS 56.4%"
+      "Google Chromium",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-30",
+      "EPSS 0.9%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-     "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept…",
+     "sev": "PENDING",
+     "title": "CVE-2026-120017 — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+     "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could…",
      "tags": [
-      "JetBrains TeamCity",
-      "KEV added 2026-12-10",
-      "remediate by 2026-12-13",
-      "EPSS 68.5%"
+      "SAP NetWeaver AS ABAP and ABAP Platform",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 0.4%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-     "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+     "sev": "PENDING",
+     "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
+     "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
      "tags": [
-      "Fortinet FortiAnalyzer and FortiManager",
-      "KEV added 2026-12-10",
-      "remediate by 2026-12-13",
-      "EPSS 4.0%"
+      "Vercel Next.js",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 99.2%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
     }
    ]
   },
@@ -147,30 +147,42 @@
    "items": [
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
-     "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+     "sev": "PENDING",
+     "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
+     "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
      "tags": [
-      "Microsoft .NET Framework",
-      "KEV added 2026-12-09",
-      "remediate by 2026-12-12",
-      "EPSS 100.0%",
-      "ransomware use"
+      "Vercel Next.js",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 99.2%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
     },
     {
      "cat": "EPSS",
-     "sev": "HIGH",
-     "title": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-     "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and…",
+     "sev": "PENDING",
+     "title": "CVE-2025-4123 — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+     "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer…",
      "tags": [
-      "Microsoft Windows",
-      "KEV added 2026-12-10",
-      "remediate by 2026-12-13",
-      "EPSS 95.8%"
+      "Grafana Grafana",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-30",
+      "EPSS 97.4%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "PENDING",
+     "title": "CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+     "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain…",
+     "tags": [
+      "Zyxel Multiple Firewalls",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 94.9%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
     },
     {
      "cat": "EPSS",
@@ -184,19 +196,6 @@
       "EPSS 85.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-     "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept…",
-     "tags": [
-      "JetBrains TeamCity",
-      "KEV added 2026-12-10",
-      "remediate by 2026-12-13",
-      "EPSS 68.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
     },
     {
      "cat": "EPSS",
@@ -277,6 +276,40 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-59719 — vllm: Oversized images can exhaust server memory and disrupt service",
+     "desc": "vllm: Oversized images can exhaust server memory and disrupt service",
+     "tags": [
+      "pip vllm",
+      "published 2026-12-16"
+     ],
+     "link": "https://github.com/advisories/GHSA-v267-gpq6-pvhv"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-59718 — vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+     "desc": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+     "tags": [
+      "pip vllm",
+      "published 2026-12-16"
+     ],
+     "link": "https://github.com/advisories/GHSA-984c-w4rc-mv87"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-69209 — http4s: Unbounded WebSocket message buffering enables denial of service",
+     "desc": "http4s: Unbounded WebSocket message buffering enables denial of service",
+     "tags": [
+      "maven org.http4s:http4s-ember-core_2.12",
+      "published 2026-12-16",
+      "EPSS 0.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5"
+    },
+    {
+     "cat": "GHSA",
      "sev": "CRITICAL",
      "title": "CVE-2026-140097 — Vite: Network-exposed development server permits remote code execution",
      "desc": "Vite: Network-exposed development server permits remote code execution",
@@ -297,42 +330,6 @@
       "published 2026-12-15"
      ],
      "link": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-137201 — node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-     "desc": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-     "tags": [
-      "npm semver",
-      "published 2026-12-15",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-69154 — Coder VS Code extension allowed workspace settings to trigger command execution",
-     "desc": "Coder VS Code extension allowed workspace settings to trigger command execution",
-     "tags": [
-      "npm coder.coder-remote",
-      "published 2026-12-15",
-      "EPSS 0.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-56810 — Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
-     "desc": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
-     "tags": [
-      "erlang mint",
-      "published 2026-12-15",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-c59h-fq4p-r36r"
     }
    ]
   },

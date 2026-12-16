@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:00:54.419Z",
+ "updated": "2026-12-16T18:59:27.607Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -34,17 +34,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/oracle-products-multiple-vulnerabilities_20261216"
-  },
-  {
-   "date": "2026-12-16",
-   "region": "JP",
-   "cat": "News",
-   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-   "desc": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/trend-micro-nemesiis-breach"
   },
   {
    "date": "2026-12-15",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: [Updated] Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
   }
  ]
 }
