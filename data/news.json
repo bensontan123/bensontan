@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:00:57.183Z",
+ "updated": "2026-12-16T12:00:50.522Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -223,17 +223,6 @@
    "link": "https://www.jpcert.or.jp/english/at/2026/at260037.html"
   },
   {
-   "date": "2026-12-09",
-   "region": "APAC",
-   "cat": "News",
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "desc": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR)…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
-  },
-  {
    "date": "2026-12-08",
    "region": "SG",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-177"
+  },
+  {
+   "date": "2026-12-06",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Critical Vulnerability in Apache Submarine",
+   "desc": "Attackers can exploit a critical vulnerability in Apache Submarine to bypass authentication controls and perform unauthorised operations. Users and administrators are advised to migrate to alternatives that are supported at the earliest…",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176"
   }
  ]
 }
