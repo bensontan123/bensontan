@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:00:48.162Z",
+ "updated": "2026-12-16T11:00:57.183Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -34,6 +34,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/oracle-products-multiple-vulnerabilities_20261216"
+  },
+  {
+   "date": "2026-12-16",
+   "region": "JP",
+   "cat": "News",
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "desc": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/trend-micro-nemesiis-breach"
   },
   {
    "date": "2026-12-15",
@@ -122,17 +133,6 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
-  },
-  {
-   "date": "2026-12-14",
-   "region": "NZ",
-   "cat": "News",
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "desc": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/ransomware-kazu-morocco-arrest"
   },
   {
    "date": "2026-12-13",

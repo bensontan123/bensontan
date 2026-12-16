@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:00:54.426Z",
+ "updated": "2026-12-16T11:00:57.183Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -388,12 +388,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-     "desc": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\"",
+     "title": "Microsoft fixes Windows Hello issues caused by December updates",
+     "desc": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates.",
      "tags": [
       "2026-12-16"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
     }
    ]
   }
