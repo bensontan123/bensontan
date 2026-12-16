@@ -1,65 +1,215 @@
 {
- "updated": "2026-12-16T08:00:47.547Z",
+ "updated": "2026-12-16T09:00:48.832Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
+  {
+   "label": "Newly exploited — latest CISA KEV additions",
+   "items": [
+    {
+     "cat": "KEV",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-142119 — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+     "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the…",
+     "tags": [
+      "ONLYOFFICE Workspace",
+      "KEV added 2026-12-15",
+      "remediate by 2026-12-18",
+      "EPSS 5.9%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+    },
+    {
+     "cat": "KEV",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-123903 — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+     "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially…",
+     "tags": [
+      "Broadcom VMware vCenter Server",
+      "KEV added 2026-12-15",
+      "remediate by 2026-12-18",
+      "EPSS 20.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+    },
+    {
+     "cat": "KEV",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-140097 — Vite Improper Encoding or Escaping of Output Vulnerability",
+     "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+     "tags": [
+      "Vite Vite",
+      "KEV added 2026-12-11",
+      "remediate by 2026-12-14",
+      "EPSS 4.8%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    },
+    {
+     "cat": "KEV",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+     "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept…",
+     "tags": [
+      "JetBrains TeamCity",
+      "KEV added 2026-12-10",
+      "remediate by 2026-12-13",
+      "EPSS 68.5%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+    },
+    {
+     "cat": "KEV",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+     "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+     "tags": [
+      "Fortinet FortiAnalyzer and FortiManager",
+      "KEV added 2026-12-10",
+      "remediate by 2026-12-13",
+      "EPSS 4.0%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+    }
+   ]
+  },
+  {
+   "label": "Ransomware-linked exploited vulnerabilities",
+   "items": [
+    {
+     "cat": "Ransomware",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
+     "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+     "tags": [
+      "Microsoft .NET Framework",
+      "KEV added 2026-12-09",
+      "remediate by 2026-12-12",
+      "ransomware use"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    },
+    {
+     "cat": "Ransomware",
+     "sev": "CRITICAL",
+     "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
+     "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
+     "tags": [
+      "Synology DiskStation Manager (DSM)",
+      "KEV added 2026-11-18",
+      "remediate by 2026-11-21",
+      "ransomware use"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441"
+    },
+    {
+     "cat": "Ransomware",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability",
+     "desc": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
+     "tags": [
+      "Broadcom VMware vCenter",
+      "KEV added 2026-08-18",
+      "remediate by 2026-08-21",
+      "ransomware use"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-59310"
+    },
+    {
+     "cat": "Ransomware",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-72898 — Metabase SQL Injection Vulnerability",
+     "desc": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored…",
+     "tags": [
+      "Metabase Metabase",
+      "KEV added 2026-08-11",
+      "remediate by 2026-08-14",
+      "ransomware use"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-72898"
+    },
+    {
+     "cat": "Ransomware",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-63077 — JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
+     "desc": "JetBrains TeamCity contains a deserialization of untrusted data vulnerability that could allow unauthenticated remote code execution via the agent polling protocol.",
+     "tags": [
+      "JetBrains TeamCity",
+      "KEV added 2026-08-05",
+      "remediate by 2026-08-08",
+      "ransomware use"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-63077"
+    }
+   ]
+  },
   {
    "label": "Most likely to be exploited (top EPSS)",
    "items": [
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
-     "title": "CVE-2026-147792 — advisory",
-     "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the…",
+     "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
+     "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
      "tags": [
-      "published 2026-12-09",
-      "EPSS 2.2%"
+      "Microsoft .NET Framework",
+      "KEV added 2026-12-09",
+      "remediate by 2026-12-12",
+      "EPSS 100.0%",
+      "ransomware use"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-145892 — advisory",
-     "desc": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been…",
-     "tags": [
-      "published 2026-12-07",
-      "EPSS 1.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
     },
     {
      "cat": "EPSS",
      "sev": "HIGH",
-     "title": "CVE-2026-150447 — parse-nested-form-data vulnerable to denial of service via large array indices",
-     "desc": "parse-nested-form-data vulnerable to denial of service via large array indices",
+     "title": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+     "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and…",
      "tags": [
-      "npm parse-nested-form-data",
-      "published 2026-12-14",
-      "EPSS 1.0%"
+      "Microsoft Windows",
+      "KEV added 2026-12-10",
+      "remediate by 2026-12-13",
+      "EPSS 87.9%"
      ],
-     "link": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
     },
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
-     "title": "CVE-2026-137830 — advisory",
-     "desc": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
+     "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+     "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept…",
      "tags": [
-      "published 2026-12-08",
-      "EPSS 0.9%"
+      "JetBrains TeamCity",
+      "KEV added 2026-12-10",
+      "remediate by 2026-12-13",
+      "EPSS 68.5%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
     },
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
-     "title": "CVE-2026-130877 — advisory",
-     "desc": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An…",
+     "title": "CVE-2026-136716 — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+     "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
      "tags": [
-      "published 2026-12-12",
-      "EPSS 0.8%"
+      "Drupal Core",
+      "KEV added 2026-11-27",
+      "remediate by 2026-11-30",
+      "EPSS 55.3%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+     "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and…",
+     "tags": [
+      "Rejetto HTTP File Server (HFS)",
+      "KEV added 2026-11-30",
+      "remediate by 2026-12-03",
+      "EPSS 53.2%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
     }
    ]
   },
@@ -208,6 +358,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+     "desc": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems…",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
      "desc": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update…",
      "tags": [
@@ -228,22 +388,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-     "desc": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.",
+     "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+     "desc": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
      "tags": [
       "2026-12-16"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
-    },
-    {
-     "cat": "Krebs on Security",
-     "sev": "NEWS",
-     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-     "desc": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+     "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
     }
    ]
   }
