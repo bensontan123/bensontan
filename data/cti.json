@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:00:50.258Z",
+ "updated": "2026-12-16T03:00:50.987Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -347,6 +347,16 @@
      "link": "https://isc.sans.edu/diary/rss/33628"
     },
     {
+     "cat": "Krebs on Security",
+     "sev": "NEWS",
+     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+     "desc": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "Siemens Polarion",
@@ -385,16 +395,6 @@
       "2026-12-15"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-     "desc": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory…",
-     "tags": [
-      "2026-12-15"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
     }
    ]
   }
