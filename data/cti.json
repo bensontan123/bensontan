@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:00:48.832Z",
+ "updated": "2026-12-16T10:00:54.426Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -388,12 +388,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-     "desc": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
+     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+     "desc": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\"",
      "tags": [
       "2026-12-16"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+     "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
     }
    ]
   }
