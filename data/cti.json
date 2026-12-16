@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:00:50.987Z",
+ "updated": "2026-12-16T05:00:49.202Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -240,17 +240,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-150496 — advisory",
-     "desc": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant…",
-     "tags": [
-      "published 2026-12-12",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-130877 — advisory",
      "desc": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An…",
      "tags": [
@@ -268,6 +257,16 @@
       "published 2026-12-15"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152697"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-127430 — advisory",
+     "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise…",
+     "tags": [
+      "published 2026-12-15"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
     }
    ]
   },
@@ -339,6 +338,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+     "desc": "",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33630"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
      "desc": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
      "tags": [
@@ -385,16 +394,6 @@
       "2026-12-15"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Schneider Electric PowerLogic Engineering Suite",
-     "desc": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control…",
-     "tags": [
-      "2026-12-15"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
     }
    ]
   }

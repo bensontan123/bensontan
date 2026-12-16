@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:00:52.728Z",
+ "updated": "2026-12-16T05:00:49.202Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -450,20 +450,6 @@
    "epss": 0.005
   },
   {
-   "id": "CVE-2026-150496",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant…",
-   "published": "2026-12-12",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496",
-   "epss": 0.009
-  },
-  {
    "id": "CVE-2026-130877",
    "origin": "NVD",
    "product": "",
@@ -633,6 +619,19 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127468"
+  },
+  {
+   "id": "CVE-2026-127507",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful…",
+   "published": "2026-12-15",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127507"
   },
   {
    "id": "GHSA-v5f6-vr9p-5pr6",
