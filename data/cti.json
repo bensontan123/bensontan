@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:00:48.653Z",
+ "updated": "2026-12-16T21:00:51.261Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -199,16 +199,16 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-140097 — Vite Improper Encoding or Escaping of Output Vulnerability",
-     "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+     "sev": "PENDING",
+     "title": "CVE-2026-145705 — Microsoft Windows Out-of-bounds Read Vulnerability",
+     "desc": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
      "tags": [
-      "Vite Vite",
-      "KEV added 2026-12-11",
-      "remediate by 2026-12-14",
-      "EPSS 56.4%"
+      "Microsoft Windows",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 76.9%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
     }
    ]
   },

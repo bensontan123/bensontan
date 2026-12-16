@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:00:48.653Z",
+ "updated": "2026-12-16T21:00:51.261Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -7,7 +7,7 @@
   "GHSA"
  ],
  "catalogVersion": "2026.12.16",
- "catalogCount": 1849,
+ "catalogCount": 1850,
  "counts": {
   "kev": 24,
   "nvd": 15,
@@ -218,23 +218,6 @@
    "epss": 0.003
   },
   {
-   "id": "CVE-2026-140097",
-   "origin": "KEV",
-   "product": "Vite Vite",
-   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-   "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-   "kevAdded": "2026-12-11",
-   "due": "2026-12-14",
-   "ransomware": false,
-   "published": "2026-11-30",
-   "cvss": 9.1,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-   "epss": 0.564
-  },
-  {
    "id": "CVE-2026-58072",
    "origin": "KEV",
    "product": "Veeam Service Provider Console",
@@ -420,6 +403,23 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
    "epss": 0.059
+  },
+  {
+   "id": "CVE-2026-145705",
+   "origin": "KEV",
+   "product": "Microsoft Windows",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "desc": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+   "kevAdded": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "published": "",
+   "cvss": null,
+   "severity": "PENDING",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "epss": 0.769
   },
   {
    "id": "CVE-2026-146677",
@@ -632,6 +632,21 @@
    "epss": 0.007
   },
   {
+   "id": "CVE-2026-140097",
+   "origin": "GHSA",
+   "product": "npm vite",
+   "name": "Vite: Network-exposed development server permits remote code execution",
+   "desc": "Vite: Network-exposed development server permits remote code execution",
+   "published": "2026-12-16",
+   "cvss": null,
+   "severity": "CRITICAL",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+   "ghsaId": "GHSA-p4f5-76q4-ffq7",
+   "epss": 0.564
+  },
+  {
    "id": "GHSA-3jf7-33vc-hgf4",
    "origin": "GHSA",
    "product": "npm network-ai",
@@ -746,21 +761,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
    "ghsaId": "GHSA-984c-w4rc-mv87"
-  },
-  {
-   "id": "CVE-2026-137201",
-   "origin": "GHSA",
-   "product": "npm semver",
-   "name": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-   "desc": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-   "published": "2026-12-15",
-   "cvss": 6.2,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
-   "ghsaId": "GHSA-rfgr-cjwv-66j6",
-   "epss": 0.003
   }
  ]
 }

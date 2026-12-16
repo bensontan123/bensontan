@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:00:48.653Z",
+ "updated": "2026-12-16T21:00:51.261Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -34,6 +34,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/oracle-products-multiple-vulnerabilities_20261216"
+  },
+  {
+   "date": "2026-12-16",
+   "region": "AU",
+   "cat": "News",
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "desc": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai"
   },
   {
    "date": "2026-12-15",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
-  },
-  {
-   "date": "2026-11-11",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }
