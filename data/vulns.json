@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:00:55.464Z",
+ "updated": "2026-12-16T17:01:01.279Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -535,48 +535,6 @@
    "epss": 0.007
   },
   {
-   "id": "CVE-2026-135648",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The User Frontend – Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 4.3.15 This is due to an asymmetry between the…",
-   "published": "2026-12-16",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135648",
-   "epss": 0.011
-  },
-  {
-   "id": "CVE-2026-145201",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.24 via the getTemplate function. This is due to missing capability checks on the media.dropupload and configuration.mailpreview AJAX tasks, combined…",
-   "published": "2026-12-16",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145201",
-   "epss": 0.012
-  },
-  {
-   "id": "CVE-2026-141463",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "The LocalFonts plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.0.1 via the lgfl_process_google_font function. This is due to substring-only URL validation that checks only for the literal string 'fonts.googleapis.com/css' anywhere in the URL…",
-   "published": "2026-12-16",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141463",
-   "epss": 0.014
-  },
-  {
    "id": "CVE-2026-125284",
    "origin": "NVD",
    "product": "",
@@ -645,6 +603,48 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830",
    "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-143944",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persistently.",
+   "published": "2026-12-08",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
+   "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-147792",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the…",
+   "published": "2026-12-09",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
+   "epss": 0.022
+  },
+  {
+   "id": "CVE-2026-150649",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS…",
+   "published": "2026-12-12",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+   "epss": 0.007
   },
   {
    "id": "GHSA-v5f6-vr9p-5pr6",

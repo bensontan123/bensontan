@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:00:55.464Z",
+ "updated": "2026-12-16T17:01:01.279Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -372,6 +372,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+     "desc": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an…",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
      "desc": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system…",
      "tags": [
@@ -388,16 +398,6 @@
       "2026-12-16"
      ],
      "link": "https://thehackernews.com/2026/12/rebuild-planet.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-     "desc": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
     }
    ]
   }
