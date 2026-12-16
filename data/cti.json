@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:00:59.404Z",
+ "updated": "2026-12-16T23:00:56.007Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -13,8 +13,7 @@
      "tags": [
       "Apple Multiple Products",
       "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 1.2%"
+      "remediate by 2026-12-19"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
     },
@@ -26,8 +25,7 @@
      "tags": [
       "Apple Multiple Products",
       "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 1.1%"
+      "remediate by 2026-12-19"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
     },
@@ -39,8 +37,7 @@
      "tags": [
       "Google Chromium",
       "KEV added 2026-12-16",
-      "remediate by 2026-12-30",
-      "EPSS 0.9%"
+      "remediate by 2026-12-30"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
     },
@@ -52,8 +49,7 @@
      "tags": [
       "SAP NetWeaver AS ABAP and ABAP Platform",
       "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 0.4%"
+      "remediate by 2026-12-19"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
     },
@@ -65,8 +61,7 @@
      "tags": [
       "Vercel Next.js",
       "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 99.2%"
+      "remediate by 2026-12-19"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
     }
@@ -143,76 +138,6 @@
    ]
   },
   {
-   "label": "Most likely to be exploited (top EPSS)",
-   "items": [
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
-     "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-     "tags": [
-      "Vercel Next.js",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 99.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "MEDIUM",
-     "title": "CVE-2025-4123 — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-     "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer…",
-     "tags": [
-      "Grafana Grafana",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-30",
-      "EPSS 97.4%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-     "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain…",
-     "tags": [
-      "Zyxel Multiple Firewalls",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 94.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-123903 — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-     "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially…",
-     "tags": [
-      "Broadcom VMware vCenter Server",
-      "KEV added 2026-12-15",
-      "remediate by 2026-12-18",
-      "EPSS 85.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "PENDING",
-     "title": "CVE-2026-145705 — Microsoft Windows Out-of-bounds Read Vulnerability",
-     "desc": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-     "tags": [
-      "Microsoft Windows",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 76.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
-    }
-   ]
-  },
-  {
    "label": "High-severity CVEs just published (NVD)",
    "items": [
     {
@@ -221,8 +146,7 @@
      "title": "CVE-2026-146677 — advisory",
      "desc": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
      "tags": [
-      "published 2026-12-07",
-      "EPSS 0.5%"
+      "published 2026-12-07"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146677"
     },
@@ -232,8 +156,7 @@
      "title": "CVE-2026-127430 — advisory",
      "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise…",
      "tags": [
-      "published 2026-12-15",
-      "EPSS 0.5%"
+      "published 2026-12-15"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
     },
@@ -243,8 +166,7 @@
      "title": "CVE-2026-127470 — advisory",
      "desc": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle…",
      "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
+      "published 2026-12-15"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
     },
@@ -254,8 +176,7 @@
      "title": "CVE-2026-127506 — advisory",
      "desc": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to…",
      "tags": [
-      "published 2026-12-15",
-      "EPSS 0.8%"
+      "published 2026-12-15"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
     },
@@ -265,8 +186,7 @@
      "title": "CVE-2026-127583 — advisory",
      "desc": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation…",
      "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
+      "published 2026-12-15"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
     }
@@ -275,6 +195,17 @@
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-133968 — MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+     "desc": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+     "tags": [
+      "pip monailabel",
+      "published 2026-12-16"
+     ],
+     "link": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
+    },
     {
      "cat": "GHSA",
      "sev": "HIGH",
@@ -304,8 +235,7 @@
      "desc": "http4s: Unbounded WebSocket message buffering enables denial of service",
      "tags": [
       "maven org.http4s:http4s-ember-core_2.12",
-      "published 2026-12-16",
-      "EPSS 0.4%"
+      "published 2026-12-16"
      ],
      "link": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5"
     },
@@ -316,21 +246,9 @@
      "desc": "Vite: Network-exposed development server permits remote code execution",
      "tags": [
       "npm vite",
-      "published 2026-12-16",
-      "EPSS 56.4%"
+      "published 2026-12-16"
      ],
      "link": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-6jjj-57g2-ph6c — go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
-     "desc": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
-     "tags": [
-      "go go.qbee.io/transport",
-      "published 2026-12-15"
-     ],
-     "link": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c"
     }
    ]
   },

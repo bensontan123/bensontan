@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:00:59.404Z",
+ "updated": "2026-12-16T23:00:56.007Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -28,8 +28,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-   "epss": 0.004
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
   },
   {
    "id": "CVE-2025-46337",
@@ -45,8 +44,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-   "epss": 0.008
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
   },
   {
    "id": "CVE-2026-131524",
@@ -78,8 +76,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-   "epss": 0.025
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
   },
   {
    "id": "CVE-2022-0342",
@@ -95,8 +92,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-   "epss": 0.949
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
   },
   {
    "id": "CVE-2026-142383",
@@ -112,8 +108,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-   "epss": 0.025
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
   },
   {
    "id": "CVE-2026-142119",
@@ -129,8 +124,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-   "epss": 0.265
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
   },
   {
    "id": "CVE-2026-123903",
@@ -146,8 +140,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-   "epss": 0.852
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
   },
   {
    "id": "CVE-2024-3157",
@@ -163,8 +156,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / Required",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-   "epss": 0.009
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
   },
   {
    "id": "CVE-2026-58073",
@@ -180,8 +172,7 @@
    "severity": "CRITICAL",
    "vector": "Network / High / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-   "epss": 0.003
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
   },
   {
    "id": "CVE-2025-29927",
@@ -197,8 +188,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-   "epss": 0.992
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
   },
   {
    "id": "CVE-2026-86934",
@@ -214,8 +204,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-   "epss": 0.003
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
   },
   {
    "id": "CVE-2026-58072",
@@ -231,8 +220,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-   "epss": 0.005
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
   },
   {
    "id": "CVE-2026-41225",
@@ -248,8 +236,7 @@
    "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-   "epss": 0.004
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
   },
   {
    "id": "CVE-2022-26771",
@@ -265,8 +252,7 @@
    "severity": "HIGH",
    "vector": "Local / Low / Required",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-   "epss": 0.011
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
   },
   {
    "id": "CVE-2022-32793",
@@ -282,8 +268,7 @@
    "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-   "epss": 0.012
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
   },
   {
    "id": "CVE-2024-37152",
@@ -299,8 +284,23 @@
    "severity": "HIGH",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-   "epss": 0.023
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
+  },
+  {
+   "id": "CVE-2026-145705",
+   "origin": "KEV",
+   "product": "Microsoft Windows",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "desc": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+   "kevAdded": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "published": "2026-12-08",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
   },
   {
    "id": "CVE-2025-4576",
@@ -316,8 +316,7 @@
    "severity": "MEDIUM",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-   "epss": 0.006
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
   },
   {
    "id": "CVE-2025-4388",
@@ -333,8 +332,7 @@
    "severity": "MEDIUM",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-   "epss": 0.039
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
   },
   {
    "id": "CVE-2025-54249",
@@ -350,8 +348,7 @@
    "severity": "MEDIUM",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-   "epss": 0.022
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
   },
   {
    "id": "CVE-2025-4123",
@@ -367,8 +364,7 @@
    "severity": "MEDIUM",
    "vector": "Network / Low / Required",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-   "epss": 0.974
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
   },
   {
    "id": "CVE-2024-25608",
@@ -384,8 +380,7 @@
    "severity": "MEDIUM",
    "vector": "Network / Low / Required",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-   "epss": 0.01
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
   },
   {
    "id": "CVE-2023-45648",
@@ -401,25 +396,7 @@
    "severity": "MEDIUM",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-   "epss": 0.059
-  },
-  {
-   "id": "CVE-2026-145705",
-   "origin": "KEV",
-   "product": "Microsoft Windows",
-   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-   "desc": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-   "kevAdded": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-   "epss": 0.769
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
   },
   {
    "id": "CVE-2026-146677",
@@ -432,8 +409,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146677",
-   "epss": 0.005
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146677"
   },
   {
    "id": "CVE-2026-127430",
@@ -446,8 +422,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430",
-   "epss": 0.005
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
   },
   {
    "id": "CVE-2026-127470",
@@ -460,8 +435,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470",
-   "epss": 0.006
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
   },
   {
    "id": "CVE-2026-127506",
@@ -474,8 +448,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506",
-   "epss": 0.008
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
   },
   {
    "id": "CVE-2026-127583",
@@ -488,8 +461,20 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583",
-   "epss": 0.006
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
+  },
+  {
+   "id": "CVE-2026-154632",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration. Other audit paths…",
+   "published": "2026-12-16",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632"
   },
   {
    "id": "CVE-2026-80468",
@@ -502,8 +487,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
-   "epss": 0.007
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468"
   },
   {
    "id": "CVE-2026-133427",
@@ -516,8 +500,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133427",
-   "epss": 0.01
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133427"
   },
   {
    "id": "CVE-2026-127434",
@@ -530,8 +513,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
-   "epss": 0.004
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434"
   },
   {
    "id": "CVE-2026-145892",
@@ -544,8 +526,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892",
-   "epss": 0.013
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892"
   },
   {
    "id": "CVE-2026-137830",
@@ -558,8 +539,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830",
-   "epss": 0.009
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830"
   },
   {
    "id": "CVE-2026-143944",
@@ -572,8 +552,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
-   "epss": 0.006
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944"
   },
   {
    "id": "CVE-2026-147792",
@@ -586,8 +565,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
-   "epss": 0.022
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792"
   },
   {
    "id": "CVE-2026-151104",
@@ -600,8 +578,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104",
-   "epss": 0.023
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104"
   },
   {
    "id": "CVE-2026-151302",
@@ -614,8 +591,7 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
-   "epss": 0.028
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302"
   },
   {
    "id": "CVE-2026-151621",
@@ -628,22 +604,21 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621",
-   "epss": 0.01
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621"
   },
   {
-   "id": "CVE-2026-151623",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be…",
-   "published": "2026-12-15",
-   "cvss": 9.3,
+   "id": "CVE-2026-133968",
+   "origin": "GHSA",
+   "product": "pip monailabel",
+   "name": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+   "desc": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+   "published": "2026-12-16",
+   "cvss": null,
    "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
-   "epss": 0.011
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+   "ghsaId": "GHSA-qc22-rmgc-vg94"
   },
   {
    "id": "CVE-2026-140097",
@@ -657,8 +632,7 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-   "ghsaId": "GHSA-p4f5-76q4-ffq7",
-   "epss": 0.564
+   "ghsaId": "GHSA-p4f5-76q4-ffq7"
   },
   {
    "id": "GHSA-3jf7-33vc-hgf4",
@@ -686,8 +660,7 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
-   "ghsaId": "GHSA-9q2g-22gh-hmgg",
-   "epss": 0.002
+   "ghsaId": "GHSA-9q2g-22gh-hmgg"
   },
   {
    "id": "CVE-2026-69209",
@@ -701,8 +674,7 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
-   "ghsaId": "GHSA-jrxx-w2m8-5hf5",
-   "epss": 0.004
+   "ghsaId": "GHSA-jrxx-w2m8-5hf5"
   },
   {
    "id": "CVE-2026-59719",
@@ -730,8 +702,7 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
-   "ghsaId": "GHSA-c59h-fq4p-r36r",
-   "epss": 0.004
+   "ghsaId": "GHSA-c59h-fq4p-r36r"
   },
   {
    "id": "GHSA-vp5h-xh25-44wf",
@@ -746,21 +717,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-vp5h-xh25-44wf",
    "ghsaId": "GHSA-vp5h-xh25-44wf"
-  },
-  {
-   "id": "CVE-2026-58226",
-   "origin": "GHSA",
-   "product": "erlang hpax",
-   "name": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
-   "desc": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
-   "published": "2026-12-15",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2",
-   "ghsaId": "GHSA-jj2p-32j7-whj2",
-   "epss": 0.006
   }
  ]
 }
