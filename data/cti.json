@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:00:58.516Z",
+ "updated": "2026-12-17T16:00:48.771Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -360,42 +360,42 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-     "desc": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue…",
+     "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+     "desc": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories…",
      "tags": [
       "2026-12-17"
      ],
-     "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+     "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-     "desc": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and…",
+     "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+     "desc": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without…",
      "tags": [
       "2026-12-17"
      ],
-     "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+     "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-     "desc": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest…",
+     "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+     "desc": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked…",
      "tags": [
       "2026-12-17"
      ],
-     "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+     "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
     },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-     "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m…",
+     "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+     "desc": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab…",
      "tags": [
       "2026-12-17"
      ],
-     "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+     "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
     }
    ]
   }
