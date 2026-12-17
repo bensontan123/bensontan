@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:00:55.185Z",
+ "updated": "2026-12-17T22:00:53.163Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -386,12 +386,12 @@
     {
      "cat": "CISA",
      "sev": "NEWS",
-     "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT…",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "desc": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability…",
      "tags": [
       "2026-12-17"
      ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     }
    ]
   }

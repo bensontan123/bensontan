@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:00:55.185Z",
+ "updated": "2026-12-17T22:00:53.163Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -518,32 +518,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154142"
   },
   {
-   "id": "CVE-2026-155139",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Source review identified potential node compromise through Kernel Module Management's BootModuleConfig resources. A tenant-supplied MachineConfig, pool and worker image can cause the operator to change cluster-scoped boot configuration and run a selected image with elevated node privileges…",
-   "published": "2026-12-17",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155139"
-  },
-  {
-   "id": "CVE-2026-119541",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
-   "published": "2026-12-17",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119541"
-  },
-  {
    "id": "CVE-2026-125554",
    "origin": "NVD",
    "product": "",
@@ -640,6 +614,34 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
    "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-147792",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the…",
+   "published": "2026-12-09",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
+   "epss": 0.022
+  },
+  {
+   "id": "CVE-2026-151302",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
+   "published": "2026-12-14",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
+   "epss": 0.028
   },
   {
    "id": "CVE-2026-133968",
