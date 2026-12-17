@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:00:58.577Z",
+ "updated": "2026-12-17T21:00:55.185Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -32,6 +32,18 @@
     },
     {
      "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-133146 — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+     "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service…",
+     "tags": [
+      "Ping Identity PingAM",
+      "KEV added 2026-12-17",
+      "remediate by 2026-12-20"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
+    {
+     "cat": "KEV",
      "sev": "HIGH",
      "title": "CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
      "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
@@ -55,19 +67,6 @@
       "EPSS 2.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
-    },
-    {
-     "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2024-3157 — Google Chromium Out-of-Bounds Write Vulnerability",
-     "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize…",
-     "tags": [
-      "Google Chromium",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-30",
-      "EPSS 1.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
     }
    ]
   },
@@ -197,16 +196,15 @@
     },
     {
      "cat": "EPSS",
-     "sev": "HIGH",
-     "title": "CVE-2026-145705 — Microsoft Windows Out-of-bounds Read Vulnerability",
-     "desc": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-140097 — Vite: Network-exposed development server permits remote code execution",
+     "desc": "Vite: Network-exposed development server permits remote code execution",
      "tags": [
-      "Microsoft Windows",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 74.6%"
+      "npm vite",
+      "published 2026-12-16",
+      "EPSS 59.5%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+     "link": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
     }
    ]
   },
@@ -275,6 +273,18 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-68540 — fulgur denial of service via quadratic style processing",
+     "desc": "fulgur denial of service via quadratic style processing",
+     "tags": [
+      "rust fulgur",
+      "published 2026-12-17",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-v8x5-rchq-jr47"
+    },
+    {
+     "cat": "GHSA",
      "sev": "MEDIUM",
      "title": "GHSA-fr98-mjq9-7jmj — AVideo: SSRF in encoder URL fetch after incomplete fix",
      "desc": "AVideo: SSRF in encoder URL fetch after incomplete fix",
@@ -317,17 +327,6 @@
       "published 2026-12-16"
      ],
      "link": "https://github.com/advisories/GHSA-v267-gpq6-pvhv"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-59718 — vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
-     "desc": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
-     "tags": [
-      "pip vllm",
-      "published 2026-12-16"
-     ],
-     "link": "https://github.com/advisories/GHSA-984c-w4rc-mv87"
     }
    ]
   },
