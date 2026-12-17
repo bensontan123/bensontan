@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:00:51.003Z",
+ "updated": "2026-12-17T02:00:50.875Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -338,6 +338,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+     "desc": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
@@ -386,16 +396,6 @@
       "2026-12-16"
      ],
      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-     "desc": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
     }
    ]
   }
