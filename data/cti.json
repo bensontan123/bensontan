@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:01:04.640Z",
+ "updated": "2026-12-17T12:00:54.202Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,7 +340,7 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 10th)",
+     "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
      "desc": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
      "tags": [
       "2026-12-17"
