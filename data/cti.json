@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:40:29.975Z",
+ "updated": "2026-12-17T18:00:50.523Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "HIGH",
+     "sev": "PENDING",
      "title": "CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
      "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "HIGH",
+     "sev": "PENDING",
      "title": "CVE-2022-26771 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
      "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
      "tags": [
@@ -33,7 +33,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2024-3157 — Google Chromium Out-of-Bounds Write Vulnerability",
      "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize…",
      "tags": [
@@ -46,7 +46,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-120017 — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
      "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could…",
      "tags": [
@@ -59,7 +59,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
      "tags": [
@@ -77,7 +77,7 @@
    "items": [
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
      "tags": [
@@ -90,7 +90,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
      "tags": [
@@ -103,7 +103,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability",
      "desc": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
      "tags": [
@@ -116,7 +116,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-72898 — Metabase SQL Injection Vulnerability",
      "desc": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored…",
      "tags": [
@@ -129,7 +129,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-63077 — JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
      "desc": "JetBrains TeamCity contains a deserialization of untrusted data vulnerability that could allow unauthenticated remote code execution via the agent polling protocol.",
      "tags": [
@@ -147,7 +147,7 @@
    "items": [
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
      "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain…",
      "tags": [
@@ -160,7 +160,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
      "tags": [
@@ -173,7 +173,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "MEDIUM",
+     "sev": "PENDING",
      "title": "CVE-2025-4123 — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
      "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer…",
      "tags": [
@@ -186,7 +186,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-123903 — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
      "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially…",
      "tags": [
@@ -208,66 +208,6 @@
       "EPSS 78.2%"
      ],
      "link": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
-    }
-   ]
-  },
-  {
-   "label": "High-severity CVEs just published (NVD)",
-   "items": [
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127430 — advisory",
-     "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127470 — advisory",
-     "desc": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127506 — advisory",
-     "desc": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127583 — advisory",
-     "desc": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-154632 — advisory",
-     "desc": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration. Other audit paths…",
-     "tags": [
-      "published 2026-12-16",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632"
     }
    ]
   },
@@ -340,6 +280,36 @@
     {
      "cat": "CISA",
      "sev": "NEWS",
+     "title": "Inductive Automation Ignition",
+     "desc": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+    },
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "Lantronix Inc. EDS5000",
+     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+    },
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "DPS Telecom NetGuardian832-G5",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+    },
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
      "title": "Crebri Technologies ERP",
      "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS…",
      "tags": [
@@ -350,52 +320,22 @@
     {
      "cat": "CISA",
      "sev": "NEWS",
-     "title": "OFFIS DCMTK",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1…",
+     "title": "Tenda Technology Co. HG15",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda…",
      "tags": [
       "2026-12-17"
      ],
-     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
     },
     {
      "cat": "CISA",
      "sev": "NEWS",
-     "title": "Oxford Instruments Imaris Viewer",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01…",
+     "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT…",
      "tags": [
       "2026-12-17"
      ],
-     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-     "desc": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33596"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-     "desc": "",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33634"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-     "desc": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
     }
    ]
   }
