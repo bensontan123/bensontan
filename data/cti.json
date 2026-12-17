@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:00:48.248Z",
+ "updated": "2026-12-17T11:01:04.640Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,6 +340,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 10th)",
+     "desc": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33596"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
      "desc": "",
      "tags": [
@@ -386,16 +396,6 @@
       "2026-12-17"
      ],
      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-     "desc": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
     }
    ]
   }
