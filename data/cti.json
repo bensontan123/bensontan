@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:00:50.635Z",
+ "updated": "2026-12-17T07:00:58.364Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -348,6 +348,16 @@
      "link": "https://isc.sans.edu/diary/rss/33634"
     },
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+     "desc": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+    },
+    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -386,16 +396,6 @@
       "2026-12-16"
      ],
      "link": "https://isc.sans.edu/diary/rss/33630"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-     "desc": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33628"
     }
    ]
   }
