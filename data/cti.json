@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:00:58.364Z",
+ "updated": "2026-12-17T08:00:49.720Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -350,6 +350,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+     "desc": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
      "desc": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of…",
      "tags": [
@@ -386,16 +396,6 @@
       "2026-12-16"
      ],
      "link": "https://isc.sans.edu/diary/rss/33632"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-     "desc": "",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33630"
     }
    ]
   }
