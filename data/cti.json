@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:00:54.202Z",
+ "updated": "2026-12-17T14:00:49.178Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -360,42 +360,42 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+     "desc": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+     "desc": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+     "desc": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
      "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m…",
      "tags": [
       "2026-12-17"
      ],
      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-     "desc": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-     "desc": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-     "desc": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
     }
    ]
   }

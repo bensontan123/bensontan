@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:01:03.294Z",
+ "updated": "2026-12-17T14:00:49.178Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -505,6 +505,20 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632"
   },
   {
+   "id": "CVE-2026-133386",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
+   "published": "2026-12-08",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133386",
+   "epss": 0.011
+  },
+  {
    "id": "CVE-2026-80468",
    "origin": "NVD",
    "product": "",
@@ -629,20 +643,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
    "epss": 0.028
-  },
-  {
-   "id": "CVE-2026-151621",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be…",
-   "published": "2026-12-15",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621",
-   "epss": 0.01
   },
   {
    "id": "CVE-2026-133968",
