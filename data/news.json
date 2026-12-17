@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-16T21:00:51.261Z",
+ "updated": "2026-12-17T03:00:50.635Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-17",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Cisco Products Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Cisco Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass and remote code execution on the targeted system…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/cisco-products-multiple-vulnerabilities_20261217"
+  },
+  {
+   "date": "2026-12-17",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "F5 BIG-IP Remote Code Execution Vulnerability",
+   "desc": "A vulnerability was identified in F5 BIG-IP. A remote attacker could exploit this vulnerability to trigger denial of service condition, remote code execution and data manipulation on the targeted system. Note: CVE-2026-142119 is being…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/f5-big-ip-remote-code-execution-vulnerability_20261217"
+  },
+  {
+   "date": "2026-12-17",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "GitLab Remote Code Execution Vulnerability",
+   "desc": "A vulnerability was identified in GitLab. A remote attacker could exploit this vulnerability to trigger remote code execution on the targeted system. Impact Remote Code Execution System / Technologies affected GitLab Community Edition (CE)…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/gitlab-remote-code-execution-vulnerability_20261217"
+  },
+  {
+   "date": "2026-12-17",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "IBM WebSphere Products Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in IBM WebSphere Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition and sensitive information disclosure on the targeted system. Impact…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261217"
+  },
+  {
+   "date": "2026-12-17",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "ONLYOFFICE Workspace Remote Code Execution Vulnerability",
+   "desc": "A vulnerability was identified in ONLYOFFICE Workspace. A remote attacker could exploit this vulnerability to trigger remote code execution and security restriction bypass on the targeted system. Note: CVE-2026-142119 is being exploited in…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217"
+  },
+  {
+   "date": "2026-12-16",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Drupal Information Disclosure Vulnerability",
+   "desc": "A vulnerability has been identified in Drupal Core. A remote user can exploit this vulnerability to trigger sensitive information disclosure on the targeted system. Note: CVE-2026-142119 is being exploited in the wild. If JSON:API module…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217"
+  },
+  {
+   "date": "2026-12-16",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Mozilla Firefox Denial of Service Vulnerability",
+   "desc": "A vulnerability was identified in Mozilla Firefox. A remote attacker could exploit this vulnerability to trigger denial of service condition and security restriction bypass on the targeted system. Impact Denial of Service Security…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/mozilla-firefox-denial-of-service-vulnerability_20261217"
+  },
   {
    "date": "2026-12-16",
    "region": "HK",
@@ -15,28 +92,6 @@
   },
   {
    "date": "2026-12-16",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Google Chrome Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in Google Chrome. A remote attacker could exploit some of these vulnerabilities to trigger security restriction bypass, sensitive information disclosure, remote code execution and spoofing on the…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261216"
-  },
-  {
-   "date": "2026-12-16",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Oracle Products Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in Oracle Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/oracle-products-multiple-vulnerabilities_20261216"
-  },
-  {
-   "date": "2026-12-16",
    "region": "AU",
    "cat": "News",
    "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
@@ -45,28 +100,6 @@
     "The Record"
    ],
    "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai"
-  },
-  {
-   "date": "2026-12-15",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "[Security Blog] eClass Cyberattack Exposes Data from Around 50 Schools; HKCERT Warns Schools and Parents of Targeted Phishing Attacks",
-   "desc": "<p>Please refer to Chinese version.</p>",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/blog/eclass-cyberattack-exposes-data-from-around-50-schools-hkcert-warns-schools-and-parents-of-targeted-phishing-attacks"
-  },
-  {
-   "date": "2026-12-15",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Xen Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities have been identified in Xen. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition. Impact Denial of Service System / Technologies affected CVE-2026-142568: Xen…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/xen-multiple-vulnerabilities_20261215"
   },
   {
    "date": "2026-12-14",
@@ -92,17 +125,6 @@
   },
   {
    "date": "2026-12-14",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "F5 Products Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in F5 Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, sensitive information disclosure and data manipulation on the targeted system…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/f5-products-multiple-vulnerabilities_20261214"
-  },
-  {
-   "date": "2026-12-14",
    "region": "IN",
    "cat": "News",
    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
@@ -122,28 +144,6 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-  },
-  {
-   "date": "2026-12-11",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Microsoft Internet Information Services (IIS) Remote Code Execution Vulnerability",
-   "desc": "A vulnerability has been identified in Microsoft Internet Information Services (IIS). A remote attacker could exploit this vulnerability to trigger denial of service condition, security restriction bypass, sensitive information disclosure…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/microsoft-internet-information-services-iis-remote-code-execution-vulnerability_20261211"
-  },
-  {
-   "date": "2026-12-11",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Palo Alto Products Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in Palo Alto Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition and remote code execution on the targeted system. Note: CVE-2026-0342 is…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/palo-alto-products-multiple-vulnerabilities_20261211"
   },
   {
    "date": "2026-12-11",
