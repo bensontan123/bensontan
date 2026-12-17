@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:00:49.178Z",
+ "updated": "2026-12-17T15:00:58.516Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Apple Multiple Products",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 1.2%"
+      "EPSS 1.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
     },
@@ -27,7 +27,7 @@
       "Apple Multiple Products",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 1.1%"
+      "EPSS 2.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
     },
@@ -40,7 +40,7 @@
       "Google Chromium",
       "KEV added 2026-12-16",
       "remediate by 2026-12-30",
-      "EPSS 0.9%"
+      "EPSS 1.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
     },
@@ -53,7 +53,7 @@
       "SAP NetWeaver AS ABAP and ABAP Platform",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 0.4%"
+      "EPSS 1.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
     },
@@ -148,6 +148,19 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
+     "title": "CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+     "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain…",
+     "tags": [
+      "Zyxel Multiple Firewalls",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 99.9%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
      "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
      "tags": [
@@ -167,22 +180,9 @@
       "Grafana Grafana",
       "KEV added 2026-12-16",
       "remediate by 2026-12-30",
-      "EPSS 97.4%"
+      "EPSS 98.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-     "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain…",
-     "tags": [
-      "Zyxel Multiple Firewalls",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 94.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
     },
     {
      "cat": "EPSS",
@@ -193,7 +193,7 @@
       "Broadcom VMware vCenter Server",
       "KEV added 2026-12-15",
       "remediate by 2026-12-18",
-      "EPSS 85.2%"
+      "EPSS 85.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
     },
@@ -328,7 +328,7 @@
      "tags": [
       "npm vite",
       "published 2026-12-16",
-      "EPSS 56.4%"
+      "EPSS 59.5%"
      ],
      "link": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
     }
