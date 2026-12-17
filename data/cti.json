@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:00:52.351Z",
+ "updated": "2026-12-17T20:00:58.577Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-151754 — Barracuda Email Security Gateway OS Command Injection Vulnerability",
      "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
      "tags": [
@@ -275,6 +275,28 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-fr98-mjq9-7jmj — AVideo: SSRF in encoder URL fetch after incomplete fix",
+     "desc": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+     "tags": [
+      "composer wwbn/avideo",
+      "published 2026-12-17"
+     ],
+     "link": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-rhpm-4qpj-gpx6 — Graby: Stored cross-site scripting via ineffective HTML sanitization",
+     "desc": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+     "tags": [
+      "composer j0k3r/graby",
+      "published 2026-12-17"
+     ],
+     "link": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6"
+    },
+    {
+     "cat": "GHSA",
      "sev": "CRITICAL",
      "title": "CVE-2026-133968 — MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
      "desc": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
@@ -306,30 +328,6 @@
       "published 2026-12-16"
      ],
      "link": "https://github.com/advisories/GHSA-984c-w4rc-mv87"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-69209 — http4s: Unbounded WebSocket message buffering enables denial of service",
-     "desc": "http4s: Unbounded WebSocket message buffering enables denial of service",
-     "tags": [
-      "maven org.http4s:http4s-ember-core_2.12",
-      "published 2026-12-16",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-140097 — Vite: Network-exposed development server permits remote code execution",
-     "desc": "Vite: Network-exposed development server permits remote code execution",
-     "tags": [
-      "npm vite",
-      "published 2026-12-16",
-      "EPSS 59.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
     }
    ]
   },

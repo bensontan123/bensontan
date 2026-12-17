@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:00:48.771Z",
+ "updated": "2026-12-17T20:00:58.577Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -56,6 +56,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217"
+  },
+  {
+   "date": "2026-12-17",
+   "region": "CN",
+   "cat": "News",
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "desc": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
   },
   {
    "date": "2026-12-17",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
-  },
-  {
-   "date": "2026-10-14",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases October 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:00:52.351Z",
+ "updated": "2026-12-17T20:00:58.577Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -149,6 +149,23 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
    "epss": 0.015
+  },
+  {
+   "id": "CVE-2026-151754",
+   "origin": "KEV",
+   "product": "Barracuda Networks Email Security Gateway (ESG)",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "kevAdded": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "published": "2026-12-16",
+   "cvss": 9.2,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "epss": 0.011
   },
   {
    "id": "CVE-2025-29927",
@@ -389,23 +406,6 @@
    "epss": 0.252
   },
   {
-   "id": "CVE-2026-151754",
-   "origin": "KEV",
-   "product": "Barracuda Networks Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-   "kevAdded": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-   "epss": 0.011
-  },
-  {
    "id": "CVE-2026-154269",
    "origin": "KEV",
    "product": "Drupal Core",
@@ -532,6 +532,33 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155139"
   },
   {
+   "id": "CVE-2026-119541",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
+   "published": "2026-12-17",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119541"
+  },
+  {
+   "id": "CVE-2026-125554",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Heap-based buffer overflow in Windows NetBIOS allows an unauthorized attacker to execute code over a network.",
+   "published": "2026-12-08",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125554",
+   "epss": 0.007
+  },
+  {
    "id": "CVE-2026-133386",
    "origin": "NVD",
    "product": "",
@@ -616,34 +643,6 @@
    "epss": 0.006
   },
   {
-   "id": "CVE-2026-147792",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the…",
-   "published": "2026-12-09",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
-   "epss": 0.022
-  },
-  {
-   "id": "CVE-2026-151302",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
-   "published": "2026-12-14",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
-   "epss": 0.028
-  },
-  {
    "id": "CVE-2026-133968",
    "origin": "GHSA",
    "product": "pip monailabel",
@@ -672,20 +671,6 @@
    "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
    "ghsaId": "GHSA-p4f5-76q4-ffq7",
    "epss": 0.595
-  },
-  {
-   "id": "GHSA-3jf7-33vc-hgf4",
-   "origin": "GHSA",
-   "product": "npm network-ai",
-   "name": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-   "desc": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-   "published": "2026-12-15",
-   "cvss": 8.6,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
-   "ghsaId": "GHSA-3jf7-33vc-hgf4"
   },
   {
    "id": "CVE-2026-69154",
@@ -759,6 +744,20 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-vp5h-xh25-44wf",
    "ghsaId": "GHSA-vp5h-xh25-44wf"
+  },
+  {
+   "id": "GHSA-rhpm-4qpj-gpx6",
+   "origin": "GHSA",
+   "product": "composer j0k3r/graby",
+   "name": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+   "desc": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+   "published": "2026-12-17",
+   "cvss": 6.5,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
+   "ghsaId": "GHSA-rhpm-4qpj-gpx6"
   }
  ]
 }
