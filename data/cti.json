@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:00:48.771Z",
+ "updated": "2026-12-17T16:40:29.975Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -217,17 +217,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-146677 — advisory",
-     "desc": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
-     "tags": [
-      "published 2026-12-07",
-      "EPSS 0.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146677"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-127430 — advisory",
      "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise…",
      "tags": [
@@ -268,6 +257,17 @@
       "EPSS 0.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-154632 — advisory",
+     "desc": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration. Other audit paths…",
+     "tags": [
+      "published 2026-12-16",
+      "EPSS 0.9%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632"
     }
    ]
   },
@@ -338,6 +338,36 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "Crebri Technologies ERP",
+     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+    },
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "OFFIS DCMTK",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+    },
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "Oxford Instruments Imaris Viewer",
+     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
@@ -360,42 +390,12 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+     "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
      "desc": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories…",
      "tags": [
       "2026-12-17"
      ],
      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-     "desc": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-     "desc": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-     "desc": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
     }
    ]
   }
