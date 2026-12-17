@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:00:53.163Z",
+ "updated": "2026-12-17T23:00:56.889Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "MEDIUM",
      "title": "CVE-2026-154269 — Drupal Core Missing Authorization Vulnerability",
      "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be…",
      "tags": [
@@ -32,7 +32,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-133146 — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
      "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service…",
      "tags": [
@@ -274,6 +274,17 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "CVE-2026-59872 — baserCMS Admin API SQL injection via unvalidated query conditions",
+     "desc": "baserCMS Admin API SQL injection via unvalidated query conditions",
+     "tags": [
+      "composer baserproject/basercms",
+      "published 2026-12-17"
+     ],
+     "link": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2026-68540 — fulgur denial of service via quadratic style processing",
      "desc": "fulgur denial of service via quadratic style processing",
      "tags": [
@@ -316,17 +327,6 @@
       "EPSS 78.2%"
      ],
      "link": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-59719 — vllm: Oversized images can exhaust server memory and disrupt service",
-     "desc": "vllm: Oversized images can exhaust server memory and disrupt service",
-     "tags": [
-      "pip vllm",
-      "published 2026-12-16"
-     ],
-     "link": "https://github.com/advisories/GHSA-v267-gpq6-pvhv"
     }
    ]
   },

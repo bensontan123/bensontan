@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:00:53.163Z",
+ "updated": "2026-12-17T23:00:56.889Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -132,6 +132,22 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
    "epss": 0.016
+  },
+  {
+   "id": "CVE-2026-133146",
+   "origin": "KEV",
+   "product": "Ping Identity PingAM",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service…",
+   "kevAdded": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "published": "2026-12-17",
+   "cvss": 9.5,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
   },
   {
    "id": "CVE-2026-58073",
@@ -372,6 +388,22 @@
    "epss": 0.02
   },
   {
+   "id": "CVE-2026-154269",
+   "origin": "KEV",
+   "product": "Drupal Core",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be…",
+   "kevAdded": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "published": "2026-12-17",
+   "cvss": 5.3,
+   "severity": "MEDIUM",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+  },
+  {
    "id": "CVE-2023-45648",
    "origin": "KEV",
    "product": "Apache Tomcat",
@@ -387,38 +419,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
    "epss": 0.252
-  },
-  {
-   "id": "CVE-2026-154269",
-   "origin": "KEV",
-   "product": "Drupal Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
-   "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be…",
-   "kevAdded": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
-  },
-  {
-   "id": "CVE-2026-133146",
-   "origin": "KEV",
-   "product": "Ping Identity PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service…",
-   "kevAdded": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false,
-   "published": "",
-   "cvss": null,
-   "severity": "PENDING",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
   },
   {
    "id": "CVE-2026-133381",
@@ -503,19 +503,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632",
    "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-154142",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Incorrect Authorization vulnerability in HAVELSAN A.Ş. Liman MYS allows Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects Liman MYS: from 2.3.5-1136 before 2.3.7.",
-   "published": "2026-12-17",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154142"
   },
   {
    "id": "CVE-2026-125554",
@@ -644,6 +631,20 @@
    "epss": 0.028
   },
   {
+   "id": "CVE-2026-151621",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be…",
+   "published": "2026-12-15",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621",
+   "epss": 0.01
+  },
+  {
    "id": "CVE-2026-133968",
    "origin": "GHSA",
    "product": "pip monailabel",
@@ -719,6 +720,20 @@
    "epss": 0.004
   },
   {
+   "id": "CVE-2026-59872",
+   "origin": "GHSA",
+   "product": "composer baserproject/basercms",
+   "name": "baserCMS Admin API SQL injection via unvalidated query conditions",
+   "desc": "baserCMS Admin API SQL injection via unvalidated query conditions",
+   "published": "2026-12-17",
+   "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+   "ghsaId": "GHSA-w8m6-r35w-9xrq"
+  },
+  {
    "id": "CVE-2026-59719",
    "origin": "GHSA",
    "product": "pip vllm",
@@ -731,21 +746,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
    "ghsaId": "GHSA-v267-gpq6-pvhv"
-  },
-  {
-   "id": "CVE-2026-56810",
-   "origin": "GHSA",
-   "product": "erlang mint",
-   "name": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
-   "desc": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
-   "published": "2026-12-15",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
-   "ghsaId": "GHSA-c59h-fq4p-r36r",
-   "epss": 0.004
   },
   {
    "id": "GHSA-rhpm-4qpj-gpx6",
