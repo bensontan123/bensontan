@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:34:01.652Z",
+ "updated": "2026-12-17T10:00:48.248Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -350,6 +350,36 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+     "desc": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+     "desc": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+     "desc": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as…",
+     "tags": [
+      "2026-12-17"
+     ],
+     "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
      "desc": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to…",
      "tags": [
@@ -366,36 +396,6 @@
       "2026-12-17"
      ],
      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-     "desc": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-     "desc": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
     }
    ]
   }

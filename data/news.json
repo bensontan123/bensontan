@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:00:50.635Z",
+ "updated": "2026-12-17T10:00:48.248Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -56,6 +56,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217"
+  },
+  {
+   "date": "2026-12-16",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Critical Vulnerability in Oracle Database Server (Oracle24Shell)",
+   "desc": "Attackers can exploit a critical vulnerability in Oracle Database Server to execute arbitrary code remotely without authentication. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-183"
   },
   {
    "date": "2026-12-16",
@@ -243,17 +254,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176"
-  },
-  {
-   "date": "2026-12-03",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Critical Vulnerabilities in SolarWinds Serv-U",
-   "desc": "Attackers can exploit critical vulnerabilities in SolarWinds Serv-U to escalate privileges, gain root access on Linux systems and access or modify protected files. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-175"
   },
   {
    "date": "2026-12-01",
