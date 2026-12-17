@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:01:03.294Z",
+ "updated": "2026-12-17T01:00:51.003Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -348,6 +348,36 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
     },
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+     "desc": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished…",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33632"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+     "desc": "",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33630"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+     "desc": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
+     "tags": [
+      "2026-12-16"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33628"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -366,36 +396,6 @@
       "2026-12-16"
      ],
      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-     "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-     "desc": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-     "desc": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an…",
-     "tags": [
-      "2026-12-16"
-     ],
-     "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
     }
    ]
   }
