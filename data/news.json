@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-18T02:01:02.273Z",
+ "updated": "2026-12-18T03:01:10.916Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-18",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Google Chrome Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Google Chrome. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass, sensitive information disclosure, remote code…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218"
+  },
+  {
+   "date": "2026-12-18",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Node.js Remote Code Execution Vulnerability",
+   "desc": "A vulnerability has been identified in Node.js. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition and remote code execution on the targeted system. Impact Remote Code Execution Denial of…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/node-js-remote-code-execution-vulnerability_20261218"
+  },
+  {
+   "date": "2026-12-18",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "PHP Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in PHP. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, security restriction bypass, sensitive information disclosure…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/php-multiple-vulnerabilities_20261218"
+  },
   {
    "date": "2026-12-17",
    "region": "SG",
@@ -69,28 +102,6 @@
    "link": "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217"
   },
   {
-   "date": "2026-12-17",
-   "region": "CN",
-   "cat": "News",
-   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-   "desc": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
-  },
-  {
-   "date": "2026-12-17",
-   "region": "CN",
-   "cat": "News",
-   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-   "desc": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/belarus-silver-fox-china-malware"
-  },
-  {
    "date": "2026-12-16",
    "region": "SG",
    "cat": "Advisory",
@@ -100,39 +111,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-183"
-  },
-  {
-   "date": "2026-12-16",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Drupal Information Disclosure Vulnerability",
-   "desc": "A vulnerability has been identified in Drupal Core. A remote user can exploit this vulnerability to trigger sensitive information disclosure on the targeted system. Note: CVE-2026-142119 is being exploited in the wild. If JSON:API module…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217"
-  },
-  {
-   "date": "2026-12-16",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Mozilla Firefox Denial of Service Vulnerability",
-   "desc": "A vulnerability was identified in Mozilla Firefox. A remote attacker could exploit this vulnerability to trigger denial of service condition and security restriction bypass on the targeted system. Impact Denial of Service Security…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/mozilla-firefox-denial-of-service-vulnerability_20261217"
-  },
-  {
-   "date": "2026-12-16",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Apple Products Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in Apple Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261216"
   },
   {
    "date": "2026-12-14",
@@ -265,6 +243,28 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
+  },
+  {
+   "date": "2026-10-14",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases October 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
+  },
+  {
+   "date": "2026-09-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-141)",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260026.html"
   }
  ]
 }
