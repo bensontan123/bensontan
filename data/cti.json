@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:00:56.889Z",
+ "updated": "2026-12-18T00:00:54.407Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-151754 — Barracuda Email Security Gateway OS Command Injection Vulnerability",
      "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "MEDIUM",
+     "sev": "PENDING",
      "title": "CVE-2026-154269 — Drupal Core Missing Authorization Vulnerability",
      "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be…",
      "tags": [
@@ -32,7 +32,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-133146 — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
      "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service…",
      "tags": [
@@ -44,7 +44,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "HIGH",
+     "sev": "PENDING",
      "title": "CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
      "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
      "tags": [
@@ -57,7 +57,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "HIGH",
+     "sev": "PENDING",
      "title": "CVE-2022-26771 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
      "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
      "tags": [
@@ -75,7 +75,7 @@
    "items": [
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
      "tags": [
@@ -88,7 +88,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
      "tags": [
@@ -101,7 +101,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability",
      "desc": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
      "tags": [
@@ -114,7 +114,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-72898 — Metabase SQL Injection Vulnerability",
      "desc": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored…",
      "tags": [
@@ -127,7 +127,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-63077 — JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
      "desc": "JetBrains TeamCity contains a deserialization of untrusted data vulnerability that could allow unauthenticated remote code execution via the agent polling protocol.",
      "tags": [
@@ -145,7 +145,7 @@
    "items": [
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
      "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain…",
      "tags": [
@@ -158,7 +158,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
      "tags": [
@@ -171,7 +171,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "MEDIUM",
+     "sev": "PENDING",
      "title": "CVE-2025-4123 — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
      "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer…",
      "tags": [
@@ -205,66 +205,6 @@
       "EPSS 59.5%"
      ],
      "link": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
-    }
-   ]
-  },
-  {
-   "label": "High-severity CVEs just published (NVD)",
-   "items": [
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133381 — advisory",
-     "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-     "tags": [
-      "published 2026-12-08",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133381"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127430 — advisory",
-     "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127470 — advisory",
-     "desc": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127506 — advisory",
-     "desc": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127583 — advisory",
-     "desc": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
     }
    ]
   },
