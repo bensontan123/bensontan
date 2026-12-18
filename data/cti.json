@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:00:52.107Z",
+ "updated": "2026-12-18T20:00:52.969Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -199,14 +199,15 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
-     "title": "CVE-2026-140097 — Vite: Network-exposed development server permits remote code execution",
-     "desc": "Vite: Network-exposed development server permits remote code execution",
+     "title": "CVE-2026-142383 — Fortinet FortiWeb Path Traversal Vulnerability",
+     "desc": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
      "tags": [
-      "npm vite",
-      "published 2026-12-16",
-      "EPSS 59.5%"
+      "Fortinet FortiWeb",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 58.1%"
      ],
-     "link": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
     }
    ]
   },
@@ -276,6 +277,18 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "CVE-2026-61657 — zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+     "desc": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+     "tags": [
+      "maven io.github.ndsev:zserio-runtime",
+      "published 2026-12-18",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-m257-f4fp-gr9f"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "GHSA-w2xj-4v44-6rqr — plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
      "desc": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
      "tags": [
@@ -316,18 +329,6 @@
       "published 2026-12-17"
      ],
      "link": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-68540 — fulgur denial of service via quadratic style processing",
-     "desc": "fulgur denial of service via quadratic style processing",
-     "tags": [
-      "rust fulgur",
-      "published 2026-12-17",
-      "EPSS 0.7%"
-     ],
-     "link": "https://github.com/advisories/GHSA-v8x5-rchq-jr47"
     }
    ]
   },
