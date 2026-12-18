@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:00:53.572Z",
+ "updated": "2026-12-18T12:00:52.543Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -168,17 +168,6 @@
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-181"
   },
   {
-   "date": "2026-12-14",
-   "region": "IN",
-   "cat": "News",
-   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-   "desc": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
-  },
-  {
    "date": "2026-12-09",
    "region": "SG",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
+  },
+  {
+   "date": "2026-09-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-141)",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260026.html"
   }
  ]
 }
