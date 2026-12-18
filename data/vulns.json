@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:00:52.543Z",
+ "updated": "2026-12-18T13:00:51.774Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -615,6 +615,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148"
   },
   {
+   "id": "CVE-2026-138673",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri Anonim Şirketi SanalPosPRO PrestaShop Payment Module allows Authentication Bypass.\n\nThis issue affects SanalPosPRO PrestaShop Payment Module: from 10.1.0 before 10.1.1.",
+   "published": "2026-12-18",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138673"
+  },
+  {
    "id": "CVE-2026-127434",
    "origin": "NVD",
    "product": "",
@@ -627,20 +640,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
    "epss": 0.004
-  },
-  {
-   "id": "CVE-2026-137830",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
-   "published": "2026-12-08",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137830",
-   "epss": 0.009
   },
   {
    "id": "CVE-2026-133968",
