@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:00:52.969Z",
+ "updated": "2026-12-18T21:00:52.048Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,68 +7,65 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-151754 — Barracuda Email Security Gateway OS Command Injection Vulnerability",
-     "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+     "sev": "PENDING",
+     "title": "CVE-2026-152070 — Acronis Backup Improper Authorization Vulnerability",
+     "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
      "tags": [
-      "Barracuda Networks Email Security Gateway (ESG)",
-      "KEV added 2026-12-17",
-      "remediate by 2026-12-20",
-      "EPSS 2.3%"
+      "Acronis Acronis Backup",
+      "KEV added 2026-12-18",
+      "remediate by 2027-01-01",
+      "EPSS 0.1%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
     },
     {
      "cat": "KEV",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-154269 — Drupal Core Missing Authorization Vulnerability",
-     "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be…",
+     "sev": "PENDING",
+     "title": "CVE-2026-152079 — Acronis Backup OS Command Injection Vulnerability",
+     "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
      "tags": [
-      "Drupal Core",
-      "KEV added 2026-12-17",
-      "remediate by 2026-12-20",
-      "EPSS 0.6%"
+      "Acronis Acronis Backup",
+      "KEV added 2026-12-18",
+      "remediate by 2027-01-01",
+      "EPSS 0.8%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133146 — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-     "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service…",
+     "sev": "PENDING",
+     "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
+     "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
      "tags": [
-      "Ping Identity PingAM",
-      "KEV added 2026-12-17",
-      "remediate by 2026-12-20",
-      "EPSS 0.9%"
+      "Mitel MiCollab",
+      "KEV added 2026-12-18",
+      "remediate by 2026-12-21"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     },
     {
      "cat": "KEV",
-     "sev": "HIGH",
-     "title": "CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-     "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+     "sev": "PENDING",
+     "title": "CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+     "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful…",
      "tags": [
-      "Apple Multiple Products",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 2.2%"
+      "Mitel MiCollab",
+      "KEV added 2026-12-18",
+      "remediate by 2026-12-21"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
     },
     {
      "cat": "KEV",
-     "sev": "HIGH",
-     "title": "CVE-2022-26771 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-     "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+     "sev": "PENDING",
+     "title": "CVE-2026-146868 — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+     "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient…",
      "tags": [
-      "Apple Multiple Products",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 2.8%"
+      "Mitel MiCollab and MiVoice",
+      "KEV added 2026-12-18",
+      "remediate by 2026-12-21"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
     }
    ]
   },
@@ -148,19 +145,6 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
-     "title": "CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-     "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain…",
-     "tags": [
-      "Zyxel Multiple Firewalls",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 99.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
      "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
      "tags": [
@@ -170,19 +154,6 @@
       "EPSS 99.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "MEDIUM",
-     "title": "CVE-2025-4123 — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-     "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer…",
-     "tags": [
-      "Grafana Grafana",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-30",
-      "EPSS 98.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
     },
     {
      "cat": "EPSS",
@@ -198,16 +169,42 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-142383 — Fortinet FortiWeb Path Traversal Vulnerability",
-     "desc": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+     "sev": "MEDIUM",
+     "title": "CVE-2025-54249 — Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+     "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
      "tags": [
-      "Fortinet FortiWeb",
+      "Adobe Experience Manager",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-30",
+      "EPSS 25.8%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-86934 — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+     "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+     "tags": [
+      "Claris FileMaker Server",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 58.1%"
+      "EPSS 10.5%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "MEDIUM",
+     "title": "CVE-2025-4576 — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+     "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+     "tags": [
+      "Liferay Portal and DXP",
+      "KEV added 2026-12-16",
+      "remediate by 2026-12-19",
+      "EPSS 3.5%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
     }
    ]
   },
@@ -276,6 +273,18 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-93547 — Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+     "desc": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+     "tags": [
+      "maven com.vaadin:vaadin",
+      "published 2026-12-18",
+      "EPSS 0.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-7574-87vg-px7c"
+    },
+    {
+     "cat": "GHSA",
      "sev": "HIGH",
      "title": "CVE-2026-61657 — zserio-runtime: Denial of service via unchecked variable-size array preallocation",
      "desc": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
@@ -318,23 +327,22 @@
       "published 2026-12-18"
      ],
      "link": "https://github.com/advisories/GHSA-5948-5q78-cvg6"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-59872 — baserCMS Admin API SQL injection via unvalidated query conditions",
-     "desc": "baserCMS Admin API SQL injection via unvalidated query conditions",
-     "tags": [
-      "composer baserproject/basercms",
-      "published 2026-12-17"
-     ],
-     "link": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+     "desc": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command…",
+     "tags": [
+      "2026-12-18"
+     ],
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
@@ -384,16 +392,6 @@
       "2026-12-18"
      ],
      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-     "desc": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target…",
-     "tags": [
-      "2026-12-18"
-     ],
-     "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
     }
    ]
   }
