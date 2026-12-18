@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:00:52.048Z",
+ "updated": "2026-12-18T22:00:51.192Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -274,6 +274,18 @@
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
+     "title": "CVE-2026-91860 — Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+     "desc": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+     "tags": [
+      "maven com.vaadin:vaadin",
+      "published 2026-12-18",
+      "EPSS 0.5%"
+     ],
+     "link": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
      "title": "CVE-2026-93547 — Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
      "desc": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
      "tags": [
@@ -316,17 +328,6 @@
       "published 2026-12-18"
      ],
      "link": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-5948-5q78-cvg6 — pretalx: Stored Cross-Site Scripting in Organiser Backend",
-     "desc": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
-     "tags": [
-      "pip pretalx",
-      "published 2026-12-18"
-     ],
-     "link": "https://github.com/advisories/GHSA-5948-5q78-cvg6"
     }
    ]
   },
