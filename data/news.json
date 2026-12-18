@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:00:53.346Z",
+ "updated": "2026-12-18T19:00:52.107Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -48,6 +48,17 @@
   },
   {
    "date": "2026-12-18",
+   "region": "MY",
+   "cat": "News",
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "desc": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/italy-social-media-ban-children"
+  },
+  {
+   "date": "2026-12-18",
    "region": "KR",
    "cat": "News",
    "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
@@ -56,17 +67,6 @@
     "The Record"
    ],
    "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
-  },
-  {
-   "date": "2026-12-18",
-   "region": "KR",
-   "cat": "News",
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "desc": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
   },
   {
    "date": "2026-12-17",
