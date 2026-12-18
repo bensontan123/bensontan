@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:00:52.243Z",
+ "updated": "2026-12-18T10:00:53.572Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -45,6 +45,28 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218"
+  },
+  {
+   "date": "2026-12-18",
+   "region": "KR",
+   "cat": "News",
+   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "desc": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
+  },
+  {
+   "date": "2026-12-17",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Critical Vulnerabilities in PHP",
+   "desc": "Multiple critical vulnerabilities in PHP could be exploited to access sensitive information, modify data, execute arbitrary commands or execute code remotely. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-185"
   },
   {
    "date": "2026-12-17",
@@ -111,17 +133,6 @@
     "The Record"
    ],
    "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
-  },
-  {
-   "date": "2026-12-17",
-   "region": "CN",
-   "cat": "News",
-   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-   "desc": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/belarus-silver-fox-china-malware"
   },
   {
    "date": "2026-12-16",
@@ -221,17 +232,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
-  },
-  {
-   "date": "2026-12-08",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "December 2026 Monthly Patch",
-   "desc": "Microsoft has released security patches to address multiple vulnerabilities in their software and products.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-177"
   },
   {
    "date": "2026-12-01",
