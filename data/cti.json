@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:32:56.843Z",
+ "updated": "2026-12-18T04:01:03.176Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -209,66 +209,6 @@
    ]
   },
   {
-   "label": "High-severity CVEs just published (NVD)",
-   "items": [
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133381 — advisory",
-     "desc": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-     "tags": [
-      "published 2026-12-08",
-      "EPSS 0.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133381"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127430 — advisory",
-     "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127470 — advisory",
-     "desc": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127506 — advisory",
-     "desc": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127583 — advisory",
-     "desc": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
-    }
-   ]
-  },
-  {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
     {
@@ -336,6 +276,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+     "desc": "",
+     "tags": [
+      "2026-12-18"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33640"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
      "desc": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat…",
      "tags": [
@@ -382,16 +332,6 @@
       "2026-12-17"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Tenda Technology Co. HG15",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
     }
    ]
   }
