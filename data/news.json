@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-17T20:00:58.577Z",
+ "updated": "2026-12-18T02:01:02.273Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-17",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Active Exploitation of Vulnerability in Cisco Adaptive Security Appliance Software and Cisco Secure Firewall Threat Defense",
+   "desc": "Attackers are exploiting a critical vulnerability in Cisco Adaptive Security Appliance Software and Cisco Secure Firewall Threat Defense that could allow an unauthenticated remote attacker to execute arbitrary code on an affected device…",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-184"
+  },
   {
    "date": "2026-12-17",
    "region": "HK",
@@ -232,17 +243,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-177"
-  },
-  {
-   "date": "2026-12-06",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Critical Vulnerability in Apache Submarine",
-   "desc": "Attackers can exploit a critical vulnerability in Apache Submarine to bypass authentication controls and perform unauthorised operations. Users and administrators are advised to migrate to alternatives that are supported at the earliest…",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-176"
   },
   {
    "date": "2026-12-01",
