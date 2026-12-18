@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:00:51.774Z",
+ "updated": "2026-12-18T15:00:54.643Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Barracuda Networks Email Security Gateway (ESG)",
       "KEV added 2026-12-17",
       "remediate by 2026-12-20",
-      "EPSS 1.1%"
+      "EPSS 2.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
     },
@@ -26,7 +26,8 @@
      "tags": [
       "Drupal Core",
       "KEV added 2026-12-17",
-      "remediate by 2026-12-20"
+      "remediate by 2026-12-20",
+      "EPSS 0.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
     },
@@ -38,7 +39,8 @@
      "tags": [
       "Ping Identity PingAM",
       "KEV added 2026-12-17",
-      "remediate by 2026-12-20"
+      "remediate by 2026-12-20",
+      "EPSS 0.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
     },
@@ -51,7 +53,7 @@
       "Apple Multiple Products",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 1.9%"
+      "EPSS 2.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
     },
@@ -64,7 +66,7 @@
       "Apple Multiple Products",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 2.3%"
+      "EPSS 2.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
     }
@@ -152,7 +154,7 @@
       "Zyxel Multiple Firewalls",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 99.9%"
+      "EPSS 99.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
     },
@@ -165,7 +167,7 @@
       "Vercel Next.js",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 99.2%"
+      "EPSS 99.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
     },
@@ -178,7 +180,7 @@
       "Grafana Grafana",
       "KEV added 2026-12-16",
       "remediate by 2026-12-30",
-      "EPSS 98.8%"
+      "EPSS 98.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
     },
