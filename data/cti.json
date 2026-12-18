@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:00:58.879Z",
+ "updated": "2026-12-18T01:32:56.843Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -336,12 +336,12 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "Thank You Dr. J!, (Fri, Dec 18th)",
-     "desc": "Dr. Johannes Ullrich (Dr. J) will step down as Director of the Internet Storm Center on December 31, 2026, as many readers will have noticed from the diaries posted since the start of December. Throughout the month, current and former…",
+     "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+     "desc": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat…",
      "tags": [
       "2026-12-18"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33638"
+     "link": "https://isc.sans.edu/diary/rss/33636"
     },
     {
      "cat": "CISA",
