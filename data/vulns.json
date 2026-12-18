@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:21:34.373Z",
+ "updated": "2026-12-18T18:00:55.578Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -662,19 +662,32 @@
    "epss": 0.595
   },
   {
-   "id": "CVE-2026-69154",
+   "id": "GHSA-w2xj-4v44-6rqr",
    "origin": "GHSA",
-   "product": "npm coder.coder-remote",
-   "name": "Coder VS Code extension allowed workspace settings to trigger command execution",
-   "desc": "Coder VS Code extension allowed workspace settings to trigger command execution",
-   "published": "2026-12-15",
-   "cvss": 7.8,
+   "product": "actions getplumber/plumber",
+   "name": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+   "desc": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+   "published": "2026-12-18",
+   "cvss": 8.8,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
-   "ghsaId": "GHSA-9q2g-22gh-hmgg",
-   "epss": 0.002
+   "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
+   "ghsaId": "GHSA-w2xj-4v44-6rqr"
+  },
+  {
+   "id": "GHSA-5948-5q78-cvg6",
+   "origin": "GHSA",
+   "product": "pip pretalx",
+   "name": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+   "desc": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+   "published": "2026-12-18",
+   "cvss": 8.7,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
+   "ghsaId": "GHSA-5948-5q78-cvg6"
   },
   {
    "id": "CVE-2026-68540",
@@ -747,20 +760,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
    "ghsaId": "GHSA-rhpm-4qpj-gpx6"
-  },
-  {
-   "id": "CVE-2026-59718",
-   "origin": "GHSA",
-   "product": "pip vllm",
-   "name": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
-   "desc": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
-   "published": "2026-12-16",
-   "cvss": 6.5,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
-   "ghsaId": "GHSA-984c-w4rc-mv87"
   }
  ]
 }

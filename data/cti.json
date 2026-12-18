@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:00:54.643Z",
+ "updated": "2026-12-18T18:00:55.578Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,6 +276,39 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "GHSA-w2xj-4v44-6rqr — plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+     "desc": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+     "tags": [
+      "actions getplumber/plumber",
+      "published 2026-12-18"
+     ],
+     "link": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-fv8q-rwj8-2c55 — OpenRemote: Cross-Realm Syslog Information Disclosure",
+     "desc": "OpenRemote: Cross-Realm Syslog Information Disclosure",
+     "tags": [
+      "maven io.openremote:openremote-manager",
+      "published 2026-12-18"
+     ],
+     "link": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "GHSA-5948-5q78-cvg6 — pretalx: Stored Cross-Site Scripting in Organiser Backend",
+     "desc": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+     "tags": [
+      "pip pretalx",
+      "published 2026-12-18"
+     ],
+     "link": "https://github.com/advisories/GHSA-5948-5q78-cvg6"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2026-59872 — baserCMS Admin API SQL injection via unvalidated query conditions",
      "desc": "baserCMS Admin API SQL injection via unvalidated query conditions",
      "tags": [
@@ -295,40 +328,6 @@
       "EPSS 0.7%"
      ],
      "link": "https://github.com/advisories/GHSA-v8x5-rchq-jr47"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-fr98-mjq9-7jmj — AVideo: SSRF in encoder URL fetch after incomplete fix",
-     "desc": "AVideo: SSRF in encoder URL fetch after incomplete fix",
-     "tags": [
-      "composer wwbn/avideo",
-      "published 2026-12-17"
-     ],
-     "link": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-rhpm-4qpj-gpx6 — Graby: Stored cross-site scripting via ineffective HTML sanitization",
-     "desc": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
-     "tags": [
-      "composer j0k3r/graby",
-      "published 2026-12-17"
-     ],
-     "link": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133968 — MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-     "desc": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-     "tags": [
-      "pip monailabel",
-      "published 2026-12-16",
-      "EPSS 78.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
     }
    ]
   },
@@ -358,6 +357,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+     "desc": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a…",
+     "tags": [
+      "2026-12-18"
+     ],
+     "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "desc": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their…",
+     "tags": [
+      "2026-12-18"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
      "desc": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in…",
      "tags": [
@@ -374,26 +393,6 @@
       "2026-12-18"
      ],
      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-     "desc": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to…",
-     "tags": [
-      "2026-12-18"
-     ],
-     "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-     "desc": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests…",
-     "tags": [
-      "2026-12-18"
-     ],
-     "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
     }
    ]
   }
