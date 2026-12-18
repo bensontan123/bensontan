@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:00:52.930Z",
+ "updated": "2026-12-18T07:00:52.243Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -356,6 +356,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+     "desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published…",
+     "tags": [
+      "2026-12-18"
+     ],
+     "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+     "desc": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an…",
+     "tags": [
+      "2026-12-18"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
      "desc": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3)…",
      "tags": [
@@ -372,26 +392,6 @@
       "2026-12-18"
      ],
      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-     "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the…",
-     "tags": [
-      "2026-12-18"
-     ],
-     "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Inductive Automation Ignition",
-     "desc": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
     }
    ]
   }
