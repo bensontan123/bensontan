@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:00:47.783Z",
+ "updated": "2026-12-18T06:00:52.930Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -354,6 +354,36 @@
      "link": "https://isc.sans.edu/diary/rss/33636"
     },
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+     "desc": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3)…",
+     "tags": [
+      "2026-12-18"
+     ],
+     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+     "desc": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score…",
+     "tags": [
+      "2026-12-18"
+     ],
+     "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+     "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the…",
+     "tags": [
+      "2026-12-18"
+     ],
+     "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "Inductive Automation Ignition",
@@ -362,36 +392,6 @@
       "2026-12-17"
      ],
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Lantronix Inc. EDS5000",
-     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "DPS Telecom NetGuardian832-G5",
-     "desc": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "Crebri Technologies ERP",
-     "desc": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS…",
-     "tags": [
-      "2026-12-17"
-     ],
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
     }
    ]
   }
