@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:00:50.846Z",
+ "updated": "2026-12-19T16:01:11.045Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -369,6 +369,26 @@
      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
     },
     {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+     "desc": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code…",
+     "tags": [
+      "2026-12-19"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+     "desc": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+     "tags": [
+      "2026-12-19"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -377,26 +397,6 @@
       "2026-12-18"
      ],
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-     "desc": "",
-     "tags": [
-      "2026-12-18"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33640"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-     "desc": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat…",
-     "tags": [
-      "2026-12-18"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33636"
     }
    ]
   }
