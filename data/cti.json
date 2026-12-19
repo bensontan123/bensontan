@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:01:11.045Z",
+ "updated": "2026-12-19T17:00:51.948Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -371,12 +371,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
      "desc": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code…",
      "tags": [
       "2026-12-19"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
     },
     {
      "cat": "BleepingComputer",
