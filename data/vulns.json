@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:00:55.164Z",
+ "updated": "2026-12-19T00:00:54.144Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -639,21 +639,6 @@
    "epss": 0.03
   },
   {
-   "id": "CVE-2026-133968",
-   "origin": "GHSA",
-   "product": "pip monailabel",
-   "name": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-   "desc": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-   "published": "2026-12-16",
-   "cvss": null,
-   "severity": "CRITICAL",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
-   "ghsaId": "GHSA-qc22-rmgc-vg94",
-   "epss": 0.782
-  },
-  {
    "id": "GHSA-w2xj-4v44-6rqr",
    "origin": "GHSA",
    "product": "actions getplumber/plumber",
@@ -682,6 +667,20 @@
    "ghsaId": "GHSA-5948-5q78-cvg6"
   },
   {
+   "id": "CVE-2026-34583",
+   "origin": "GHSA",
+   "product": "npm terriajs-server",
+   "name": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+   "desc": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+   "published": "2026-12-18",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
+   "ghsaId": "GHSA-r86g-382c-jjp2"
+  },
+  {
    "id": "CVE-2026-61657",
    "origin": "GHSA",
    "product": "maven io.github.ndsev:zserio-runtime",
@@ -695,21 +694,6 @@
    "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
    "ghsaId": "GHSA-m257-f4fp-gr9f",
    "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-68540",
-   "origin": "GHSA",
-   "product": "rust fulgur",
-   "name": "fulgur denial of service via quadratic style processing",
-   "desc": "fulgur denial of service via quadratic style processing",
-   "published": "2026-12-17",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
-   "ghsaId": "GHSA-v8x5-rchq-jr47",
-   "epss": 0.007
   },
   {
    "id": "CVE-2026-59872",
@@ -726,32 +710,48 @@
    "ghsaId": "GHSA-w8m6-r35w-9xrq"
   },
   {
-   "id": "GHSA-rhpm-4qpj-gpx6",
+   "id": "GHSA-fv8q-rwj8-2c55",
    "origin": "GHSA",
-   "product": "composer j0k3r/graby",
-   "name": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
-   "desc": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
-   "published": "2026-12-17",
-   "cvss": 6.5,
+   "product": "maven io.openremote:openremote-manager",
+   "name": "OpenRemote: Cross-Realm Syslog Information Disclosure",
+   "desc": "OpenRemote: Cross-Realm Syslog Information Disclosure",
+   "published": "2026-12-18",
+   "cvss": 4.3,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
-   "ghsaId": "GHSA-rhpm-4qpj-gpx6"
+   "url": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55",
+   "ghsaId": "GHSA-fv8q-rwj8-2c55"
   },
   {
-   "id": "GHSA-fr98-mjq9-7jmj",
+   "id": "CVE-2026-120350",
    "origin": "GHSA",
-   "product": "composer wwbn/avideo",
-   "name": "AVideo: SSRF in encoder URL fetch after incomplete fix",
-   "desc": "AVideo: SSRF in encoder URL fetch after incomplete fix",
-   "published": "2026-12-17",
-   "cvss": 6.4,
+   "product": "npm @vaadin/rich-text-editor",
+   "name": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+   "desc": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+   "published": "2026-12-18",
+   "cvss": null,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj",
-   "ghsaId": "GHSA-fr98-mjq9-7jmj"
+   "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
+   "ghsaId": "GHSA-25pm-c39m-65gr",
+   "epss": 0.003
+  },
+  {
+   "id": "CVE-2026-91860",
+   "origin": "GHSA",
+   "product": "maven com.vaadin:vaadin",
+   "name": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+   "desc": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+   "published": "2026-12-18",
+   "cvss": null,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
+   "ghsaId": "GHSA-gwfx-7pfc-xg68",
+   "epss": 0.005
   }
  ]
 }

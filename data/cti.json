@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:00:55.164Z",
+ "updated": "2026-12-19T00:00:54.144Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -157,18 +157,6 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-133968 — MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-     "desc": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-     "tags": [
-      "pip monailabel",
-      "published 2026-12-16",
-      "EPSS 78.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
-    },
-    {
-     "cat": "EPSS",
      "sev": "MEDIUM",
      "title": "CVE-2025-54249 — Adobe Experience Manager Server-Side Request Forgery Vulnerability",
      "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
@@ -205,6 +193,17 @@
       "EPSS 3.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-152163 — advisory",
+     "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is…",
+     "tags": [
+      "published 2026-12-15",
+      "EPSS 3.0%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163"
     }
    ]
   },
@@ -273,6 +272,53 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-136173 — Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+     "desc": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+     "tags": [
+      "maven com.vaadin:vaadin",
+      "published 2026-12-18",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-120350 — Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+     "desc": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+     "tags": [
+      "npm @vaadin/rich-text-editor",
+      "published 2026-12-18",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-25pm-c39m-65gr"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-110737 — Vaadin Flow push endpoint permits cross-origin reads",
+     "desc": "Vaadin Flow push endpoint permits cross-origin reads",
+     "tags": [
+      "maven com.vaadin:vaadin",
+      "published 2026-12-18",
+      "EPSS 0.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-34583 — TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+     "desc": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+     "tags": [
+      "npm terriajs-server",
+      "published 2026-12-18"
+     ],
+     "link": "https://github.com/advisories/GHSA-r86g-382c-jjp2"
+    },
+    {
+     "cat": "GHSA",
      "sev": "MEDIUM",
      "title": "CVE-2026-91860 — Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
      "desc": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
@@ -282,52 +328,6 @@
       "EPSS 0.5%"
      ],
      "link": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-93547 — Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
-     "desc": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
-     "tags": [
-      "maven com.vaadin:vaadin",
-      "published 2026-12-18",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-7574-87vg-px7c"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-61657 — zserio-runtime: Denial of service via unchecked variable-size array preallocation",
-     "desc": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
-     "tags": [
-      "maven io.github.ndsev:zserio-runtime",
-      "published 2026-12-18",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-m257-f4fp-gr9f"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "GHSA-w2xj-4v44-6rqr — plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-     "desc": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-     "tags": [
-      "actions getplumber/plumber",
-      "published 2026-12-18"
-     ],
-     "link": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-fv8q-rwj8-2c55 — OpenRemote: Cross-Realm Syslog Information Disclosure",
-     "desc": "OpenRemote: Cross-Realm Syslog Information Disclosure",
-     "tags": [
-      "maven io.openremote:openremote-manager",
-      "published 2026-12-18"
-     ],
-     "link": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55"
     }
    ]
   },
