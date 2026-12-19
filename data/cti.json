@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:02:10.757Z",
+ "updated": "2026-12-19T15:00:50.846Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Acronis Acronis Backup",
       "KEV added 2026-12-18",
       "remediate by 2027-01-01",
-      "EPSS 0.1%"
+      "EPSS 0.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
     },
@@ -27,7 +27,7 @@
       "Acronis Acronis Backup",
       "KEV added 2026-12-18",
       "remediate by 2027-01-01",
-      "EPSS 0.8%"
+      "EPSS 3.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
     },
@@ -39,7 +39,8 @@
      "tags": [
       "Mitel MiCollab",
       "KEV added 2026-12-18",
-      "remediate by 2026-12-21"
+      "remediate by 2026-12-21",
+      "EPSS 3.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     },
@@ -51,7 +52,8 @@
      "tags": [
       "Mitel MiCollab",
       "KEV added 2026-12-18",
-      "remediate by 2026-12-21"
+      "remediate by 2026-12-21",
+      "EPSS 1.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
     },
@@ -63,7 +65,8 @@
      "tags": [
       "Mitel MiCollab and MiVoice",
       "KEV added 2026-12-18",
-      "remediate by 2026-12-21"
+      "remediate by 2026-12-21",
+      "EPSS 2.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
     }
@@ -183,27 +186,28 @@
     },
     {
      "cat": "EPSS",
-     "sev": "MEDIUM",
-     "title": "CVE-2025-4576 — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-     "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-143945 — Node.js: V8's JSON parser has a use-after-free",
+     "desc": "Node.js: V8's JSON parser has a use-after-free",
      "tags": [
-      "Liferay Portal and DXP",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 3.5%"
+      "npm node",
+      "published 2026-12-17",
+      "EPSS 4.8%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+     "link": "https://github.com/advisories/GHSA-x786-6gw9-p85p"
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-152163 — advisory",
-     "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is…",
+     "sev": "HIGH",
+     "title": "CVE-2026-152079 — Acronis Backup OS Command Injection Vulnerability",
+     "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
      "tags": [
-      "published 2026-12-15",
-      "EPSS 3.0%"
+      "Acronis Acronis Backup",
+      "KEV added 2026-12-18",
+      "remediate by 2027-01-01",
+      "EPSS 3.5%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
     }
    ]
   },
@@ -217,7 +221,7 @@
      "desc": "A privilege escalation flaw was found in the Security Profiles Operator (SPO) when installed through Operator Lifecycle Manager v0 (OLMv0) on clusters where OLMv0 role aggregation is enabled. Through the role-aggregation behavior described in CVE-2026-133354, a user holding namespace-scoped edit or…",
      "tags": [
       "published 2026-12-15",
-      "EPSS 0.7%"
+      "EPSS 0.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152749"
     },
