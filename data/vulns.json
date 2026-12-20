@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:00:49.180Z",
+ "updated": "2026-12-20T14:00:53.063Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -521,20 +521,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-80468",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
-   "published": "2026-12-10",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
-   "epss": 0.007
-  },
-  {
    "id": "CVE-2026-125148",
    "origin": "NVD",
    "product": "",
@@ -646,6 +632,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154719",
    "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-154822",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to…",
+   "published": "2026-12-17",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822",
+   "epss": 0.011
   },
   {
    "id": "GHSA-w2xj-4v44-6rqr",
