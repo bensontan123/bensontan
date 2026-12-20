@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:01:11.371Z",
+ "updated": "2026-12-20T22:00:48.950Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -423,18 +423,30 @@
    "epss": 0.017
   },
   {
-   "id": "CVE-2026-152749",
+   "id": "CVE-2026-156190",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "A privilege escalation flaw was found in the Security Profiles Operator (SPO) when installed through Operator Lifecycle Manager v0 (OLMv0) on clusters where OLMv0 role aggregation is enabled. Through the role-aggregation behavior described in CVE-2026-133354, a user holding namespace-scoped edit or…",
-   "published": "2026-12-15",
-   "cvss": 9.9,
+   "desc": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did not respond in any…",
+   "published": "2026-12-20",
+   "cvss": 10,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152749",
-   "epss": 0.008
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190"
+  },
+  {
+   "id": "CVE-2026-156192",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was contacted early…",
+   "published": "2026-12-20",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192"
   },
   {
    "id": "CVE-2026-127430",
@@ -491,20 +503,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583",
    "epss": 0.006
-  },
-  {
-   "id": "CVE-2026-154329",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using its own cluster-wide privileges without…",
-   "published": "2026-12-16",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329",
-   "epss": 0.011
   },
   {
    "id": "CVE-2026-154632",
