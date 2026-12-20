@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:00:48.645Z",
+ "updated": "2026-12-20T21:01:11.371Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -521,20 +521,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-125148",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
-   "published": "2026-12-17",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
-   "epss": 0.018
-  },
-  {
    "id": "CVE-2026-128891",
    "origin": "NVD",
    "product": "",
@@ -547,6 +533,34 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891",
    "epss": 0.008
+  },
+  {
+   "id": "CVE-2026-108370",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
+   "published": "2026-12-20",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370",
+   "epss": 0.008
+  },
+  {
+   "id": "CVE-2026-127465",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Vulnerability in the OpenGrok product of Oracle Open Source Projects.   The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok.  Successful attacks of this vulnerability can result in…",
+   "published": "2026-12-20",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-143945",
@@ -632,20 +646,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154719",
    "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-154822",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to…",
-   "published": "2026-12-17",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822",
-   "epss": 0.011
   },
   {
    "id": "GHSA-w2xj-4v44-6rqr",
