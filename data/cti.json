@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:00:50.431Z",
+ "updated": "2026-12-20T17:00:51.652Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -349,6 +349,26 @@
      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
     },
     {
+     "cat": "The Record",
+     "sev": "NEWS",
+     "title": "Senate approves FISA renewal, sending it to Trump",
+     "desc": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+     "tags": [
+      "2026-12-20"
+     ],
+     "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
+    },
+    {
+     "cat": "The Record",
+     "sev": "NEWS",
+     "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+     "desc": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+     "tags": [
+      "2026-12-20"
+     ],
+     "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -377,26 +397,6 @@
       "2026-12-19"
      ],
      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-     "desc": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code…",
-     "tags": [
-      "2026-12-19"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-     "desc": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.",
-     "tags": [
-      "2026-12-19"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
     }
    ]
   }
