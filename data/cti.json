@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:00:48.645Z",
+ "updated": "2026-12-20T16:00:50.431Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,6 +339,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+     "desc": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+     "tags": [
+      "2026-12-20"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -387,16 +397,6 @@
       "2026-12-19"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command…",
-     "tags": [
-      "2026-12-18"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     }
    ]
   }
