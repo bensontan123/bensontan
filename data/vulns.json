@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:00:53.063Z",
+ "updated": "2026-12-20T15:00:48.645Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -80,7 +80,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-   "epss": 0.024
+   "epss": 0.027
   },
   {
    "id": "CVE-2026-58073",
@@ -131,7 +131,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-   "epss": 0.995
+   "epss": 0.997
   },
   {
    "id": "CVE-2026-86934",
@@ -420,7 +420,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-   "epss": 0.016
+   "epss": 0.017
   },
   {
    "id": "CVE-2026-152749",
@@ -504,7 +504,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329",
-   "epss": 0.01
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-154632",

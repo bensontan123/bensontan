@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:00:49.180Z",
+ "updated": "2026-12-20T15:00:48.645Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -154,7 +154,7 @@
       "Vercel Next.js",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 99.5%"
+      "EPSS 99.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
     },
