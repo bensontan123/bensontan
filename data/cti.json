@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:00:52.296Z",
+ "updated": "2026-12-21T11:00:52.754Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -337,6 +337,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+     "desc": "",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33642"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
@@ -385,16 +395,6 @@
       "2026-12-20"
      ],
      "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-     "desc": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the…",
-     "tags": [
-      "2026-12-19"
-     ],
-     "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
     }
    ]
   }
