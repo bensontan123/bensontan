@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:00:52.794Z",
+ "updated": "2026-12-21T14:00:54.831Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -359,6 +359,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+     "desc": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows…",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+     "desc": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API…",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
      "desc": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android…",
      "tags": [
@@ -375,26 +395,6 @@
       "2026-12-21"
      ],
      "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-     "desc": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations…",
-     "tags": [
-      "2026-12-21"
-     ],
-     "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Nestlé data breach exposed information of 1 million accounts",
-     "desc": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts.",
-     "tags": [
-      "2026-12-21"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
     }
    ]
   }
