@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:42:13.496Z",
+ "updated": "2026-12-21T19:00:51.207Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -423,20 +423,6 @@
    "epss": 0.017
   },
   {
-   "id": "CVE-2026-156192",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was contacted early…",
-   "published": "2026-12-20",
-   "cvss": 10,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192",
-   "epss": 0.012
-  },
-  {
    "id": "CVE-2026-127430",
    "origin": "NVD",
    "product": "",
@@ -507,34 +493,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-128891",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded '%s' placeholder.",
-   "published": "2026-12-18",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891",
-   "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-108370",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
-   "published": "2026-12-20",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-127465",
    "origin": "NVD",
    "product": "",
@@ -561,19 +519,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
    "epss": 0.004
-  },
-  {
-   "id": "CVE-2026-156532",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "OpenPanel before 3.16.2 decodes images fetched from caller-supplied URLs in its unauthenticated /misc/og and /misc/favicon endpoints with sharp (libvips), which selects its decoder by magic bytes despite a Content-Type check. Remote attackers can serve crafted images that trigger libvips memory…",
-   "published": "2026-12-21",
-   "cvss": 9.5,
-   "severity": "CRITICAL",
-   "vector": "Network / High / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156532"
   },
   {
    "id": "CVE-2026-156530",
@@ -615,6 +560,62 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151898",
    "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-151623",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be…",
+   "published": "2026-12-15",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
+   "epss": 0.011
+  },
+  {
+   "id": "CVE-2026-152163",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is…",
+   "published": "2026-12-15",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163",
+   "epss": 0.03
+  },
+  {
+   "id": "CVE-2026-154719",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can send a crafted JSON request body that is interpolated into sql or passed to…",
+   "published": "2026-12-17",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154719",
+   "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-154822",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to…",
+   "published": "2026-12-17",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822",
+   "epss": 0.011
   },
   {
    "id": "GHSA-w2xj-4v44-6rqr",
