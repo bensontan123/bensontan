@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:00:48.950Z",
+ "updated": "2026-12-21T03:00:56.508Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -337,6 +337,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+     "desc": "",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33642"
+    },
+    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -385,16 +395,6 @@
       "2026-12-19"
      ],
      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited…",
-     "tags": [
-      "2026-12-19"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
     }
    ]
   }

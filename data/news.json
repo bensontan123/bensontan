@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-20T17:00:51.652Z",
+ "updated": "2026-12-21T03:00:56.508Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-21",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "ChromeOS Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in ChromeOS. A remote attacker could exploit some of these vulnerabilities to trigger security restriction bypass, sensitive information disclosure and remote code execution on the targeted system…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261221"
+  },
+  {
+   "date": "2026-12-21",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "SonicWall SMA1000 Series Products Security Restriction Bypass Vulnerability",
+   "desc": "A vulnerability was identified in SonicWall SMA1000 Series Products. A remote attacker could exploit this vulnerability to trigger security restriction bypass on the targeted system. Note: CVE-2026-152654 is being scattered exploited. The…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/sonicwall-sma1000-series-products-security-restriction-bypass-vulnerability_20261221"
+  },
+  {
+   "date": "2026-12-21",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Ruckus Products Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Ruckus products. A remote attacker could exploit some of these vulnerabilities to trigger elevation of privilege, security restriction bypass, sensitive information disclosure, remote code…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/ruckus-products-multiple-vulnerabilities_20261221"
+  },
   {
    "date": "2026-12-19",
    "region": "JP",
@@ -100,39 +133,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/cisco-products-multiple-vulnerabilities_20261217"
-  },
-  {
-   "date": "2026-12-17",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "F5 BIG-IP Remote Code Execution Vulnerability",
-   "desc": "A vulnerability was identified in F5 BIG-IP. A remote attacker could exploit this vulnerability to trigger denial of service condition, remote code execution and data manipulation on the targeted system. Note: CVE-2026-142119 is being…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/f5-big-ip-remote-code-execution-vulnerability_20261217"
-  },
-  {
-   "date": "2026-12-17",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "GitLab Remote Code Execution Vulnerability",
-   "desc": "A vulnerability was identified in GitLab. A remote attacker could exploit this vulnerability to trigger remote code execution on the targeted system. Impact Remote Code Execution System / Technologies affected GitLab Community Edition (CE)…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/gitlab-remote-code-execution-vulnerability_20261217"
-  },
-  {
-   "date": "2026-12-17",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "IBM WebSphere Products Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in IBM WebSphere Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition and sensitive information disclosure on the targeted system. Impact…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261217"
   },
   {
    "date": "2026-12-16",
