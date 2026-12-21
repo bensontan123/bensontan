@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:00:53.125Z",
+ "updated": "2026-12-21T15:42:13.496Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -218,17 +218,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-156190 — advisory",
-     "desc": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did not respond in any…",
-     "tags": [
-      "published 2026-12-20",
-      "EPSS 2.9%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-156192 — advisory",
      "desc": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was contacted early…",
      "tags": [
@@ -269,12 +258,34 @@
       "EPSS 1.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-127583 — advisory",
+     "desc": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation…",
+     "tags": [
+      "published 2026-12-15",
+      "EPSS 0.6%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-59182 — ShellHub passes untrusted environment variables into SSH sessions",
+     "desc": "ShellHub passes untrusted environment variables into SSH sessions",
+     "tags": [
+      "go github.com/shellhub-io/shellhub",
+      "published 2026-12-21"
+     ],
+     "link": "https://github.com/advisories/GHSA-22pj-m7g6-rh43"
+    },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
@@ -321,17 +332,6 @@
       "EPSS 0.2%"
      ],
      "link": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-34583 — TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
-     "desc": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
-     "tags": [
-      "npm terriajs-server",
-      "published 2026-12-18"
-     ],
-     "link": "https://github.com/advisories/GHSA-r86g-382c-jjp2"
     }
    ]
   },
@@ -357,6 +357,16 @@
       "2026-12-21"
      ],
      "link": "https://isc.sans.edu/diary/rss/33642"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+     "desc": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job…",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
     },
     {
      "cat": "The Hacker News",
@@ -387,16 +397,6 @@
       "2026-12-21"
      ],
      "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Your Post-Quantum Migration Needs Five Deadlines",
-     "desc": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical…",
-     "tags": [
-      "2026-12-21"
-     ],
-     "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
     }
    ]
   }
