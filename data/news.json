@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:00:51.056Z",
+ "updated": "2026-12-21T17:01:12.601Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -111,17 +111,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218"
-  },
-  {
-   "date": "2026-12-18",
-   "region": "MY",
-   "cat": "News",
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "desc": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/italy-social-media-ban-children"
   },
   {
    "date": "2026-12-17",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
+  },
+  {
+   "date": "2026-09-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-141)",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260026.html"
   }
  ]
 }
