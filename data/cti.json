@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:00:52.754Z",
+ "updated": "2026-12-21T12:00:56.928Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -359,6 +359,16 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "European railway operator Eurostar discloses data breach",
+     "desc": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
      "desc": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing…",
      "tags": [
@@ -385,16 +395,6 @@
       "2026-12-20"
      ],
      "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
-    },
-    {
-     "cat": "The Record",
-     "sev": "NEWS",
-     "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-     "desc": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
-     "tags": [
-      "2026-12-20"
-     ],
-     "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
     }
    ]
   }
