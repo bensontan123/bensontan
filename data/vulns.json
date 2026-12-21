@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:00:57.401Z",
+ "updated": "2026-12-21T15:00:53.125Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -10,8 +10,8 @@
  "catalogCount": 1861,
  "counts": {
   "kev": 24,
-  "nvd": 15,
-  "ghsa": 9
+  "nvd": 14,
+  "ghsa": 10
  },
  "items": [
   {
@@ -47,6 +47,23 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
    "epss": 0.021
+  },
+  {
+   "id": "CVE-2026-155111",
+   "origin": "KEV",
+   "product": "Mitel MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful…",
+   "kevAdded": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "published": "2026-12-18",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+   "epss": 0.018
   },
   {
    "id": "CVE-2024-3157",
@@ -165,7 +182,7 @@
    "vector": "Network / High / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-   "epss": 0.031
+   "epss": 0.041
   },
   {
    "id": "CVE-2026-58072",
@@ -199,7 +216,7 @@
    "vector": "Local / Low / None",
    "cvssVersion": "3.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-   "epss": 0.008
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-152079",
@@ -233,7 +250,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-   "epss": 0.032
+   "epss": 0.033
   },
   {
    "id": "CVE-2026-41225",
@@ -251,23 +268,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
    "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-155111",
-   "origin": "KEV",
-   "product": "Mitel MiCollab",
-   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-   "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful…",
-   "kevAdded": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "published": "2026-12-18",
-   "cvss": 8.1,
-   "severity": "HIGH",
-   "vector": "Network / High / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-   "epss": 0.016
   },
   {
    "id": "CVE-2026-155117",
@@ -433,7 +433,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190",
+   "epss": 0.029
   },
   {
    "id": "CVE-2026-156192",
@@ -446,7 +447,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192",
+   "epss": 0.012
   },
   {
    "id": "CVE-2026-127430",
@@ -488,7 +490,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506",
-   "epss": 0.008
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-127583",
@@ -558,22 +560,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
-   "epss": 0.005
-  },
-  {
-   "id": "CVE-2026-143945",
-   "origin": "GHSA",
-   "product": "npm node",
-   "name": "Node.js: V8's JSON parser has a use-after-free",
-   "desc": "Node.js: V8's JSON parser has a use-after-free",
-   "published": "2026-12-17",
-   "cvss": 9.8,
-   "severity": "CRITICAL",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
-   "ghsaId": "GHSA-x786-6gw9-p85p",
-   "epss": 0.048
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-127434",
@@ -630,20 +617,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163",
    "epss": 0.03
-  },
-  {
-   "id": "CVE-2026-154719",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can send a crafted JSON request body that is interpolated into sql or passed to…",
-   "published": "2026-12-17",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154719",
-   "epss": 0.009
   },
   {
    "id": "GHSA-w2xj-4v44-6rqr",
@@ -731,6 +704,20 @@
    "ghsaId": "GHSA-fv8q-rwj8-2c55"
   },
   {
+   "id": "CVE-2024-52808",
+   "origin": "GHSA",
+   "product": "go github.com/mindersec/minder",
+   "name": "Minder emails have HTML injection through organization names",
+   "desc": "Minder emails have HTML injection through organization names",
+   "published": "2026-12-21",
+   "cvss": null,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw",
+   "ghsaId": "GHSA-v4w4-w6jm-frqw"
+  },
+  {
    "id": "CVE-2026-120350",
    "origin": "GHSA",
    "product": "npm @vaadin/rich-text-editor",
@@ -759,6 +746,21 @@
    "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
    "ghsaId": "GHSA-gwfx-7pfc-xg68",
    "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-93547",
+   "origin": "GHSA",
+   "product": "maven com.vaadin:vaadin",
+   "name": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+   "desc": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+   "published": "2026-12-18",
+   "cvss": null,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-7574-87vg-px7c",
+   "ghsaId": "GHSA-7574-87vg-px7c",
+   "epss": 0.004
   }
  ]
 }

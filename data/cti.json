@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:00:54.831Z",
+ "updated": "2026-12-21T15:00:53.125Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Acronis Acronis Backup",
       "KEV added 2026-12-18",
       "remediate by 2027-01-01",
-      "EPSS 0.8%"
+      "EPSS 1.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
     },
@@ -40,7 +40,7 @@
       "Mitel MiCollab",
       "KEV added 2026-12-18",
       "remediate by 2026-12-21",
-      "EPSS 3.1%"
+      "EPSS 4.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     },
@@ -187,14 +187,15 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
-     "title": "CVE-2026-143945 — Node.js: V8's JSON parser has a use-after-free",
-     "desc": "Node.js: V8's JSON parser has a use-after-free",
+     "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
+     "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
      "tags": [
-      "npm node",
-      "published 2026-12-17",
-      "EPSS 4.8%"
+      "Mitel MiCollab",
+      "KEV added 2026-12-18",
+      "remediate by 2026-12-21",
+      "EPSS 4.1%"
      ],
-     "link": "https://github.com/advisories/GHSA-x786-6gw9-p85p"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     },
     {
      "cat": "EPSS",
@@ -220,7 +221,8 @@
      "title": "CVE-2026-156190 — advisory",
      "desc": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did not respond in any…",
      "tags": [
-      "published 2026-12-20"
+      "published 2026-12-20",
+      "EPSS 2.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190"
     },
@@ -230,7 +232,8 @@
      "title": "CVE-2026-156192 — advisory",
      "desc": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was contacted early…",
      "tags": [
-      "published 2026-12-20"
+      "published 2026-12-20",
+      "EPSS 1.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192"
     },
@@ -263,7 +266,7 @@
      "desc": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to…",
      "tags": [
       "published 2026-12-15",
-      "EPSS 0.8%"
+      "EPSS 1.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
     }
@@ -272,6 +275,17 @@
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2024-52808 — Minder emails have HTML injection through organization names",
+     "desc": "Minder emails have HTML injection through organization names",
+     "tags": [
+      "go github.com/mindersec/minder",
+      "published 2026-12-21"
+     ],
+     "link": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw"
+    },
     {
      "cat": "GHSA",
      "sev": "LOW",
@@ -318,18 +332,6 @@
       "published 2026-12-18"
      ],
      "link": "https://github.com/advisories/GHSA-r86g-382c-jjp2"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-91860 — Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
-     "desc": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
-     "tags": [
-      "maven com.vaadin:vaadin",
-      "published 2026-12-18",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68"
     }
    ]
   },
