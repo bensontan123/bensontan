@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:00:56.928Z",
+ "updated": "2026-12-21T13:00:52.794Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,12 +339,42 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+     "desc": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33644"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
      "desc": "",
      "tags": [
       "2026-12-21"
      ],
      "link": "https://isc.sans.edu/diary/rss/33642"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+     "desc": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android…",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Your Post-Quantum Migration Needs Five Deadlines",
+     "desc": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical…",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
     },
     {
      "cat": "The Hacker News",
@@ -359,42 +389,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "European railway operator Eurostar discloses data breach",
-     "desc": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.",
+     "title": "Nestlé data breach exposed information of 1 million accounts",
+     "desc": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts.",
      "tags": [
       "2026-12-21"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-     "desc": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing…",
-     "tags": [
-      "2026-12-21"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-     "desc": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
-     "tags": [
-      "2026-12-20"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
-    },
-    {
-     "cat": "The Record",
-     "sev": "NEWS",
-     "title": "Senate approves FISA renewal, sending it to Trump",
-     "desc": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
-     "tags": [
-      "2026-12-20"
-     ],
-     "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
+     "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
     }
    ]
   }
