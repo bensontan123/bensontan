@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:00:51.207Z",
+ "updated": "2026-12-21T20:00:52.266Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -632,20 +632,6 @@
    "ghsaId": "GHSA-w2xj-4v44-6rqr"
   },
   {
-   "id": "GHSA-5948-5q78-cvg6",
-   "origin": "GHSA",
-   "product": "pip pretalx",
-   "name": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
-   "desc": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
-   "published": "2026-12-18",
-   "cvss": 8.7,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
-   "ghsaId": "GHSA-5948-5q78-cvg6"
-  },
-  {
    "id": "CVE-2026-34583",
    "origin": "GHSA",
    "product": "npm terriajs-server",
@@ -673,6 +659,21 @@
    "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
    "ghsaId": "GHSA-m257-f4fp-gr9f",
    "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-139877",
+   "origin": "GHSA",
+   "product": "npm mysql2",
+   "name": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+   "desc": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+   "published": "2026-12-21",
+   "cvss": 7.4,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9",
+   "ghsaId": "GHSA-f763-mv98-7rv9",
+   "epss": 0.008
   },
   {
    "id": "GHSA-fv8q-rwj8-2c55",

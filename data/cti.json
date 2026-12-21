@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:00:51.207Z",
+ "updated": "2026-12-21T20:00:52.266Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,18 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-139877 — mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+     "desc": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+     "tags": [
+      "npm mysql2",
+      "published 2026-12-21",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-f763-mv98-7rv9"
+    },
+    {
+     "cat": "GHSA",
      "sev": "MEDIUM",
      "title": "CVE-2026-59182 — ShellHub passes untrusted environment variables into SSH sessions",
      "desc": "ShellHub passes untrusted environment variables into SSH sessions",
@@ -320,18 +332,6 @@
       "EPSS 0.3%"
      ],
      "link": "https://github.com/advisories/GHSA-25pm-c39m-65gr"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-110737 — Vaadin Flow push endpoint permits cross-origin reads",
-     "desc": "Vaadin Flow push endpoint permits cross-origin reads",
-     "tags": [
-      "maven com.vaadin:vaadin",
-      "published 2026-12-18",
-      "EPSS 0.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw"
     }
    ]
   },

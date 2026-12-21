@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:00:51.207Z",
+ "updated": "2026-12-21T20:00:52.266Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -67,6 +67,17 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+  },
+  {
+   "date": "2026-12-21",
+   "region": "CN",
+   "cat": "News",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "desc": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.",
+   "tags": [
+    "BleepingComputer"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
   },
   {
    "date": "2026-12-19",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
-  },
-  {
-   "date": "2026-10-14",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases October 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260031.html"
   }
  ]
 }
