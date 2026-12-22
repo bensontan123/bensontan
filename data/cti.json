@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:00:56.310Z",
+ "updated": "2026-12-22T20:00:54.453Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
      "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-145459 — Apple iOS and iPadOS SQL Injection Vulnerability",
      "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
      "tags": [
@@ -278,62 +278,62 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-145165 — domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
-     "desc": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "title": "CVE-2026-150361 — zeep: XML Signature Wrapping in WS-Security signature verification",
+     "desc": "zeep: XML Signature Wrapping in WS-Security signature verification",
      "tags": [
-      "npm domutils",
+      "pip zeep",
       "published 2026-12-22",
-      "EPSS 1.4%"
+      "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-42h4-gpjh-8xhf"
+     "link": "https://github.com/advisories/GHSA-26xg-pprf-xrpv"
     },
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-145168 — domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "desc": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-     "tags": [
-      "npm domutils",
-      "published 2026-12-22",
-      "EPSS 1.0%"
-     ],
-     "link": "https://github.com/advisories/GHSA-qx47-vpjg-465w"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-145167 — domutils: Deeply nested documents overflow the call stack during text extraction",
-     "desc": "domutils: Deeply nested documents overflow the call stack during text extraction",
+     "sev": "HIGH",
+     "title": "CVE-2026-145164 — domutils: Nested feed items multiply media objects in getFeed()",
+     "desc": "domutils: Nested feed items multiply media objects in getFeed()",
      "tags": [
       "npm domutils",
       "published 2026-12-22",
       "EPSS 1.1%"
      ],
-     "link": "https://github.com/advisories/GHSA-f3vc-4w2g-4762"
+     "link": "https://github.com/advisories/GHSA-67qx-9g9r-35qr"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-145166 — domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
-     "desc": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "title": "CVE-2026-129313 — @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+     "desc": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
      "tags": [
-      "npm domutils",
+      "npm @enclave-vm/core",
       "published 2026-12-22",
-      "EPSS 1.0%"
+      "EPSS 0.7%"
      ],
-     "link": "https://github.com/advisories/GHSA-5pwf-qwq7-cwxj"
+     "link": "https://github.com/advisories/GHSA-5hp9-7522-fv96"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-145158 — domutils: Comparing the positions of deeply nested nodes takes quadratic time",
-     "desc": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "title": "CVE-2026-145156 — sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of…",
+     "desc": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
      "tags": [
-      "npm domutils",
+      "npm sanitize-html",
       "published 2026-12-22",
-      "EPSS 0.9%"
+      "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-pvqx-4ghw-x6gp"
+     "link": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-102648 — OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+     "desc": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+     "tags": [
+      "maven org.openidentityplatform.opendj:opendj-dsml-servlet",
+      "published 2026-12-22",
+      "EPSS 0.8%"
+     ],
+     "link": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7"
     }
    ]
   },
