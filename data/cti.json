@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:00:55.886Z",
+ "updated": "2026-12-22T07:01:06.059Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -341,16 +341,6 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-     "desc": "",
-     "tags": [
-      "2026-12-22"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33646"
-    },
-    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -381,24 +371,34 @@
      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-     "desc": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
+     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+     "desc": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the…",
      "tags": [
       "2026-12-21"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33644"
+     "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-     "desc": "",
+     "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+     "desc": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the…",
      "tags": [
       "2026-12-21"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33642"
+     "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+     "desc": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins…",
+     "tags": [
+      "2026-12-21"
+     ],
+     "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
     }
    ]
   }
