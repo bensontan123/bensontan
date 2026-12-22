@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:57:03.749Z",
+ "updated": "2026-12-22T17:00:57.505Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -506,6 +506,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599"
   },
   {
+   "id": "CVE-2026-156546",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the namespace it lives in. An authenticated user who holds…",
+   "published": "2026-12-22",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546"
+  },
+  {
    "id": "CVE-2026-147724",
    "origin": "NVD",
    "product": "",
@@ -546,19 +559,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-157312",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer…",
-   "published": "2026-12-22",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157312"
   },
   {
    "id": "CVE-2026-151302",
