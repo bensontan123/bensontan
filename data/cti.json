@@ -1,10 +1,36 @@
 {
- "updated": "2026-12-22T15:57:03.749Z",
+ "updated": "2026-12-22T19:00:56.310Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
    "label": "Newly exploited — latest CISA KEV additions",
    "items": [
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+     "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+     "tags": [
+      "ServiceNow ServiceNow AI Platform",
+      "KEV added 2026-12-22",
+      "remediate by 2026-12-25",
+      "EPSS 1.6%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+     "cat": "KEV",
+     "sev": "PENDING",
+     "title": "CVE-2026-145459 — Apple iOS and iPadOS SQL Injection Vulnerability",
+     "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+     "tags": [
+      "Apple iOS and iPadOS",
+      "KEV added 2026-12-22",
+      "remediate by 2026-12-25",
+      "EPSS 0.4%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
     {
      "cat": "KEV",
      "sev": "HIGH",
@@ -43,32 +69,6 @@
       "EPSS 3.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
-    },
-    {
-     "cat": "KEV",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-     "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful…",
-     "tags": [
-      "Mitel MiCollab",
-      "KEV added 2026-12-18",
-      "remediate by 2026-12-21",
-      "EPSS 1.4%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
-    },
-    {
-     "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-146868 — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-     "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient…",
-     "tags": [
-      "Mitel MiCollab and MiVoice",
-      "KEV added 2026-12-18",
-      "remediate by 2026-12-21",
-      "EPSS 2.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
     }
    ]
   },
@@ -160,19 +160,6 @@
     },
     {
      "cat": "EPSS",
-     "sev": "MEDIUM",
-     "title": "CVE-2025-54249 — Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-     "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-     "tags": [
-      "Adobe Experience Manager",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-30",
-      "EPSS 25.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
-    },
-    {
-     "cat": "EPSS",
      "sev": "CRITICAL",
      "title": "CVE-2026-86934 — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
      "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
@@ -209,6 +196,19 @@
       "EPSS 3.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "HIGH",
+     "title": "CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability",
+     "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of…",
+     "tags": [
+      "Mitel MiCollab",
+      "KEV added 2026-12-18",
+      "remediate by 2026-12-21",
+      "EPSS 3.2%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
     }
    ]
   },
@@ -278,62 +278,62 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-149638 — Vaadin Flow does not enforce configured upload limits on non-multipart requests",
-     "desc": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+     "title": "CVE-2026-145165 — domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "desc": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
      "tags": [
-      "maven com.vaadin:vaadin",
+      "npm domutils",
       "published 2026-12-22",
-      "EPSS 1.2%"
+      "EPSS 1.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6"
+     "link": "https://github.com/advisories/GHSA-42h4-gpjh-8xhf"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-137940 — Pillow: ImageMath integer division and modulo can trigger a hardware exception",
-     "desc": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+     "title": "CVE-2026-145168 — domutils: Deeply nested documents make find() and findAll() take quadratic time",
+     "desc": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
      "tags": [
-      "pip pillow",
+      "npm domutils",
       "published 2026-12-22",
-      "EPSS 0.2%"
+      "EPSS 1.0%"
      ],
-     "link": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9"
+     "link": "https://github.com/advisories/GHSA-qx47-vpjg-465w"
     },
     {
      "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-149639 — Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
-     "desc": "Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-145167 — domutils: Deeply nested documents overflow the call stack during text extraction",
+     "desc": "domutils: Deeply nested documents overflow the call stack during text extraction",
      "tags": [
-      "maven com.vaadin:vaadin",
+      "npm domutils",
       "published 2026-12-22",
-      "EPSS 0.7%"
+      "EPSS 1.1%"
      ],
-     "link": "https://github.com/advisories/GHSA-q4r3-45q2-2846"
+     "link": "https://github.com/advisories/GHSA-f3vc-4w2g-4762"
     },
     {
      "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-120326 — Vaadin Flow allows Content-Disposition parameter injection through download filenames",
-     "desc": "Vaadin Flow allows Content-Disposition parameter injection through download filenames",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-145166 — domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+     "desc": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
      "tags": [
-      "maven com.vaadin:flow-server",
+      "npm domutils",
       "published 2026-12-22",
-      "EPSS 0.3%"
+      "EPSS 1.0%"
      ],
-     "link": "https://github.com/advisories/GHSA-hcrc-q55c-m29x"
+     "link": "https://github.com/advisories/GHSA-5pwf-qwq7-cwxj"
     },
     {
      "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-107588 — Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
-     "desc": "Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-145158 — domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+     "desc": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
      "tags": [
-      "maven com.vaadin:vaadin",
+      "npm domutils",
       "published 2026-12-22",
-      "EPSS 0.7%"
+      "EPSS 0.9%"
      ],
-     "link": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g"
+     "link": "https://github.com/advisories/GHSA-pvqx-4ghw-x6gp"
     }
    ]
   },
@@ -363,6 +363,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+     "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the…",
+     "tags": [
+      "2026-12-22"
+     ],
+     "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+     "desc": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA)…",
+     "tags": [
+      "2026-12-22"
+     ],
+     "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
      "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and…",
      "tags": [
@@ -379,26 +399,6 @@
       "2026-12-22"
      ],
      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-     "desc": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research…",
-     "tags": [
-      "2026-12-22"
-     ],
-     "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-     "desc": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default…",
-     "tags": [
-      "2026-12-22"
-     ],
-     "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
     }
    ]
   }
