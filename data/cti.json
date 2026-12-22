@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:00:54.661Z",
+ "updated": "2026-12-22T02:00:55.875Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -343,6 +343,16 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+     "desc": "",
+     "tags": [
+      "2026-12-22"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33646"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
      "desc": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
      "tags": [
@@ -389,16 +399,6 @@
       "2026-12-21"
      ],
      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-     "desc": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky…",
-     "tags": [
-      "2026-12-21"
-     ],
-     "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
     }
    ]
   }
