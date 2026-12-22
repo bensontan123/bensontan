@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-21T20:00:52.266Z",
+ "updated": "2026-12-22T03:00:55.155Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-22",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Apple Products Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Apple Products. A remote attacker could exploit some of these vulnerabilities to trigger security restriction bypass, sensitive information disclosure and remote code execution on the targeted…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261222"
+  },
   {
    "date": "2026-12-21",
    "region": "HK",
@@ -122,17 +133,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/php-multiple-vulnerabilities_20261218"
-  },
-  {
-   "date": "2026-12-18",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "VMWare Products Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in VMware products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, elevation of privilege, security restriction bypass, sensitive information…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218"
   },
   {
    "date": "2026-12-17",
