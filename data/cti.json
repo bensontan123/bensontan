@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:00:52.753Z",
+ "updated": "2026-12-22T09:00:54.920Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -341,6 +341,26 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+     "desc": "Being based in Belgium, I&#x26;#39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian…",
+     "tags": [
+      "2026-12-22"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33648"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+     "desc": "",
+     "tags": [
+      "2026-12-22"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33646"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
@@ -379,26 +399,6 @@
       "2026-12-22"
      ],
      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-     "desc": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the…",
-     "tags": [
-      "2026-12-21"
-     ],
-     "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-     "desc": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the…",
-     "tags": [
-      "2026-12-21"
-     ],
-     "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
     }
    ]
   }
