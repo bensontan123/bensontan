@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:00:55.594Z",
+ "updated": "2026-12-22T01:00:54.661Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -648,19 +648,19 @@
    "epss": 0.012
   },
   {
-   "id": "CVE-2026-139877",
+   "id": "CVE-2026-149638",
    "origin": "GHSA",
-   "product": "npm mysql2",
-   "name": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
-   "desc": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
-   "published": "2026-12-21",
-   "cvss": 7.4,
+   "product": "maven com.vaadin:vaadin",
+   "name": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "desc": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+   "published": "2026-12-22",
+   "cvss": null,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9",
-   "ghsaId": "GHSA-f763-mv98-7rv9",
-   "epss": 0.008
+   "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+   "ghsaId": "GHSA-g2p2-75pc-2pm6",
+   "epss": 0.012
   },
   {
    "id": "CVE-2026-110803",
@@ -678,21 +678,6 @@
    "epss": 0.003
   },
   {
-   "id": "CVE-2026-92543",
-   "origin": "GHSA",
-   "product": "go github.com/moby/moby/v2",
-   "name": "Docker Engine insecure-registry fallback via malicious DNS responses",
-   "desc": "Docker Engine insecure-registry fallback via malicious DNS responses",
-   "published": "2026-12-21",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-7cfq-22r6-qp73",
-   "ghsaId": "GHSA-7cfq-22r6-qp73",
-   "epss": 0.001
-  },
-  {
    "id": "CVE-2026-137058",
    "origin": "GHSA",
    "product": "npm cron-parser",
@@ -708,32 +693,19 @@
    "epss": 0.007
   },
   {
-   "id": "CVE-2026-59182",
+   "id": "CVE-2026-137940",
    "origin": "GHSA",
-   "product": "go github.com/shellhub-io/shellhub",
-   "name": "ShellHub passes untrusted environment variables into SSH sessions",
-   "desc": "ShellHub passes untrusted environment variables into SSH sessions",
-   "published": "2026-12-21",
+   "product": "pip pillow",
+   "name": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+   "desc": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+   "published": "2026-12-22",
    "cvss": null,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-22pj-m7g6-rh43",
-   "ghsaId": "GHSA-22pj-m7g6-rh43"
-  },
-  {
-   "id": "CVE-2024-52808",
-   "origin": "GHSA",
-   "product": "go github.com/mindersec/minder",
-   "name": "Minder emails have HTML injection through organization names",
-   "desc": "Minder emails have HTML injection through organization names",
-   "published": "2026-12-21",
-   "cvss": null,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw",
-   "ghsaId": "GHSA-v4w4-w6jm-frqw"
+   "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+   "ghsaId": "GHSA-rr9w-vmjp-9cg9",
+   "epss": 0.002
   },
   {
    "id": "CVE-2026-145573",
@@ -764,6 +736,36 @@
    "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
    "ghsaId": "GHSA-5v8x-rm7w-m4c7",
    "epss": 0.01
+  },
+  {
+   "id": "CVE-2026-134165",
+   "origin": "GHSA",
+   "product": "npm probe-image-size",
+   "name": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+   "desc": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+   "published": "2026-12-21",
+   "cvss": 3.7,
+   "severity": "LOW",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
+   "ghsaId": "GHSA-7pqp-3q23-mwr8",
+   "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-149639",
+   "origin": "GHSA",
+   "product": "maven com.vaadin:vaadin",
+   "name": "Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
+   "desc": "Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
+   "published": "2026-12-22",
+   "cvss": null,
+   "severity": "LOW",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-q4r3-45q2-2846",
+   "ghsaId": "GHSA-q4r3-45q2-2846",
+   "epss": 0.007
   }
  ]
 }
