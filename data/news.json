@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:32:18.801Z",
+ "updated": "2026-12-22T23:00:59.813Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -23,6 +23,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261222"
+  },
+  {
+   "date": "2026-12-22",
+   "region": "JP",
+   "cat": "News",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "desc": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
+   "tags": [
+    "BleepingComputer"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
   },
   {
    "date": "2026-12-22",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
-  },
-  {
-   "date": "2026-12-01",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: [Updated] Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
   }
  ]
 }

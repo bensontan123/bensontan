@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:00:56.663Z",
+ "updated": "2026-12-22T23:00:59.813Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
      "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-145459 — Apple iOS and iPadOS SQL Injection Vulnerability",
      "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
      "tags": [
@@ -33,7 +33,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-152070 — Acronis Backup Improper Authorization Vulnerability",
      "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
      "tags": [
@@ -46,7 +46,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-152079 — Acronis Backup OS Command Injection Vulnerability",
      "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
      "tags": [
@@ -59,7 +59,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
      "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
      "tags": [
@@ -77,7 +77,7 @@
    "items": [
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
      "tags": [
@@ -90,7 +90,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
      "tags": [
@@ -103,7 +103,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability",
      "desc": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
      "tags": [
@@ -116,7 +116,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-72898 — Metabase SQL Injection Vulnerability",
      "desc": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored…",
      "tags": [
@@ -129,7 +129,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-63077 — JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
      "desc": "JetBrains TeamCity contains a deserialization of untrusted data vulnerability that could allow unauthenticated remote code execution via the agent polling protocol.",
      "tags": [
@@ -147,7 +147,7 @@
    "items": [
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
      "tags": [
@@ -160,7 +160,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-86934 — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
      "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
      "tags": [
@@ -173,7 +173,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "CRITICAL",
      "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
      "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
      "tags": [
@@ -186,7 +186,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-152079 — Acronis Backup OS Command Injection Vulnerability",
      "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
      "tags": [
@@ -199,7 +199,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "PENDING",
+     "sev": "HIGH",
      "title": "CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability",
      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of…",
      "tags": [
@@ -278,62 +278,62 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-150361 — zeep: XML Signature Wrapping in WS-Security signature verification",
-     "desc": "zeep: XML Signature Wrapping in WS-Security signature verification",
+     "title": "CVE-2026-59261 — OpenClaw : Workspace dotenv files could override provider credentials",
+     "desc": "OpenClaw : Workspace dotenv files could override provider credentials",
      "tags": [
-      "pip zeep",
+      "npm openclaw",
       "published 2026-12-22",
-      "EPSS 0.4%"
+      "EPSS 0.2%"
      ],
-     "link": "https://github.com/advisories/GHSA-26xg-pprf-xrpv"
+     "link": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-145164 — domutils: Nested feed items multiply media objects in getFeed()",
-     "desc": "domutils: Nested feed items multiply media objects in getFeed()",
+     "title": "CVE-2026-100597 — OpenClaw : OpenShell filesystem mutations could race path validation",
+     "desc": "OpenClaw : OpenShell filesystem mutations could race path validation",
      "tags": [
-      "npm domutils",
+      "npm openclaw",
       "published 2026-12-22",
-      "EPSS 1.1%"
+      "EPSS 0.1%"
      ],
-     "link": "https://github.com/advisories/GHSA-67qx-9g9r-35qr"
+     "link": "https://github.com/advisories/GHSA-crg9-c62w-j2p5"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-129313 — @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
-     "desc": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+     "title": "CVE-2026-100593 — OpenClaw: Group activation changes could omit owner authorization",
+     "desc": "OpenClaw: Group activation changes could omit owner authorization",
      "tags": [
-      "npm @enclave-vm/core",
+      "npm openclaw",
       "published 2026-12-22",
-      "EPSS 0.7%"
+      "EPSS 0.1%"
      ],
-     "link": "https://github.com/advisories/GHSA-5hp9-7522-fv96"
+     "link": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"
     },
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-145156 — sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of…",
-     "desc": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+     "sev": "HIGH",
+     "title": "CVE-2026-100580 — OpenClaw : Cron tool could accept mixed-case command payloads",
+     "desc": "OpenClaw : Cron tool could accept mixed-case command payloads",
      "tags": [
-      "npm sanitize-html",
+      "npm openclaw",
       "published 2026-12-22",
-      "EPSS 0.5%"
+      "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc"
+     "link": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"
     },
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-102648 — OpenDJ isInternalAddress IPv6 Transition Address Bypass",
-     "desc": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+     "sev": "HIGH",
+     "title": "CVE-2026-100579 — OpenClaw : message.action could trust spoofed requester provenance",
+     "desc": "OpenClaw : message.action could trust spoofed requester provenance",
      "tags": [
-      "maven org.openidentityplatform.opendj:opendj-dsml-servlet",
+      "npm openclaw",
       "published 2026-12-22",
-      "EPSS 0.8%"
+      "EPSS 0.2%"
      ],
-     "link": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7"
+     "link": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4"
     }
    ]
   },
