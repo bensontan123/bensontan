@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:00:59.039Z",
+ "updated": "2026-12-22T21:32:18.801Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -23,6 +23,17 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261222"
+  },
+  {
+   "date": "2026-12-22",
+   "region": "AU",
+   "cat": "News",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "desc": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.",
+   "tags": [
+    "BleepingComputer"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
   },
   {
    "date": "2026-12-21",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
-  },
-  {
-   "date": "2026-11-11",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }

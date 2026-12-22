@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:00:55.688Z",
+ "updated": "2026-12-22T21:32:18.801Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -545,6 +545,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189"
   },
   {
+   "id": "CVE-2026-158192",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution requests. This may…",
+   "published": "2026-12-22",
+   "cvss": 9.9,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192"
+  },
+  {
    "id": "CVE-2026-127434",
    "origin": "NVD",
    "product": "",
@@ -599,20 +612,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151898",
    "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-151623",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be…",
-   "published": "2026-12-15",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
-   "epss": 0.011
   },
   {
    "id": "CVE-2026-102343",
