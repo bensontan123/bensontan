@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:00:59.039Z",
+ "updated": "2026-12-22T15:00:57.479Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -46,7 +46,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-   "epss": 0.021
+   "epss": 0.025
   },
   {
    "id": "CVE-2026-155111",
@@ -63,7 +63,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-   "epss": 0.018
+   "epss": 0.017
   },
   {
    "id": "CVE-2024-3157",
@@ -97,7 +97,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-   "epss": 0.027
+   "epss": 0.029
   },
   {
    "id": "CVE-2026-58073",
@@ -182,7 +182,7 @@
    "vector": "Network / High / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-   "epss": 0.041
+   "epss": 0.038
   },
   {
    "id": "CVE-2026-58072",
@@ -216,7 +216,7 @@
    "vector": "Local / Low / None",
    "cvssVersion": "3.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-   "epss": 0.011
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-152079",
@@ -250,7 +250,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-   "epss": 0.033
+   "epss": 0.031
   },
   {
    "id": "CVE-2026-41225",
@@ -335,7 +335,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-   "epss": 0.034
+   "epss": 0.032
   },
   {
    "id": "CVE-2026-146857",
@@ -352,7 +352,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
-   "epss": 0.016
+   "epss": 0.015
   },
   {
    "id": "CVE-2025-4576",
@@ -386,7 +386,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-   "epss": 0.016
+   "epss": 0.014
   },
   {
    "id": "CVE-2025-54249",
@@ -493,19 +493,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-134857",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A flaw was found in trustyai-service-operator. Overly permissive role-based access control (RBAC) permissions and missing pod specification validation allow an authenticated user to achieve privilege escalation up to full cluster administrator access. By creating an evaluation job in any cluster…",
-   "published": "2026-12-22",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134857"
-  },
-  {
    "id": "CVE-2026-11599",
    "origin": "NVD",
    "product": "",
@@ -529,7 +516,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724",
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-127434",
@@ -556,7 +544,21 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530",
+   "epss": 0.007
+  },
+  {
+   "id": "CVE-2026-157312",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer…",
+   "published": "2026-12-22",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157312"
   },
   {
    "id": "CVE-2026-151302",
@@ -687,7 +689,7 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-r9w7-75q6-r884",
    "ghsaId": "GHSA-r9w7-75q6-r884",
-   "epss": 0.007
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-137940",

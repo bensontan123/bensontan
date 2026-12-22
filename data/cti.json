@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:00:59.039Z",
+ "updated": "2026-12-22T15:00:57.479Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Acronis Acronis Backup",
       "KEV added 2026-12-18",
       "remediate by 2027-01-01",
-      "EPSS 1.1%"
+      "EPSS 1.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
     },
@@ -40,7 +40,7 @@
       "Mitel MiCollab",
       "KEV added 2026-12-18",
       "remediate by 2026-12-21",
-      "EPSS 4.1%"
+      "EPSS 3.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     },
@@ -53,7 +53,7 @@
       "Mitel MiCollab",
       "KEV added 2026-12-18",
       "remediate by 2026-12-21",
-      "EPSS 1.6%"
+      "EPSS 1.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
     },
@@ -66,7 +66,7 @@
       "Mitel MiCollab and MiVoice",
       "KEV added 2026-12-18",
       "remediate by 2026-12-21",
-      "EPSS 2.1%"
+      "EPSS 2.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
     }
@@ -193,7 +193,7 @@
       "Mitel MiCollab",
       "KEV added 2026-12-18",
       "remediate by 2026-12-21",
-      "EPSS 4.1%"
+      "EPSS 3.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     },
