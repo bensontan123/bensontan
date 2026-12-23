@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:00:59.813Z",
+ "updated": "2026-12-23T02:00:58.033Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -341,6 +341,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+     "desc": "",
+     "tags": [
+      "2026-12-23"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33652"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -389,16 +399,6 @@
       "2026-12-22"
      ],
      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-     "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and…",
-     "tags": [
-      "2026-12-22"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
     }
    ]
   }
