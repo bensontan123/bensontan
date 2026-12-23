@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:00:55.363Z",
+ "updated": "2026-12-23T06:00:59.661Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -506,32 +506,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546"
   },
   {
-   "id": "CVE-2026-119015",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code…",
-   "published": "2026-12-22",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119015"
-  },
-  {
-   "id": "CVE-2026-119016",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not…",
-   "published": "2026-12-22",
-   "cvss": 9.9,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119016"
-  },
-  {
    "id": "CVE-2026-158189",
    "origin": "NVD",
    "product": "",
@@ -611,6 +585,34 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
    "epss": 0.028
+  },
+  {
+   "id": "CVE-2026-151898",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker models to call the unsandboxed Norma Monitor tool. Attackers can plant prompt instructions in scanned target content to read other tasks'…",
+   "published": "2026-12-14",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151898",
+   "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-151623",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be…",
+   "published": "2026-12-15",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
+   "epss": 0.011
   },
   {
    "id": "CVE-2026-100580",
