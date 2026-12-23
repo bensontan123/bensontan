@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:01:17.963Z",
+ "updated": "2026-12-23T22:00:55.187Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,17 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-55560 — WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+     "desc": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+     "tags": [
+      "pip wsgidav",
+      "published 2026-12-23"
+     ],
+     "link": "https://github.com/advisories/GHSA-wm65-64rq-rh8r"
+    },
+    {
+     "cat": "GHSA",
      "sev": "MEDIUM",
      "title": "GHSA-f37j-mqhm-fvh9 — Novu: Environment-scoped API keys can read sibling-environment workflows",
      "desc": "Novu: Environment-scoped API keys can read sibling-environment workflows",
@@ -321,18 +332,6 @@
       "EPSS 0.1%"
      ],
      "link": "https://github.com/advisories/GHSA-crg9-c62w-j2p5"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-100593 — OpenClaw: Group activation changes could omit owner authorization",
-     "desc": "OpenClaw: Group activation changes could omit owner authorization",
-     "tags": [
-      "npm openclaw",
-      "published 2026-12-22",
-      "EPSS 0.1%"
-     ],
-     "link": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"
     }
    ]
   },

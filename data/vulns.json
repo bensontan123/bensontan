@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:01:17.963Z",
+ "updated": "2026-12-23T22:00:55.187Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -692,6 +692,20 @@
    "epss": 0.011
   },
   {
+   "id": "CVE-2026-55560",
+   "origin": "GHSA",
+   "product": "pip wsgidav",
+   "name": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+   "desc": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+   "published": "2026-12-23",
+   "cvss": 7.4,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
+   "ghsaId": "GHSA-wm65-64rq-rh8r"
+  },
+  {
    "id": "CVE-2026-59261",
    "origin": "GHSA",
    "product": "npm openclaw",
@@ -750,20 +764,6 @@
    "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
    "ghsaId": "GHSA-q9j5-4xr6-xqqw",
    "epss": 0.001
-  },
-  {
-   "id": "GHSA-f37j-mqhm-fvh9",
-   "origin": "GHSA",
-   "product": "npm @novu/application-generic",
-   "name": "Novu: Environment-scoped API keys can read sibling-environment workflows",
-   "desc": "Novu: Environment-scoped API keys can read sibling-environment workflows",
-   "published": "2026-12-23",
-   "cvss": 4.3,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
-   "ghsaId": "GHSA-f37j-mqhm-fvh9"
   }
  ]
 }
