@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:00:55.363Z",
+ "updated": "2026-12-23T09:00:53.597Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -343,12 +343,52 @@
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
+     "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+     "desc": "Wireshark has a new feature: process metadata capture.",
+     "tags": [
+      "2026-12-23"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33650"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
      "desc": "",
      "tags": [
       "2026-12-23"
      ],
      "link": "https://isc.sans.edu/diary/rss/33652"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+     "desc": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods…",
+     "tags": [
+      "2026-12-23"
+     ],
+     "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+     "desc": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing…",
+     "tags": [
+      "2026-12-23"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+     "desc": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.",
+     "tags": [
+      "2026-12-23"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
     },
     {
      "cat": "CISA",
@@ -359,46 +399,6 @@
       "2026-12-22"
      ],
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-     "desc": "Being based in Belgium, I&#x26;#39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian…",
-     "tags": [
-      "2026-12-22"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33648"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-     "desc": "",
-     "tags": [
-      "2026-12-22"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33646"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-     "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the…",
-     "tags": [
-      "2026-12-22"
-     ],
-     "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-     "desc": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA)…",
-     "tags": [
-      "2026-12-22"
-     ],
-     "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
     }
    ]
   }
