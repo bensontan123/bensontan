@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:05:45.049Z",
+ "updated": "2026-12-23T20:00:54.375Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -59,7 +59,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
      "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
      "tags": [
@@ -77,7 +77,7 @@
    "items": [
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
      "tags": [
@@ -90,7 +90,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
      "tags": [
@@ -103,7 +103,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability",
      "desc": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
      "tags": [
@@ -116,7 +116,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-72898 — Metabase SQL Injection Vulnerability",
      "desc": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored…",
      "tags": [
@@ -129,7 +129,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-63077 — JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
      "desc": "JetBrains TeamCity contains a deserialization of untrusted data vulnerability that could allow unauthenticated remote code execution via the agent polling protocol.",
      "tags": [
@@ -147,7 +147,7 @@
    "items": [
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
      "tags": [
@@ -173,7 +173,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
      "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
      "tags": [
@@ -186,7 +186,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "HIGH",
+     "sev": "PENDING",
      "title": "CVE-2026-152079 — Acronis Backup OS Command Injection Vulnerability",
      "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
      "tags": [
@@ -199,7 +199,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "HIGH",
+     "sev": "PENDING",
      "title": "CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability",
      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of…",
      "tags": [
@@ -213,68 +213,19 @@
    ]
   },
   {
-   "label": "High-severity CVEs just published (NVD)",
-   "items": [
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127430 — advisory",
-     "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127470 — advisory",
-     "desc": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127506 — advisory",
-     "desc": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 1.1%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-127583 — advisory",
-     "desc": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation…",
-     "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-156546 — advisory",
-     "desc": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the namespace it lives in. An authenticated user who holds…",
-     "tags": [
-      "published 2026-12-22",
-      "EPSS 0.6%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546"
-    }
-   ]
-  },
-  {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "GHSA-f37j-mqhm-fvh9 — Novu: Environment-scoped API keys can read sibling-environment workflows",
+     "desc": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+     "tags": [
+      "npm @novu/application-generic",
+      "published 2026-12-23"
+     ],
+     "link": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9"
+    },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
@@ -322,18 +273,6 @@
       "EPSS 0.1%"
      ],
      "link": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-100580 — OpenClaw : Cron tool could accept mixed-case command payloads",
-     "desc": "OpenClaw : Cron tool could accept mixed-case command payloads",
-     "tags": [
-      "npm openclaw",
-      "published 2026-12-22",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"
     }
    ]
   },
