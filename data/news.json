@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-22T23:00:59.813Z",
+ "updated": "2026-12-23T03:01:16.831Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-23",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "Microsoft Edge Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in Microsoft Edge. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass, sensitive information disclosure, remote code…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261223"
+  },
+  {
+   "date": "2026-12-23",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "IBM WebSphere Products Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in IBM WebSphere Products. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass, sensitive information disclosure and…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261223"
+  },
   {
    "date": "2026-12-22",
    "region": "JP",
@@ -133,28 +155,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218"
-  },
-  {
-   "date": "2026-12-18",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Node.js Remote Code Execution Vulnerability",
-   "desc": "A vulnerability has been identified in Node.js. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition and remote code execution on the targeted system. Impact Remote Code Execution Denial of…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/node-js-remote-code-execution-vulnerability_20261218"
-  },
-  {
-   "date": "2026-12-18",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "PHP Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in PHP. A remote attacker could exploit some of these vulnerabilities to trigger cross-site scripting, denial of service condition, security restriction bypass, sensitive information disclosure…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/php-multiple-vulnerabilities_20261218"
   },
   {
    "date": "2026-12-17",
