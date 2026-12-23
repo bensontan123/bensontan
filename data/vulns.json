@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:00:59.813Z",
+ "updated": "2026-12-23T00:01:19.559Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -586,6 +586,19 @@
    "epss": 0.007
   },
   {
+   "id": "CVE-2026-158251",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters…",
+   "published": "2026-12-22",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
+  },
+  {
    "id": "CVE-2026-151302",
    "origin": "NVD",
    "product": "",
@@ -598,20 +611,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
    "epss": 0.028
-  },
-  {
-   "id": "CVE-2026-151898",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker models to call the unsandboxed Norma Monitor tool. Attackers can plant prompt instructions in scanned target content to read other tasks'…",
-   "published": "2026-12-14",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151898",
-   "epss": 0.009
   },
   {
    "id": "CVE-2026-100580",
