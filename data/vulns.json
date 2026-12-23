@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:00:57.914Z",
+ "updated": "2026-12-23T15:01:07.869Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -545,6 +545,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133008"
   },
   {
+   "id": "CVE-2026-19235",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Mysoft Dijital Dönüşüm A.Ş. Kargo CRM allows SQL Injection.\n\nThis issue affects Kargo CRM: from 03.045 before 04.0268.",
+   "published": "2026-12-23",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19235"
+  },
+  {
    "id": "CVE-2026-127434",
    "origin": "NVD",
    "product": "",
@@ -598,20 +611,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
    "epss": 0.028
-  },
-  {
-   "id": "CVE-2026-151898",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker models to call the unsandboxed Norma Monitor tool. Attackers can plant prompt instructions in scanned target content to read other tasks'…",
-   "published": "2026-12-14",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151898",
-   "epss": 0.009
   },
   {
    "id": "CVE-2026-100580",
