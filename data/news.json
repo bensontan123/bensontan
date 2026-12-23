@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:00:59.734Z",
+ "updated": "2026-12-23T21:01:17.963Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -34,6 +34,17 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+  },
+  {
+   "date": "2026-12-23",
+   "region": "AU",
+   "cat": "News",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "desc": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
+   "tags": [
+    "BleepingComputer"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
   },
   {
    "date": "2026-12-23",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260037.html"
-  },
-  {
-   "date": "2026-12-08",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Critical Vulnerabilities in SAP Products",
-   "desc": "Attackers can exploit critical vulnerabilities in SAP products to bypass controls to gain unauthorised access to sensitive data and perform unauthorised operations. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-179"
   }
  ]
 }
