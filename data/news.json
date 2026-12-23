@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:00:58.696Z",
+ "updated": "2026-12-23T17:00:59.734Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -26,6 +26,17 @@
   },
   {
    "date": "2026-12-23",
+   "region": "APAC",
+   "cat": "News",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "desc": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small…",
+   "tags": [
+    "The Hacker News"
+   ],
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+  },
+  {
+   "date": "2026-12-23",
    "region": "JP",
    "cat": "News",
    "title": "Suspected scam compound boss extradited to US from Japan",
@@ -34,6 +45,17 @@
     "The Record"
    ],
    "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us"
+  },
+  {
+   "date": "2026-12-22",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Alert Regarding Multiple Vulnerabilities (CVE-2026-139968, CVE-2026-144980, CVE-2026-150519, and CVE-2026-154040) in Movable Type",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260042.html"
   },
   {
    "date": "2026-12-22",
@@ -212,6 +234,28 @@
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-180"
   },
   {
+   "date": "2026-12-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-204)",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260038.html"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases December 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260037.html"
+  },
+  {
    "date": "2026-12-08",
    "region": "SG",
    "cat": "Advisory",
@@ -221,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-179"
-  },
-  {
-   "date": "2026-12-08",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Active Exploitation of Critical Vulnerabilities in Azure API Management and Microsoft Exchange Server",
-   "desc": "Attackers are exploiting critical vulnerabilities in Azure API Management and Microsoft Exchange Server to elevate privileges and access mail accounts. Affected users and administrators are advised to implement mitigation measures…",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:00:58.696Z",
+ "updated": "2026-12-23T17:00:59.734Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -562,6 +562,32 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19235"
   },
   {
+   "id": "CVE-2026-125351",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands due to an improper neutralization of special elements used in a template engine.",
+   "published": "2026-12-23",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351"
+  },
+  {
+   "id": "CVE-2026-17205",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authentication and certificate validation.",
+   "published": "2026-12-23",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205"
+  },
+  {
    "id": "CVE-2026-127434",
    "origin": "NVD",
    "product": "",
@@ -588,34 +614,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-158251",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters…",
-   "published": "2026-12-22",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251",
-   "epss": 0.024
-  },
-  {
-   "id": "CVE-2026-151302",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
-   "published": "2026-12-14",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
-   "epss": 0.028
   },
   {
    "id": "CVE-2026-100580",
@@ -723,21 +721,6 @@
    "epss": 0.004
   },
   {
-   "id": "CVE-2026-102648",
-   "origin": "GHSA",
-   "product": "maven org.openidentityplatform.opendj:opendj-dsml-servlet",
-   "name": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
-   "desc": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
-   "published": "2026-12-22",
-   "cvss": 6.3,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
-   "ghsaId": "GHSA-97x5-8pm7-xfp7",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-100574",
    "origin": "GHSA",
    "product": "npm openclaw",
@@ -766,6 +749,21 @@
    "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
    "ghsaId": "GHSA-q9j5-4xr6-xqqw",
    "epss": 0.001
+  },
+  {
+   "id": "CVE-2026-145156",
+   "origin": "GHSA",
+   "product": "npm sanitize-html",
+   "name": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of…",
+   "desc": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+   "published": "2026-12-22",
+   "cvss": 4.7,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
+   "ghsaId": "GHSA-8g6g-w2rq-xcmc",
+   "epss": 0.005
   }
  ]
 }
