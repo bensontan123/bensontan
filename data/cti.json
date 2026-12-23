@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:00:53.597Z",
+ "updated": "2026-12-23T11:00:57.266Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -363,6 +363,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+     "desc": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company…",
+     "tags": [
+      "2026-12-23"
+     ],
+     "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
      "desc": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods…",
      "tags": [
@@ -383,22 +393,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-     "desc": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.",
+     "title": "Financial services giant Voya discloses data breach affecting advisors",
+     "desc": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
      "tags": [
       "2026-12-23"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and…",
-     "tags": [
-      "2026-12-22"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+     "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
     }
    ]
   }
