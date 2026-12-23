@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:00:55.688Z",
+ "updated": "2026-12-23T16:00:58.696Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -25,15 +25,15 @@
    "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261223"
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Alert Regarding Multiple Vulnerabilities (CVE-2026-139968, CVE-2026-144980, CVE-2026-150519, and CVE-2026-154040) in Movable Type",
-   "desc": "",
+   "cat": "News",
+   "title": "Suspected scam compound boss extradited to US from Japan",
+   "desc": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
    "tags": [
-    "JPCERT/CC"
+    "The Record"
    ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260042.html"
+   "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us"
   },
   {
    "date": "2026-12-22",
@@ -212,28 +212,6 @@
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-180"
   },
   {
-   "date": "2026-12-09",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-204)",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260038.html"
-  },
-  {
-   "date": "2026-12-09",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases December 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260037.html"
-  },
-  {
    "date": "2026-12-08",
    "region": "SG",
    "cat": "Advisory",
@@ -254,17 +232,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
-  },
-  {
-   "date": "2026-12-01",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: [Updated] Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
   }
  ]
 }

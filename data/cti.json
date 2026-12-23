@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:00:55.549Z",
+ "updated": "2026-12-23T16:00:58.696Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "ServiceNow ServiceNow AI Platform",
       "KEV added 2026-12-22",
       "remediate by 2026-12-25",
-      "EPSS 1.6%"
+      "EPSS 2.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
     },
@@ -27,7 +27,7 @@
       "Apple iOS and iPadOS",
       "KEV added 2026-12-22",
       "remediate by 2026-12-25",
-      "EPSS 0.4%"
+      "EPSS 0.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
     },
@@ -363,6 +363,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+     "desc": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday…",
+     "tags": [
+      "2026-12-23"
+     ],
+     "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+     "desc": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace…",
+     "tags": [
+      "2026-12-23"
+     ],
+     "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
      "desc": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a…",
      "tags": [
@@ -379,26 +399,6 @@
       "2026-12-23"
      ],
      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-     "desc": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed…",
-     "tags": [
-      "2026-12-23"
-     ],
-     "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Why Helpdesk Verification Has to Work Both Ways",
-     "desc": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist…",
-     "tags": [
-      "2026-12-23"
-     ],
-     "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
     }
    ]
   }

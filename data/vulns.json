@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:01:07.869Z",
+ "updated": "2026-12-23T16:00:58.696Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -131,7 +131,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-   "epss": 0.016
+   "epss": 0.028
   },
   {
    "id": "CVE-2026-151754",
@@ -386,7 +386,7 @@
    "vector": "Local / High / Required",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-   "epss": 0.004
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-146879",
@@ -503,7 +503,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-158189",
@@ -516,7 +517,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-158192",
@@ -529,7 +531,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-133008",
@@ -542,7 +545,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133008"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133008",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-19235",
@@ -596,7 +600,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251",
+   "epss": 0.024
   },
   {
    "id": "CVE-2026-151302",
