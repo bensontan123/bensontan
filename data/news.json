@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-23T21:01:17.963Z",
+ "updated": "2026-12-24T14:00:53.636Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-24",
+   "region": "JP",
+   "cat": "News",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "desc": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
+   "tags": [
+    "BleepingComputer"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+  },
   {
    "date": "2026-12-23",
    "region": "HK",
@@ -254,17 +265,6 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260038.html"
-  },
-  {
-   "date": "2026-12-09",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: Microsoft Releases December 2026 Security Updates",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260037.html"
   }
  ]
 }

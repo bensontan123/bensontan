@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:00:55.934Z",
+ "updated": "2026-12-24T14:00:53.636Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -380,22 +380,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-     "desc": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+     "desc": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
      "tags": [
       "2026-12-24"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+     "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
     },
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "MongoDB warns of critical flaw enabling admin password resets",
-     "desc": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+     "desc": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
      "tags": [
       "2026-12-24"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+     "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
     }
    ]
   }
