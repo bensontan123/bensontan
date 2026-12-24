@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:00:54.710Z",
+ "updated": "2026-12-24T16:01:01.164Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -67,17 +67,6 @@
     "BleepingComputer"
    ],
    "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
-  },
-  {
-   "date": "2026-12-23",
-   "region": "JP",
-   "cat": "News",
-   "title": "Suspected scam compound boss extradited to US from Japan",
-   "desc": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us"
   },
   {
    "date": "2026-12-22",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-180"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-204)",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260038.html"
   }
  ]
 }
