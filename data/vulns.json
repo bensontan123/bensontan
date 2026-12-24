@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:00:53.057Z",
+ "updated": "2026-12-24T23:00:54.065Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -588,32 +588,32 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564"
   },
   {
-   "id": "CVE-2026-151302",
+   "id": "CVE-2026-151623",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
-   "published": "2026-12-14",
+   "desc": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be…",
+   "published": "2026-12-15",
    "cvss": 9.3,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
-   "epss": 0.028
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
+   "epss": 0.011
   },
   {
-   "id": "CVE-2026-151898",
+   "id": "CVE-2026-152163",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker models to call the unsandboxed Norma Monitor tool. Attackers can plant prompt instructions in scanned target content to read other tasks'…",
-   "published": "2026-12-14",
+   "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is…",
+   "published": "2026-12-15",
    "cvss": 9.3,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151898",
-   "epss": 0.009
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163",
+   "epss": 0.03
   },
   {
    "id": "CVE-2026-100580",
