@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:01:17.760Z",
+ "updated": "2026-12-24T11:00:55.934Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -380,22 +380,22 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+     "desc": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+     "tags": [
+      "2026-12-24"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "MongoDB warns of critical flaw enabling admin password resets",
      "desc": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
      "tags": [
       "2026-12-24"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
-    },
-    {
-     "cat": "The Record",
-     "sev": "NEWS",
-     "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-     "desc": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S…",
-     "tags": [
-      "2026-12-24"
-     ],
-     "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
     }
    ]
   }
