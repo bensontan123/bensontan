@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:00:55.708Z",
+ "updated": "2026-12-24T10:01:17.760Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,6 +340,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+     "desc": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign…",
+     "tags": [
+      "2026-12-24"
+     ],
+     "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+     "desc": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score…",
+     "tags": [
+      "2026-12-24"
+     ],
+     "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
      "desc": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with…",
      "tags": [
@@ -358,44 +378,24 @@
      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     },
     {
-     "cat": "CISA",
+     "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart…",
+     "title": "MongoDB warns of critical flaw enabling admin password resets",
+     "desc": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
      "tags": [
-      "2026-12-23"
+      "2026-12-24"
      ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+     "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "The Record",
      "sev": "NEWS",
-     "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-     "desc": "Wireshark has a new feature: process metadata capture.",
+     "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+     "desc": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S…",
      "tags": [
-      "2026-12-23"
+      "2026-12-24"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33650"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-     "desc": "",
-     "tags": [
-      "2026-12-23"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33652"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-     "desc": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS…",
-     "tags": [
-      "2026-12-23"
-     ],
-     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+     "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
     }
    ]
   }
