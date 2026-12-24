@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:00:55.187Z",
+ "updated": "2026-12-24T00:28:29.226Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -218,6 +218,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-159152 — advisory",
+     "desc": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private…",
+     "tags": [
+      "published 2026-12-24"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-127430 — advisory",
      "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise…",
      "tags": [
@@ -258,17 +268,6 @@
       "EPSS 0.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-155111 — advisory",
-     "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute…",
-     "tags": [
-      "published 2026-12-18",
-      "EPSS 1.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
     }
    ]
   },
