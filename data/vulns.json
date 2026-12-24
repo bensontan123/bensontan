@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:01:04.736Z",
+ "updated": "2026-12-24T15:00:54.710Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -114,7 +114,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-   "epss": 0.264
+   "epss": 0.746
   },
   {
    "id": "CVE-2026-138442",
@@ -165,7 +165,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-   "epss": 0.008
+   "epss": 0.014
   },
   {
    "id": "CVE-2025-29927",
@@ -267,7 +267,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-   "epss": 0.008
+   "epss": 0.012
   },
   {
    "id": "CVE-2026-156442",
@@ -284,7 +284,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-   "epss": 0.005
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-155117",
@@ -420,7 +420,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-   "epss": 0.017
+   "epss": 0.113
   },
   {
    "id": "CVE-2026-159152",
@@ -433,7 +433,21 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152",
+   "epss": 0.009
+  },
+  {
+   "id": "CVE-2026-159443",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and…",
+   "published": "2026-12-24",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443"
   },
   {
    "id": "CVE-2026-127430",
@@ -604,20 +618,6 @@
    "epss": 0.009
   },
   {
-   "id": "CVE-2026-154822",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to…",
-   "published": "2026-12-17",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154822",
-   "epss": 0.011
-  },
-  {
    "id": "CVE-2026-100580",
    "origin": "GHSA",
    "product": "npm openclaw",
@@ -704,7 +704,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
-   "ghsaId": "GHSA-wm65-64rq-rh8r"
+   "ghsaId": "GHSA-wm65-64rq-rh8r",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-59261",
