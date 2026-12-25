@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:22:20.232Z",
+ "updated": "2026-12-25T08:01:02.079Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -341,6 +341,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+     "desc": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the…",
+     "tags": [
+      "2026-12-25"
+     ],
+     "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
      "desc": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The…",
      "tags": [
@@ -387,16 +397,6 @@
       "2026-12-24"
      ],
      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-     "desc": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign…",
-     "tags": [
-      "2026-12-24"
-     ],
-     "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
     }
    ]
   }
