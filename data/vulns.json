@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:00:54.065Z",
+ "updated": "2026-12-25T04:00:53.889Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -588,6 +588,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564"
   },
   {
+   "id": "CVE-2026-159640",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or…",
+   "published": "2026-12-25",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640"
+  },
+  {
    "id": "CVE-2026-151623",
    "origin": "NVD",
    "product": "",
@@ -600,20 +613,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
    "epss": 0.011
-  },
-  {
-   "id": "CVE-2026-152163",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is…",
-   "published": "2026-12-15",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163",
-   "epss": 0.03
   },
   {
    "id": "CVE-2026-100580",
