@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:00:56.230Z",
+ "updated": "2026-12-25T17:00:58.013Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -352,6 +352,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+     "desc": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its…",
+     "tags": [
+      "2026-12-25"
+     ],
+     "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
      "desc": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the…",
      "tags": [
@@ -388,16 +398,6 @@
       "2026-12-25"
      ],
      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-     "desc": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
     }
    ]
   }

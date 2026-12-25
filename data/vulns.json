@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:00:56.230Z",
+ "updated": "2026-12-25T17:00:58.013Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -591,18 +591,18 @@
    "epss": 0.031
   },
   {
-   "id": "CVE-2026-152163",
+   "id": "CVE-2026-155295",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is…",
-   "published": "2026-12-15",
+   "desc": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit…",
+   "published": "2026-12-18",
    "cvss": 9.3,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163",
-   "epss": 0.03
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-100580",
