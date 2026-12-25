@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:00:57.498Z",
+ "updated": "2026-12-25T19:00:53.429Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -352,6 +352,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+     "desc": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses…",
+     "tags": [
+      "2026-12-25"
+     ],
+     "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
      "desc": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no…",
      "tags": [
@@ -388,16 +398,6 @@
       "2026-12-25"
      ],
      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-     "desc": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
     }
    ]
   }
