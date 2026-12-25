@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:00:53.429Z",
+ "updated": "2026-12-25T23:00:53.328Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -240,35 +240,35 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-127430 — advisory",
-     "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise…",
+     "title": "CVE-2026-155111 — advisory",
+     "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute…",
      "tags": [
-      "published 2026-12-15",
-      "EPSS 0.5%"
+      "published 2026-12-18",
+      "EPSS 1.7%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-127470 — advisory",
-     "desc": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle…",
+     "title": "CVE-2026-133146 — advisory",
+     "desc": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm…",
      "tags": [
-      "published 2026-12-15",
-      "EPSS 0.6%"
+      "published 2026-12-17",
+      "EPSS 2.9%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
     },
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-127506 — advisory",
-     "desc": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to…",
+     "title": "CVE-2026-156530 — advisory",
+     "desc": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method…",
      "tags": [
-      "published 2026-12-15",
-      "EPSS 1.1%"
+      "published 2026-12-21",
+      "EPSS 0.7%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
     }
    ]
   },
@@ -352,6 +352,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+     "desc": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed…",
+     "tags": [
+      "2026-12-25"
+     ],
+     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
      "desc": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses…",
      "tags": [
@@ -388,16 +398,6 @@
       "2026-12-25"
      ],
      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-     "desc": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
     }
    ]
   }
