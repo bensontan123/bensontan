@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:00:58.013Z",
+ "updated": "2026-12-25T18:00:57.498Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -352,6 +352,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "desc": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no…",
+     "tags": [
+      "2026-12-25"
+     ],
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
      "desc": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its…",
      "tags": [
@@ -388,16 +398,6 @@
       "2026-12-25"
      ],
      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-     "desc": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
     }
    ]
   }
