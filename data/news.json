@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:01:09.737Z",
+ "updated": "2026-12-25T15:47:48.004Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -111,17 +111,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261222"
-  },
-  {
-   "date": "2026-12-22",
-   "region": "JP",
-   "cat": "News",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "desc": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.",
-   "tags": [
-    "BleepingComputer"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
   },
   {
    "date": "2026-12-21",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-180"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-204)",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260038.html"
   }
  ]
 }
