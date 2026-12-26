@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:00:55.279Z",
+ "updated": "2026-12-26T15:00:52.605Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -66,7 +66,7 @@
       "ServiceNow ServiceNow AI Platform",
       "KEV added 2026-12-22",
       "remediate by 2026-12-25",
-      "EPSS 3.1%"
+      "EPSS 3.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
     }
@@ -154,7 +154,7 @@
       "Vercel Next.js",
       "KEV added 2026-12-16",
       "remediate by 2026-12-19",
-      "EPSS 99.7%"
+      "EPSS 99.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
     },
@@ -180,7 +180,7 @@
       "Drupal Core",
       "KEV added 2026-12-17",
       "remediate by 2026-12-20",
-      "EPSS 11.3%"
+      "EPSS 24.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
     },
@@ -199,16 +199,16 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
-     "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+     "sev": "HIGH",
+     "title": "CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability",
+     "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of…",
      "tags": [
       "Mitel MiCollab",
       "KEV added 2026-12-18",
       "remediate by 2026-12-21",
-      "EPSS 3.8%"
+      "EPSS 5.6%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
     }
    ]
   },
@@ -305,7 +305,7 @@
      "tags": [
       "npm @line/liff",
       "published 2026-12-23",
-      "EPSS 0.4%"
+      "EPSS 0.5%"
      ],
      "link": "https://github.com/advisories/GHSA-wppr-qmp4-w627"
     },
@@ -359,6 +359,16 @@
      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
     },
     {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+     "desc": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
+     "tags": [
+      "2026-12-26"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
@@ -387,16 +397,6 @@
       "2026-12-25"
      ],
      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-     "desc": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
     }
    ]
   }
