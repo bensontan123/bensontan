@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:00:54.314Z",
+ "updated": "2026-12-26T17:01:00.736Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -361,6 +361,16 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+     "desc": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+     "tags": [
+      "2026-12-26"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
      "desc": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
      "tags": [
@@ -387,16 +397,6 @@
       "2026-12-25"
      ],
      "link": "https://isc.sans.edu/diary/rss/33654"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-     "desc": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
     }
    ]
   }
