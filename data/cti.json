@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:00:53.328Z",
+ "updated": "2026-12-26T07:00:52.304Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,6 +340,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+     "desc": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer…",
+     "tags": [
+      "2026-12-26"
+     ],
+     "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
@@ -388,16 +398,6 @@
       "2026-12-25"
      ],
      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-     "desc": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
     }
    ]
   }

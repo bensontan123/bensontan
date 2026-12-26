@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-25T19:00:53.429Z",
+ "updated": "2026-12-26T07:00:52.304Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-26",
+   "region": "AU",
+   "cat": "News",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "desc": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer…",
+   "tags": [
+    "The Hacker News"
+   ],
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+  },
   {
    "date": "2026-12-25",
    "region": "ID",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-181"
-  },
-  {
-   "date": "2026-12-09",
-   "region": "SG",
-   "cat": "Advisory",
-   "title": "Multiple Vulnerabilities Affecting Microsoft Internet Information Services (IIS) Servers",
-   "desc": "Attackers can exploit vulnerabilities affecting Microsoft Internet Information Services (IIS) servers to execute arbitrary code remotely or disclose sensitive information. Patch immediately.",
-   "tags": [
-    "SingCERT"
-   ],
-   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-180"
   }
  ]
 }
