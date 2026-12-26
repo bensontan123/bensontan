@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:00:52.605Z",
+ "updated": "2026-12-26T16:00:54.314Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -361,6 +361,16 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
+     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+     "desc": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+     "tags": [
+      "2026-12-26"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
      "desc": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
      "tags": [
@@ -387,16 +397,6 @@
       "2026-12-25"
      ],
      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-     "desc": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:00:52.605Z",
+ "updated": "2026-12-26T16:00:54.314Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -520,20 +520,6 @@
    "epss": 0.007
   },
   {
-   "id": "CVE-2026-159640",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or…",
-   "published": "2026-12-25",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640",
-   "epss": 0.031
-  },
-  {
    "id": "CVE-2026-160090",
    "origin": "NVD",
    "product": "",
@@ -601,6 +587,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597",
    "epss": 0.005
+  },
+  {
+   "id": "CVE-2026-155911",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is…",
+   "published": "2026-12-18",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-100580",
