@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:00:57.034Z",
+ "updated": "2026-12-26T13:00:55.279Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -251,6 +251,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-160191 — advisory",
+     "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+     "tags": [
+      "published 2026-12-26"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-133146 — advisory",
      "desc": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm…",
      "tags": [
@@ -258,17 +268,6 @@
       "EPSS 2.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-156530 — advisory",
-     "desc": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method…",
-     "tags": [
-      "published 2026-12-21",
-      "EPSS 0.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
     }
    ]
   },
@@ -360,6 +359,16 @@
      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
     },
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+     "desc": "Wireshark has a new, nifty feature: distribution statistics.",
+     "tags": [
+      "2026-12-25"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33654"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -388,16 +397,6 @@
       "2026-12-25"
      ],
      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-     "desc": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
     }
    ]
   }

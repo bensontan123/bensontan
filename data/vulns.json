@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:24:07.079Z",
+ "updated": "2026-12-26T13:00:55.279Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -451,6 +451,19 @@
    "epss": 0.008
   },
   {
+   "id": "CVE-2026-160191",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+   "published": "2026-12-26",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191"
+  },
+  {
    "id": "CVE-2026-156530",
    "origin": "NVD",
    "product": "",
@@ -534,6 +547,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160090"
   },
   {
+   "id": "CVE-2026-160190",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+   "published": "2026-12-26",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190"
+  },
+  {
    "id": "CVE-2026-160087",
    "origin": "NVD",
    "product": "",
@@ -573,34 +599,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597",
    "epss": 0.005
-  },
-  {
-   "id": "CVE-2026-155911",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is…",
-   "published": "2026-12-18",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911",
-   "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-156256",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command…",
-   "published": "2026-12-21",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256",
-   "epss": 0.032
   },
   {
    "id": "CVE-2026-100580",
