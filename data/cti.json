@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:01:00.736Z",
+ "updated": "2026-12-26T17:43:21.910Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -361,7 +361,7 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
      "desc": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
      "tags": [
       "2026-12-26"
