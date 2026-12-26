@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:00:52.304Z",
+ "updated": "2026-12-26T10:00:55.659Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -190,17 +190,6 @@
    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
   },
   {
-   "date": "2026-12-21",
-   "region": "KR",
-   "cat": "News",
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "desc": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
-  },
-  {
    "date": "2026-12-18",
    "region": "HK",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-181"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Multiple Vulnerabilities Affecting Microsoft Internet Information Services (IIS) Servers",
+   "desc": "Attackers can exploit vulnerabilities affecting Microsoft Internet Information Services (IIS) servers to execute arbitrary code remotely or disclose sensitive information. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-180"
   }
  ]
 }
