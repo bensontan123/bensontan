@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:00:55.780Z",
+ "updated": "2026-12-27T15:00:52.924Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -254,7 +254,8 @@
      "title": "CVE-2026-160191 — advisory",
      "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
      "tags": [
-      "published 2026-12-26"
+      "published 2026-12-26",
+      "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191"
     },
