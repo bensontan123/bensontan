@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:00:52.437Z",
+ "updated": "2026-12-27T22:25:46.819Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -451,6 +451,19 @@
    "epss": 0.008
   },
   {
+   "id": "CVE-2026-160317",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is…",
+   "published": "2026-12-27",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317"
+  },
+  {
    "id": "CVE-2026-160191",
    "origin": "NVD",
    "product": "",
@@ -617,20 +630,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256",
    "epss": 0.032
-  },
-  {
-   "id": "CVE-2026-156281",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote…",
-   "published": "2026-12-21",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281",
-   "epss": 0.012
   },
   {
    "id": "CVE-2026-100580",
