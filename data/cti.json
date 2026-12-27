@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:59:41.601Z",
+ "updated": "2026-12-27T22:00:54.298Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,16 +340,6 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-     "desc": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
-     "tags": [
-      "2026-12-27"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33656"
-    },
-    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -398,6 +388,16 @@
       "2026-12-26"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+     "desc": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+     "tags": [
+      "2026-12-26"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
     }
    ]
   }
