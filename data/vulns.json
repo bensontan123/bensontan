@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:59:41.601Z",
+ "updated": "2026-12-27T21:00:52.437Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -10,8 +10,8 @@
  "catalogCount": 1867,
  "counts": {
   "kev": 24,
-  "nvd": 14,
-  "ghsa": 10
+  "nvd": 15,
+  "ghsa": 9
  },
  "items": [
   {
@@ -619,6 +619,20 @@
    "epss": 0.032
   },
   {
+   "id": "CVE-2026-156281",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote…",
+   "published": "2026-12-21",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281",
+   "epss": 0.012
+  },
+  {
    "id": "CVE-2026-100580",
    "origin": "GHSA",
    "product": "npm openclaw",
@@ -752,21 +766,6 @@
    "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
    "ghsaId": "GHSA-72p2-79fg-pvph",
    "epss": 0.002
-  },
-  {
-   "id": "CVE-2026-100593",
-   "origin": "GHSA",
-   "product": "npm openclaw",
-   "name": "OpenClaw: Group activation changes could omit owner authorization",
-   "desc": "OpenClaw: Group activation changes could omit owner authorization",
-   "published": "2026-12-22",
-   "cvss": 5.4,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
-   "ghsaId": "GHSA-q9j5-4xr6-xqqw",
-   "epss": 0.001
   }
  ]
 }
