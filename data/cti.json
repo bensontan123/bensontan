@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:00:56.402Z",
+ "updated": "2026-12-27T13:00:55.780Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,6 +339,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+     "desc": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+     "tags": [
+      "2026-12-27"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33656"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -387,16 +397,6 @@
       "2026-12-26"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-     "desc": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed…",
-     "tags": [
-      "2026-12-25"
-     ],
-     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
     }
    ]
   }
