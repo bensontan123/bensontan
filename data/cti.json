@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:00:52.924Z",
+ "updated": "2026-12-27T16:01:00.372Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -350,6 +350,16 @@
      "link": "https://isc.sans.edu/diary/rss/33656"
     },
     {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Rogers warns of data breach impacting internet and TV customers",
+     "desc": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
+     "tags": [
+      "2026-12-27"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -388,16 +398,6 @@
       "2026-12-26"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-     "desc": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
-     "tags": [
-      "2026-12-26"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
     }
    ]
   }
