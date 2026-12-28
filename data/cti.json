@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:00:57.086Z",
+ "updated": "2026-12-28T11:00:57.015Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -388,14 +388,14 @@
      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-     "desc": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "desc": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
      "tags": [
       "2026-12-27"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33656"
+     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
     }
    ]
   }
