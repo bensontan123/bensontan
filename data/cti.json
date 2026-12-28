@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:01:09.053Z",
+ "updated": "2026-12-28T14:01:09.637Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -390,12 +390,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Academic publishing giant Springer Nature hit by cyberattack",
-     "desc": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.",
+     "title": "Microsoft Teams now lets admins block custom file extensions",
+     "desc": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
      "tags": [
       "2026-12-28"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
     }
    ]
   }
