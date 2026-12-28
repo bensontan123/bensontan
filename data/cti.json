@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:00:58.291Z",
+ "updated": "2026-12-28T16:00:56.931Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -392,12 +392,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Microsoft to disable Exchange Online basic auth by default in January",
-     "desc": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
+     "title": "Mistral AI discloses breach, asks users to rotate credentials",
+     "desc": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
      "tags": [
       "2026-12-28"
      ],
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+     "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
     }
    ]
   }
