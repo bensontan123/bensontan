@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:00:52.859Z",
+ "updated": "2026-12-28T06:53:28.141Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,6 +340,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+     "desc": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the…",
+     "tags": [
+      "2026-12-28"
+     ],
+     "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
      "desc": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs…",
      "tags": [
@@ -386,16 +396,6 @@
       "2026-12-27"
      ],
      "link": "https://isc.sans.edu/diary/rss/33656"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Vodafone data breach exposes banking details of some UK customers",
-     "desc": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
-     "tags": [
-      "2026-12-27"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
     }
    ]
   }
