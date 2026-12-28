@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:00:56.388Z",
+ "updated": "2026-12-28T21:01:12.171Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -479,6 +479,20 @@
    "epss": 0.007
   },
   {
+   "id": "GHSA-h42g-x9f9-rgvr",
+   "origin": "GHSA",
+   "product": "maven nu.validator:validator",
+   "name": "Validator has remote code execution in the checker service through request-supplied schemas",
+   "desc": "Validator has remote code execution in the checker service through request-supplied schemas",
+   "published": "2026-12-28",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+   "ghsaId": "GHSA-h42g-x9f9-rgvr"
+  },
+  {
    "id": "CVE-2026-156530",
    "origin": "NVD",
    "product": "",
@@ -507,20 +521,6 @@
    "epss": 0.011
   },
   {
-   "id": "CVE-2026-160090",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group write permission, not per-computer deploy permission. Authenticated users with group write rights can create deployment rules installing…",
-   "published": "2026-12-26",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160090",
-   "epss": 0.007
-  },
-  {
    "id": "CVE-2026-160190",
    "origin": "NVD",
    "product": "",
@@ -533,34 +533,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190",
    "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-160639",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious <cluster>-kubeconfig Cluster API Secret whose exec plugin runs on the…",
-   "published": "2026-12-28",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / Passive",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160639",
-   "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-160087",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to issue a JWT with a chosen username can obtain tokens as that existing user and…",
-   "published": "2026-12-26",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / High / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160087",
-   "epss": 0.01
   },
   {
    "id": "CVE-2026-155911",
@@ -647,6 +619,48 @@
    "epss": 0.01
   },
   {
+   "id": "CVE-2026-158539",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+   "published": "2026-12-23",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539",
+   "epss": 0.024
+  },
+  {
+   "id": "CVE-2026-158540",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public…",
+   "published": "2026-12-23",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540",
+   "epss": 0.011
+  },
+  {
+   "id": "CVE-2026-160235",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/* routes on direct-connection configured instances to mint API keys, publish…",
+   "published": "2026-12-26",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160235",
+   "epss": 0.015
+  },
+  {
    "id": "CVE-2026-161175",
    "origin": "GHSA",
    "product": "pip python-arango-async",
@@ -689,21 +703,6 @@
    "ghsaId": "GHSA-3rhv-q43w-vpjg"
   },
   {
-   "id": "CVE-2026-55560",
-   "origin": "GHSA",
-   "product": "pip wsgidav",
-   "name": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
-   "desc": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
-   "published": "2026-12-23",
-   "cvss": 7.4,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
-   "ghsaId": "GHSA-wm65-64rq-rh8r",
-   "epss": 0.008
-  },
-  {
    "id": "CVE-2026-161167",
    "origin": "GHSA",
    "product": "composer mantisbt/mantisbt",
@@ -732,6 +731,20 @@
    "ghsaId": "GHSA-6x7h-hm8p-xch9"
   },
   {
+   "id": "CVE-2026-159119",
+   "origin": "GHSA",
+   "product": "npm node-forge",
+   "name": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+   "desc": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+   "published": "2026-12-28",
+   "cvss": 5.9,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+   "ghsaId": "GHSA-v27q-xm59-5w47"
+  },
+  {
    "id": "CVE-2026-161177",
    "origin": "GHSA",
    "product": "npm @tapflowio/relay",
@@ -744,20 +757,6 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
    "ghsaId": "GHSA-jj96-5xwq-j8mx"
-  },
-  {
-   "id": "GHSA-f37j-mqhm-fvh9",
-   "origin": "GHSA",
-   "product": "npm @novu/application-generic",
-   "name": "Novu: Environment-scoped API keys can read sibling-environment workflows",
-   "desc": "Novu: Environment-scoped API keys can read sibling-environment workflows",
-   "published": "2026-12-23",
-   "cvss": 4.3,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
-   "ghsaId": "GHSA-f37j-mqhm-fvh9"
   }
  ]
 }
