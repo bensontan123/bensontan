@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:00:55.786Z",
+ "updated": "2026-12-28T04:01:03.942Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -338,6 +338,26 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+     "desc": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which…",
+     "tags": [
+      "2026-12-28"
+     ],
+     "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+     "desc": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+     "tags": [
+      "2026-12-27"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33656"
+    },
+    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -376,26 +396,6 @@
       "2026-12-26"
      ],
      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-     "desc": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
-     "tags": [
-      "2026-12-26"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-     "desc": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
-     "tags": [
-      "2026-12-26"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
     }
    ]
   }
