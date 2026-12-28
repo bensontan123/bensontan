@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:00:57.610Z",
+ "updated": "2026-12-28T19:12:05.695Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,58 +277,58 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-161168 — MantisBT: Custom-field write-access control bypass via group actions",
-     "desc": "MantisBT: Custom-field write-access control bypass via group actions",
-     "tags": [
-      "composer mantisbt/mantisbt",
-      "published 2026-12-28"
-     ],
-     "link": "https://github.com/advisories/GHSA-5xh9-366r-7965"
-    },
-    {
-     "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-161176 — Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
-     "desc": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
-     "tags": [
-      "npm tapflow",
-      "published 2026-12-28"
-     ],
-     "link": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-161177 — Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
-     "desc": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+     "title": "CVE-2026-161183 — Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+     "desc": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
      "tags": [
       "npm @tapflowio/relay",
       "published 2026-12-28"
      ],
-     "link": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx"
+     "link": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-161175 — python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+     "desc": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+     "tags": [
+      "pip python-arango-async",
+      "published 2026-12-28"
+     ],
+     "link": "https://github.com/advisories/GHSA-x376-cmxx-85c7"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-161173 — MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+     "desc": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+     "tags": [
+      "composer mantisbt/mantisbt",
+      "published 2026-12-28"
+     ],
+     "link": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-161167 — MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+     "desc": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+     "tags": [
+      "composer mantisbt/mantisbt",
+      "published 2026-12-28"
+     ],
+     "link": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf"
     },
     {
      "cat": "GHSA",
      "sev": "LOW",
-     "title": "CVE-2026-159084 — Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
-     "desc": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+     "title": "CVE-2026-161172 — MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+     "desc": "MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
      "tags": [
-      "npm node-forge",
+      "composer mantisbt/mantisbt",
       "published 2026-12-28"
      ],
-     "link": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-159115 — Forge: Certificates can be changed without invalidating their signature through another encoding",
-     "desc": "Forge: Certificates can be changed without invalidating their signature through another encoding",
-     "tags": [
-      "npm node-forge",
-      "published 2026-12-28"
-     ],
-     "link": "https://github.com/advisories/GHSA-4f24-j528-49r3"
+     "link": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32"
     }
    ]
   },

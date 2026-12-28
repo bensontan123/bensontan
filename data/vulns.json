@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:00:57.610Z",
+ "updated": "2026-12-28T19:12:05.695Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -647,34 +647,32 @@
    "epss": 0.01
   },
   {
-   "id": "CVE-2026-100580",
+   "id": "CVE-2026-161175",
    "origin": "GHSA",
-   "product": "npm openclaw",
-   "name": "OpenClaw : Cron tool could accept mixed-case command payloads",
-   "desc": "OpenClaw : Cron tool could accept mixed-case command payloads",
-   "published": "2026-12-22",
+   "product": "pip python-arango-async",
+   "name": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+   "desc": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+   "published": "2026-12-28",
    "cvss": 8.8,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
-   "ghsaId": "GHSA-8xxh-v4vc-qvm4",
-   "epss": 0.003
+   "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+   "ghsaId": "GHSA-x376-cmxx-85c7"
   },
   {
-   "id": "CVE-2026-100597",
+   "id": "CVE-2026-161183",
    "origin": "GHSA",
-   "product": "npm openclaw",
-   "name": "OpenClaw : OpenShell filesystem mutations could race path validation",
-   "desc": "OpenClaw : OpenShell filesystem mutations could race path validation",
-   "published": "2026-12-22",
-   "cvss": 7.8,
+   "product": "npm @tapflowio/relay",
+   "name": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+   "desc": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+   "published": "2026-12-28",
+   "cvss": 7.5,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
-   "ghsaId": "GHSA-crg9-c62w-j2p5",
-   "epss": 0.001
+   "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+   "ghsaId": "GHSA-9q7f-p82q-6r7x"
   },
   {
    "id": "CVE-2026-161176",
@@ -706,34 +704,32 @@
    "epss": 0.008
   },
   {
-   "id": "CVE-2026-59261",
+   "id": "CVE-2026-161167",
    "origin": "GHSA",
-   "product": "npm openclaw",
-   "name": "OpenClaw : Workspace dotenv files could override provider credentials",
-   "desc": "OpenClaw : Workspace dotenv files could override provider credentials",
-   "published": "2026-12-22",
-   "cvss": 7.1,
+   "product": "composer mantisbt/mantisbt",
+   "name": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+   "desc": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+   "published": "2026-12-28",
+   "cvss": null,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
-   "ghsaId": "GHSA-4pqj-3c56-5fqq",
-   "epss": 0.002
+   "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+   "ghsaId": "GHSA-jpf2-wjmq-x6cf"
   },
   {
-   "id": "CVE-2026-100593",
+   "id": "CVE-2026-161173",
    "origin": "GHSA",
-   "product": "npm openclaw",
-   "name": "OpenClaw: Group activation changes could omit owner authorization",
-   "desc": "OpenClaw: Group activation changes could omit owner authorization",
-   "published": "2026-12-22",
-   "cvss": 5.4,
+   "product": "composer mantisbt/mantisbt",
+   "name": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+   "desc": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+   "published": "2026-12-28",
+   "cvss": 6.5,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
-   "ghsaId": "GHSA-q9j5-4xr6-xqqw",
-   "epss": 0.001
+   "url": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9",
+   "ghsaId": "GHSA-6x7h-hm8p-xch9"
   },
   {
    "id": "CVE-2026-161177",
