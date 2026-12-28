@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:00:55.659Z",
+ "updated": "2026-12-28T15:00:58.291Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -100,17 +100,6 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
-  },
-  {
-   "date": "2026-12-23",
-   "region": "AU",
-   "cat": "News",
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "desc": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
-   "tags": [
-    "BleepingComputer"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
   },
   {
    "date": "2026-12-22",
@@ -265,6 +254,17 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-180"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Alert Regarding Vulnerabilities in Adobe Acrobat and Reader (APSB26-204)",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260038.html"
   }
  ]
 }
