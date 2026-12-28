@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:00:54.962Z",
+ "updated": "2026-12-28T18:01:00.051Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -341,6 +341,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+     "desc": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages?…",
+     "tags": [
+      "2026-12-28"
+     ],
+     "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
      "desc": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and…",
      "tags": [
@@ -387,16 +397,6 @@
       "2026-12-28"
      ],
      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-     "desc": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs…",
-     "tags": [
-      "2026-12-28"
-     ],
-     "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
     }
    ]
   }
