@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:00:56.931Z",
+ "updated": "2026-12-28T17:00:54.962Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -251,17 +251,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-155111 — advisory",
-     "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute…",
-     "tags": [
-      "published 2026-12-18",
-      "EPSS 1.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-160191 — advisory",
      "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
      "tags": [
@@ -269,12 +258,34 @@
       "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-156530 — advisory",
+     "desc": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method…",
+     "tags": [
+      "published 2026-12-21",
+      "EPSS 0.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-159115 — Forge: Certificates can be changed without invalidating their signature through another encoding",
+     "desc": "Forge: Certificates can be changed without invalidating their signature through another encoding",
+     "tags": [
+      "npm node-forge",
+      "published 2026-12-28"
+     ],
+     "link": "https://github.com/advisories/GHSA-4f24-j528-49r3"
+    },
     {
      "cat": "GHSA",
      "sev": "HIGH",
@@ -321,24 +332,52 @@
       "EPSS 0.2%"
      ],
      "link": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-100597 — OpenClaw : OpenShell filesystem mutations could race path validation",
-     "desc": "OpenClaw : OpenShell filesystem mutations could race path validation",
-     "tags": [
-      "npm openclaw",
-      "published 2026-12-22",
-      "EPSS 0.1%"
-     ],
-     "link": "https://github.com/advisories/GHSA-crg9-c62w-j2p5"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+     "desc": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and…",
+     "tags": [
+      "2026-12-28"
+     ],
+     "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+     "desc": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24…",
+     "tags": [
+      "2026-12-28"
+     ],
+     "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+     "desc": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to…",
+     "tags": [
+      "2026-12-28"
+     ],
+     "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+     "desc": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and…",
+     "tags": [
+      "2026-12-28"
+     ],
+     "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
@@ -358,46 +397,6 @@
       "2026-12-28"
      ],
      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-     "desc": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were…",
-     "tags": [
-      "2026-12-28"
-     ],
-     "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-     "desc": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed…",
-     "tags": [
-      "2026-12-28"
-     ],
-     "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-     "desc": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which…",
-     "tags": [
-      "2026-12-28"
-     ],
-     "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Mistral AI discloses breach, asks users to rotate credentials",
-     "desc": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
-     "tags": [
-      "2026-12-28"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
     }
    ]
   }

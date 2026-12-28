@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:00:58.291Z",
+ "updated": "2026-12-28T17:00:54.962Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -168,17 +168,6 @@
    "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261221"
   },
   {
-   "date": "2026-12-21",
-   "region": "APAC",
-   "cat": "News",
-   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "desc": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
-  },
-  {
    "date": "2026-12-18",
    "region": "HK",
    "cat": "Advisory",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260038.html"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases December 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260037.html"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:00:56.931Z",
+ "updated": "2026-12-28T17:00:54.962Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -10,8 +10,8 @@
  "catalogCount": 1867,
  "counts": {
   "kev": 24,
-  "nvd": 15,
-  "ghsa": 9
+  "nvd": 16,
+  "ghsa": 8
  },
  "items": [
   {
@@ -507,20 +507,6 @@
    "epss": 0.011
   },
   {
-   "id": "CVE-2026-159562",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. An attacker who can…",
-   "published": "2026-12-24",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
-   "epss": 0.007
-  },
-  {
    "id": "CVE-2026-160090",
    "origin": "NVD",
    "product": "",
@@ -577,6 +563,19 @@
    "epss": 0.01
   },
   {
+   "id": "CVE-2026-160829",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "LuCI luci-app-firewall through 25.12.7 contains a stored cross-site scripting vulnerability in rule_src_txt() that places unescaped DHCP host names into a data-tooltip attribute rendered as HTML. Adjacent network attackers can set a malicious DHCP client host name on a device matched by a source…",
+   "published": "2026-12-28",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Adjacent / Low / Passive",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160829"
+  },
+  {
    "id": "CVE-2026-155911",
    "origin": "NVD",
    "product": "",
@@ -631,6 +630,20 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354",
    "epss": 0.031
+  },
+  {
+   "id": "CVE-2026-156911",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature. The attack may be launched remotely. The exploit has been…",
+   "published": "2026-12-22",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156911",
+   "epss": 0.004
   },
   {
    "id": "CVE-2026-100580",
@@ -691,21 +704,6 @@
    "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
    "ghsaId": "GHSA-4wvr-f35r-f8w4",
    "epss": 0.002
-  },
-  {
-   "id": "CVE-2026-145164",
-   "origin": "GHSA",
-   "product": "npm domutils",
-   "name": "domutils: Nested feed items multiply media objects in getFeed()",
-   "desc": "domutils: Nested feed items multiply media objects in getFeed()",
-   "published": "2026-12-22",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
-   "ghsaId": "GHSA-67qx-9g9r-35qr",
-   "epss": 0.015
   },
   {
    "id": "CVE-2026-55560",
