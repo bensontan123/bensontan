@@ -1,36 +1,19 @@
 {
- "updated": "2026-12-28T19:12:05.695Z",
+ "updated": "2026-12-28T20:00:56.388Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
   "NVD",
   "GHSA"
  ],
- "catalogVersion": "2026.12.23",
- "catalogCount": 1867,
+ "catalogVersion": "2026.12.28",
+ "catalogCount": 1870,
  "counts": {
   "kev": 24,
   "nvd": 16,
   "ghsa": 8
  },
  "items": [
-  {
-   "id": "CVE-2026-120017",
-   "origin": "KEV",
-   "product": "SAP NetWeaver AS ABAP and ABAP Platform",
-   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could…",
-   "kevAdded": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "published": "2026-11-10",
-   "cvss": 10,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-   "epss": 0.013
-  },
   {
    "id": "CVE-2026-146868",
    "origin": "KEV",
@@ -47,6 +30,23 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
    "epss": 0.025
+  },
+  {
+   "id": "CVE-2026-152654",
+   "origin": "KEV",
+   "product": "SonicWall SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when…",
+   "kevAdded": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "published": "2026-12-17",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "epss": 0.02
   },
   {
    "id": "CVE-2026-155111",
@@ -66,23 +66,6 @@
    "epss": 0.017
   },
   {
-   "id": "CVE-2024-3157",
-   "origin": "KEV",
-   "product": "Google Chromium",
-   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-   "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize…",
-   "kevAdded": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false,
-   "published": "2024-04-10",
-   "cvss": 9.6,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / Required",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-   "epss": 0.019
-  },
-  {
    "id": "CVE-2026-133146",
    "origin": "KEV",
    "product": "Ping Identity PingAM",
@@ -98,6 +81,23 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
    "epss": 0.029
+  },
+  {
+   "id": "CVE-2026-139968",
+   "origin": "KEV",
+   "product": "Six Apart Movable Type",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+   "kevAdded": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "published": "2026-12-23",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "epss": 0.022
   },
   {
    "id": "CVE-2026-125615",
@@ -166,23 +166,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
    "epss": 0.03
-  },
-  {
-   "id": "CVE-2025-29927",
-   "origin": "KEV",
-   "product": "Vercel Next.js",
-   "name": "Vercel Next.js Improper Authorization Vulnerability",
-   "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-   "kevAdded": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "published": "2025-03-21",
-   "cvss": 9.1,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-   "epss": 0.99
   },
   {
    "id": "CVE-2026-146888",
@@ -387,6 +370,23 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
    "epss": 0.018
+  },
+  {
+   "id": "CVE-2026-155261",
+   "origin": "KEV",
+   "product": "Rocket Software Rocket Terminal Emulator",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible…",
+   "kevAdded": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "published": "2026-12-18",
+   "cvss": 6.9,
+   "severity": "MEDIUM",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "epss": 0.006
   },
   {
    "id": "CVE-2026-146879",

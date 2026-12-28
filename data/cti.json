@@ -1,10 +1,49 @@
 {
- "updated": "2026-12-28T19:12:05.695Z",
+ "updated": "2026-12-28T20:00:56.388Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
    "label": "Newly exploited — latest CISA KEV additions",
    "items": [
+    {
+     "cat": "KEV",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-152654 — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when…",
+     "tags": [
+      "SonicWall SMA1000 Appliances",
+      "KEV added 2026-12-28",
+      "remediate by 2026-12-31",
+      "EPSS 2.0%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    {
+     "cat": "KEV",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-139968 — Six Apart Movable Type Code Injection Vulnerability",
+     "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+     "tags": [
+      "Six Apart Movable Type",
+      "KEV added 2026-12-28",
+      "remediate by 2026-12-31",
+      "EPSS 2.2%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    },
+    {
+     "cat": "KEV",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-155261 — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+     "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible…",
+     "tags": [
+      "Rocket Software Rocket Terminal Emulator",
+      "KEV added 2026-12-28",
+      "remediate by 2026-12-31",
+      "EPSS 0.6%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+    },
     {
      "cat": "KEV",
      "sev": "HIGH",
@@ -30,45 +69,6 @@
       "EPSS 3.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-    },
-    {
-     "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-125615 — Six Apart Movable Type OS Command Injection Vulnerability",
-     "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-     "tags": [
-      "Six Apart Movable Type",
-      "KEV added 2026-12-23",
-      "remediate by 2026-12-26",
-      "EPSS 82.5%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
-    },
-    {
-     "cat": "KEV",
-     "sev": "HIGH",
-     "title": "CVE-2026-144980 — Six Apart Movable Type Observable Discrepancy Vulnerability",
-     "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-     "tags": [
-      "Six Apart Movable Type",
-      "KEV added 2026-12-23",
-      "remediate by 2026-12-26",
-      "EPSS 1.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
-    },
-    {
-     "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
-     "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
-     "tags": [
-      "ServiceNow ServiceNow AI Platform",
-      "KEV added 2026-12-22",
-      "remediate by 2026-12-25",
-      "EPSS 3.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
     }
    ]
   },
@@ -148,19 +148,6 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
-     "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
-     "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-     "tags": [
-      "Vercel Next.js",
-      "KEV added 2026-12-16",
-      "remediate by 2026-12-19",
-      "EPSS 99.0%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
      "title": "CVE-2026-125615 — Six Apart Movable Type OS Command Injection Vulnerability",
      "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
      "tags": [
@@ -209,6 +196,19 @@
       "EPSS 5.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
+     "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+     "tags": [
+      "Mitel MiCollab",
+      "KEV added 2026-12-18",
+      "remediate by 2026-12-21",
+      "EPSS 3.8%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     }
    ]
   },
