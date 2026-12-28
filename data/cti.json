@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:01:12.171Z",
+ "updated": "2026-12-28T22:00:57.114Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -218,39 +218,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-159152 — advisory",
-     "desc": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private…",
-     "tags": [
-      "published 2026-12-24",
-      "EPSS 1.0%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-159443 — advisory",
-     "desc": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and…",
-     "tags": [
-      "published 2026-12-24",
-      "EPSS 0.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-160651 — advisory",
-     "desc": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and…",
-     "tags": [
-      "published 2026-12-28",
-      "EPSS 1.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-160191 — advisory",
      "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
      "tags": [
@@ -269,6 +236,39 @@
       "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-157897 — advisory",
+     "desc": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__…",
+     "tags": [
+      "published 2026-12-22",
+      "EPSS 1.1%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157897"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-160190 — advisory",
+     "desc": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+     "tags": [
+      "published 2026-12-26",
+      "EPSS 0.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-156256 — advisory",
+     "desc": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command…",
+     "tags": [
+      "published 2026-12-21",
+      "EPSS 3.2%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256"
     }
    ]
   },
@@ -277,58 +277,59 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "GHSA-h42g-x9f9-rgvr — Validator has remote code execution in the checker service through request-supplied schemas",
-     "desc": "Validator has remote code execution in the checker service through request-supplied schemas",
-     "tags": [
-      "maven nu.validator:validator",
-      "published 2026-12-28"
-     ],
-     "link": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
-    },
-    {
-     "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-159119 — Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
-     "desc": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+     "title": "CVE-2026-159116 — Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+     "desc": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
      "tags": [
       "npm node-forge",
       "published 2026-12-28"
      ],
-     "link": "https://github.com/advisories/GHSA-v27q-xm59-5w47"
+     "link": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-161183 — Tapflow: Unauthenticated relay crash from a truncated multipart upload",
-     "desc": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+     "title": "CVE-2026-159117 — Forge: Host name check of forge.http ignores the names in subjectAltName",
+     "desc": "Forge: Host name check of forge.http ignores the names in subjectAltName",
      "tags": [
-      "npm @tapflowio/relay",
+      "npm node-forge",
       "published 2026-12-28"
      ],
-     "link": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x"
+     "link": "https://github.com/advisories/GHSA-9qhm-wq3j-j774"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-161175 — python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
-     "desc": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+     "title": "CVE-2026-161164 —  Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+     "desc": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
      "tags": [
-      "pip python-arango-async",
+      "npm node-forge",
       "published 2026-12-28"
      ],
-     "link": "https://github.com/advisories/GHSA-x376-cmxx-85c7"
+     "link": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-159118 — Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+     "desc": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+     "tags": [
+      "npm node-forge",
+      "published 2026-12-28"
+     ],
+     "link": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-161173 — MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
-     "desc": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+     "title": "CVE-2026-125160 — TYPO3 CMS: Information Disclosure in Form Framework",
+     "desc": "TYPO3 CMS: Information Disclosure in Form Framework",
      "tags": [
-      "composer mantisbt/mantisbt",
-      "published 2026-12-28"
+      "composer typo3/cms-form",
+      "published 2026-12-28",
+      "EPSS 0.9%"
      ],
-     "link": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9"
+     "link": "https://github.com/advisories/GHSA-98gj-8653-gqjx"
     }
    ]
   },
