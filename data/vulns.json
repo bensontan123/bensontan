@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:00:58.457Z",
+ "updated": "2026-12-28T03:00:55.786Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -464,6 +464,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317"
   },
   {
+   "id": "CVE-2026-160651",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and…",
+   "published": "2026-12-28",
+   "cvss": 10,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651"
+  },
+  {
    "id": "CVE-2026-160191",
    "origin": "NVD",
    "product": "",
@@ -615,20 +628,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597",
    "epss": 0.005
-  },
-  {
-   "id": "CVE-2026-155911",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is…",
-   "published": "2026-12-18",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911",
-   "epss": 0.007
   },
   {
    "id": "CVE-2026-100580",

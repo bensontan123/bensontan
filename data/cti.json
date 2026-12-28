@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:25:46.819Z",
+ "updated": "2026-12-28T03:00:55.786Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -250,6 +250,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-160651 — advisory",
+     "desc": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and…",
+     "tags": [
+      "published 2026-12-28"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-155111 — advisory",
      "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute…",
      "tags": [
@@ -257,17 +267,6 @@
       "EPSS 1.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-160191 — advisory",
-     "desc": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
-     "tags": [
-      "published 2026-12-26",
-      "EPSS 0.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191"
     }
    ]
   },
@@ -339,16 +338,6 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-     "desc": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
-     "tags": [
-      "2026-12-27"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33656"
-    },
-    {
      "cat": "BleepingComputer",
      "sev": "NEWS",
      "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -397,6 +386,16 @@
       "2026-12-26"
      ],
      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+     "desc": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+     "tags": [
+      "2026-12-26"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
     }
    ]
   }
