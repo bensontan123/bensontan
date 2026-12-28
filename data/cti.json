@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:00:57.015Z",
+ "updated": "2026-12-28T13:01:09.053Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -390,12 +390,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "Vodafone data breach exposes banking details of some UK customers",
-     "desc": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
+     "title": "Academic publishing giant Springer Nature hit by cyberattack",
+     "desc": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.",
      "tags": [
-      "2026-12-27"
+      "2026-12-28"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+     "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
     }
    ]
   }
