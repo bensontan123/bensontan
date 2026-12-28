@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:00:56.071Z",
+ "updated": "2026-12-28T08:01:01.763Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -260,13 +260,12 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-155111 — advisory",
-     "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute…",
+     "title": "CVE-2026-160603 — advisory",
+     "desc": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms. The manipulation results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not…",
      "tags": [
-      "published 2026-12-18",
-      "EPSS 1.7%"
+      "published 2026-12-28"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160603"
     }
    ]
   },
@@ -388,14 +387,14 @@
      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
     },
     {
-     "cat": "BleepingComputer",
+     "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "Vodafone data breach exposes banking details of some UK customers",
-     "desc": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
+     "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+     "desc": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
      "tags": [
       "2026-12-27"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+     "link": "https://isc.sans.edu/diary/rss/33656"
     }
    ]
   }
