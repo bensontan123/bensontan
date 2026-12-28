@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:00:57.114Z",
+ "updated": "2026-12-28T23:00:59.758Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -618,6 +618,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160954"
   },
   {
+   "id": "CVE-2026-160777",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated…",
+   "published": "2026-12-28",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+  },
+  {
    "id": "CVE-2026-156144",
    "origin": "NVD",
    "product": "",
@@ -644,20 +657,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157907",
    "epss": 0.012
-  },
-  {
-   "id": "CVE-2026-13261",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
-   "published": "2026-12-23",
-   "cvss": 9.1,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261",
-   "epss": 0.008
   },
   {
    "id": "CVE-2026-161175",

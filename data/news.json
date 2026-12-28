@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-28T17:00:54.962Z",
+ "updated": "2026-12-28T23:00:59.758Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-28",
+   "region": "JP",
+   "cat": "News",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "desc": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.",
+   "tags": [
+    "BleepingComputer"
+   ],
+   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+  },
   {
    "date": "2026-12-26",
    "region": "AU",
@@ -56,17 +67,6 @@
     "BleepingComputer"
    ],
    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-  },
-  {
-   "date": "2026-12-24",
-   "region": "JP",
-   "cat": "News",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "desc": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
-   "tags": [
-    "BleepingComputer"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
   },
   {
    "date": "2026-12-23",
