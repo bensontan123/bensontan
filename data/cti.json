@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:01:01.763Z",
+ "updated": "2026-12-28T10:00:57.086Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -260,12 +260,13 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-160603 — advisory",
-     "desc": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms. The manipulation results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not…",
+     "title": "CVE-2026-155111 — advisory",
+     "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute…",
      "tags": [
-      "published 2026-12-28"
+      "published 2026-12-18",
+      "EPSS 1.7%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160603"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
     }
    ]
   },
