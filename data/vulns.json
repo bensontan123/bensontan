@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:00:54.962Z",
+ "updated": "2026-12-28T19:00:57.610Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -563,19 +563,6 @@
    "epss": 0.01
   },
   {
-   "id": "CVE-2026-160829",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "LuCI luci-app-firewall through 25.12.7 contains a stored cross-site scripting vulnerability in rule_src_txt() that places unescaped DHCP host names into a data-tooltip attribute rendered as HTML. Adjacent network attackers can set a malicious DHCP client host name on a device matched by a source…",
-   "published": "2026-12-28",
-   "cvss": 9.4,
-   "severity": "CRITICAL",
-   "vector": "Adjacent / Low / Passive",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160829"
-  },
-  {
    "id": "CVE-2026-155911",
    "origin": "NVD",
    "product": "",
@@ -646,6 +633,20 @@
    "epss": 0.004
   },
   {
+   "id": "CVE-2026-157933",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and receive a login token…",
+   "published": "2026-12-22",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157933",
+   "epss": 0.01
+  },
+  {
    "id": "CVE-2026-100580",
    "origin": "GHSA",
    "product": "npm openclaw",
@@ -676,34 +677,18 @@
    "epss": 0.001
   },
   {
-   "id": "CVE-2026-100570",
+   "id": "CVE-2026-161176",
    "origin": "GHSA",
-   "product": "npm openclaw",
-   "name": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
-   "desc": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
-   "published": "2026-12-22",
-   "cvss": 7.8,
+   "product": "npm tapflow",
+   "name": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+   "desc": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+   "published": "2026-12-28",
+   "cvss": 7.5,
    "severity": "HIGH",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
-   "ghsaId": "GHSA-5mrc-77hj-xjxv",
-   "epss": 0.001
-  },
-  {
-   "id": "CVE-2026-100579",
-   "origin": "GHSA",
-   "product": "npm openclaw",
-   "name": "OpenClaw : message.action could trust spoofed requester provenance",
-   "desc": "OpenClaw : message.action could trust spoofed requester provenance",
-   "published": "2026-12-22",
-   "cvss": 7.6,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
-   "ghsaId": "GHSA-4wvr-f35r-f8w4",
-   "epss": 0.002
+   "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+   "ghsaId": "GHSA-3rhv-q43w-vpjg"
   },
   {
    "id": "CVE-2026-55560",
@@ -736,34 +721,47 @@
    "epss": 0.002
   },
   {
-   "id": "CVE-2026-150361",
-   "origin": "GHSA",
-   "product": "pip zeep",
-   "name": "zeep: XML Signature Wrapping in WS-Security signature verification",
-   "desc": "zeep: XML Signature Wrapping in WS-Security signature verification",
-   "published": "2026-12-22",
-   "cvss": null,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
-   "ghsaId": "GHSA-26xg-pprf-xrpv",
-   "epss": 0.005
-  },
-  {
-   "id": "CVE-2026-100574",
+   "id": "CVE-2026-100593",
    "origin": "GHSA",
    "product": "npm openclaw",
-   "name": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
-   "desc": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+   "name": "OpenClaw: Group activation changes could omit owner authorization",
+   "desc": "OpenClaw: Group activation changes could omit owner authorization",
    "published": "2026-12-22",
-   "cvss": 5.9,
+   "cvss": 5.4,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
-   "ghsaId": "GHSA-72p2-79fg-pvph",
-   "epss": 0.002
+   "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
+   "ghsaId": "GHSA-q9j5-4xr6-xqqw",
+   "epss": 0.001
+  },
+  {
+   "id": "CVE-2026-161177",
+   "origin": "GHSA",
+   "product": "npm @tapflowio/relay",
+   "name": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+   "desc": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+   "published": "2026-12-28",
+   "cvss": 4.3,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+   "ghsaId": "GHSA-jj96-5xwq-j8mx"
+  },
+  {
+   "id": "GHSA-f37j-mqhm-fvh9",
+   "origin": "GHSA",
+   "product": "npm @novu/application-generic",
+   "name": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+   "desc": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+   "published": "2026-12-23",
+   "cvss": 4.3,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
+   "ghsaId": "GHSA-f37j-mqhm-fvh9"
   }
  ]
 }

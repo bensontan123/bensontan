@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:01:00.051Z",
+ "updated": "2026-12-28T19:00:57.610Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,50 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-161168 — MantisBT: Custom-field write-access control bypass via group actions",
+     "desc": "MantisBT: Custom-field write-access control bypass via group actions",
+     "tags": [
+      "composer mantisbt/mantisbt",
+      "published 2026-12-28"
+     ],
+     "link": "https://github.com/advisories/GHSA-5xh9-366r-7965"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-161176 — Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+     "desc": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+     "tags": [
+      "npm tapflow",
+      "published 2026-12-28"
+     ],
+     "link": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-161177 — Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+     "desc": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+     "tags": [
+      "npm @tapflowio/relay",
+      "published 2026-12-28"
+     ],
+     "link": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-159084 — Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+     "desc": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+     "tags": [
+      "npm node-forge",
+      "published 2026-12-28"
+     ],
+     "link": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq"
+    },
+    {
+     "cat": "GHSA",
      "sev": "LOW",
      "title": "CVE-2026-159115 — Forge: Certificates can be changed without invalidating their signature through another encoding",
      "desc": "Forge: Certificates can be changed without invalidating their signature through another encoding",
@@ -285,53 +329,6 @@
       "published 2026-12-28"
      ],
      "link": "https://github.com/advisories/GHSA-4f24-j528-49r3"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-55560 — WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
-     "desc": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
-     "tags": [
-      "pip wsgidav",
-      "published 2026-12-23",
-      "EPSS 0.8%"
-     ],
-     "link": "https://github.com/advisories/GHSA-wm65-64rq-rh8r"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "GHSA-f37j-mqhm-fvh9 — Novu: Environment-scoped API keys can read sibling-environment workflows",
-     "desc": "Novu: Environment-scoped API keys can read sibling-environment workflows",
-     "tags": [
-      "npm @novu/application-generic",
-      "published 2026-12-23"
-     ],
-     "link": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-112148 — line/liff: DOM-based cross-site scripting",
-     "desc": "line/liff: DOM-based cross-site scripting",
-     "tags": [
-      "npm @line/liff",
-      "published 2026-12-23",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-wppr-qmp4-w627"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-59261 — OpenClaw : Workspace dotenv files could override provider credentials",
-     "desc": "OpenClaw : Workspace dotenv files could override provider credentials",
-     "tags": [
-      "npm openclaw",
-      "published 2026-12-22",
-      "EPSS 0.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq"
     }
    ]
   },
