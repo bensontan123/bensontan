@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:00:56.684Z",
+ "updated": "2026-12-29T21:00:59.075Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,61 +276,59 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-162095 — node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
-     "desc": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+     "sev": "HIGH",
+     "title": "CVE-2026-9147 — Uproot: Code Injection via TStreamerInfo Metadata",
+     "desc": "Uproot: Code Injection via TStreamerInfo Metadata",
+     "tags": [
+      "pip uproot",
+      "published 2026-12-29",
+      "EPSS 0.2%"
+     ],
+     "link": "https://github.com/advisories/GHSA-6946-mq52-g438"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-161964 — LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+     "desc": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+     "tags": [
+      "composer librenms/librenms",
+      "published 2026-12-29"
+     ],
+     "link": "https://github.com/advisories/GHSA-c6fm-453r-fqww"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-162048 — node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
+     "desc": "node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
      "tags": [
       "npm tar",
       "published 2026-12-29"
      ],
-     "link": "https://github.com/advisories/GHSA-hjrx-998g-jwmr"
+     "link": "https://github.com/advisories/GHSA-qxp6-2fh7-hvwj"
     },
     {
      "cat": "GHSA",
      "sev": "LOW",
-     "title": "CVE-2026-162094 — node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
-     "desc": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+     "title": "CVE-2026-162021 — node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar…",
+     "desc": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
      "tags": [
       "npm tar",
       "published 2026-12-29"
      ],
-     "link": "https://github.com/advisories/GHSA-9pfw-68pj-348w"
+     "link": "https://github.com/advisories/GHSA-2h56-6pjq-xv8m"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-161312 — Forge: Prototype pollution in forge.form.serialize() via form field names",
-     "desc": "Forge: Prototype pollution in forge.form.serialize() via form field names",
+     "title": "CVE-2026-162093 — node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted…",
+     "desc": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
      "tags": [
-      "npm node-forge",
-      "published 2026-12-29",
-      "EPSS 0.4%"
+      "npm tar",
+      "published 2026-12-29"
      ],
-     "link": "https://github.com/advisories/GHSA-c2f4-jhh5-6jxf"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-161314 — Forge: TLS crash on resuming a session whose handshake did not complete",
-     "desc": "Forge: TLS crash on resuming a session whose handshake did not complete",
-     "tags": [
-      "npm node-forge",
-      "published 2026-12-29",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-7748-3pxh-4r6r"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-161315 — Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
-     "desc": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
-     "tags": [
-      "npm node-forge",
-      "published 2026-12-29",
-      "EPSS 0.6%"
-     ],
-     "link": "https://github.com/advisories/GHSA-mvv2-m5qf-cfcc"
+     "link": "https://github.com/advisories/GHSA-5vw7-xqq4-x9hg"
     }
    ]
   },
