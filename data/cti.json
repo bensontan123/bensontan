@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:01:14.797Z",
+ "updated": "2026-12-29T17:00:59.720Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,24 +340,34 @@
    "label": "Threat headlines",
    "items": [
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
-     "desc": "",
+     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "desc": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December…",
      "tags": [
       "2026-12-29"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33660"
+     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
     },
     {
-     "cat": "SANS ISC",
+     "cat": "The Hacker News",
      "sev": "NEWS",
-     "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
-     "desc": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
+     "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+     "desc": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial…",
      "tags": [
       "2026-12-29"
      ],
-     "link": "https://isc.sans.edu/diary/rss/33658"
+     "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+     "desc": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with…",
+     "tags": [
+      "2026-12-29"
+     ],
+     "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
     },
     {
      "cat": "The Hacker News",
@@ -388,16 +398,6 @@
       "2026-12-29"
      ],
      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
     }
    ]
   }
