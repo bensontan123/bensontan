@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:00:59.075Z",
+ "updated": "2026-12-29T23:00:56.236Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -687,51 +687,6 @@
    "ghsaId": "GHSA-q6pp-gp3x-fc7h"
   },
   {
-   "id": "CVE-2026-161316",
-   "origin": "GHSA",
-   "product": "npm node-forge",
-   "name": "Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
-   "desc": "Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
-   "published": "2026-12-29",
-   "cvss": 6.5,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-x728-49rf-gm68",
-   "ghsaId": "GHSA-x728-49rf-gm68",
-   "epss": 0.003
-  },
-  {
-   "id": "CVE-2026-161314",
-   "origin": "GHSA",
-   "product": "npm node-forge",
-   "name": "Forge: TLS crash on resuming a session whose handshake did not complete",
-   "desc": "Forge: TLS crash on resuming a session whose handshake did not complete",
-   "published": "2026-12-29",
-   "cvss": 5.9,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-7748-3pxh-4r6r",
-   "ghsaId": "GHSA-7748-3pxh-4r6r",
-   "epss": 0.006
-  },
-  {
-   "id": "CVE-2026-161315",
-   "origin": "GHSA",
-   "product": "npm node-forge",
-   "name": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
-   "desc": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
-   "published": "2026-12-29",
-   "cvss": 5.9,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-mvv2-m5qf-cfcc",
-   "ghsaId": "GHSA-mvv2-m5qf-cfcc",
-   "epss": 0.006
-  },
-  {
    "id": "CVE-2026-161964",
    "origin": "GHSA",
    "product": "composer librenms/librenms",
@@ -759,6 +714,49 @@
    "url": "https://github.com/advisories/GHSA-c2f4-jhh5-6jxf",
    "ghsaId": "GHSA-c2f4-jhh5-6jxf",
    "epss": 0.004
+  },
+  {
+   "id": "CVE-2026-162101",
+   "origin": "GHSA",
+   "product": "npm tar",
+   "name": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
+   "desc": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
+   "published": "2026-12-29",
+   "cvss": null,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-5mp5-f8vr-fwgg",
+   "ghsaId": "GHSA-5mp5-f8vr-fwgg"
+  },
+  {
+   "id": "CVE-2026-162102",
+   "origin": "GHSA",
+   "product": "npm tar",
+   "name": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
+   "desc": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
+   "published": "2026-12-29",
+   "cvss": null,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-qm2x-gh7j-rqqf",
+   "ghsaId": "GHSA-qm2x-gh7j-rqqf"
+  },
+  {
+   "id": "CVE-2021-32790",
+   "origin": "GHSA",
+   "product": "composer woocommerce/woocommerce",
+   "name": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
+   "desc": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
+   "published": "2026-12-29",
+   "cvss": null,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-7vx5-x39w-q24g",
+   "ghsaId": "GHSA-7vx5-x39w-q24g",
+   "epss": 0.013
   }
  ]
 }
