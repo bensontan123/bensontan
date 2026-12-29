@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:00:59.758Z",
+ "updated": "2026-12-29T09:00:55.761Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -56,17 +56,6 @@
     "The Hacker News"
    ],
    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
-  },
-  {
-   "date": "2026-12-24",
-   "region": "SG",
-   "cat": "News",
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "desc": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
-   "tags": [
-    "BleepingComputer"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
   },
   {
    "date": "2026-12-23",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260037.html"
+  },
+  {
+   "date": "2026-12-08",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Critical Vulnerabilities in SAP Products",
+   "desc": "Attackers can exploit critical vulnerabilities in SAP products to bypass controls to gain unauthorised access to sensitive data and perform unauthorised operations. Patch immediately.",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-179"
   }
  ]
 }
