@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:01:10.842Z",
+ "updated": "2026-12-29T15:01:02.607Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "SonicWall SMA1000 Appliances",
       "KEV added 2026-12-28",
       "remediate by 2026-12-31",
-      "EPSS 2.0%"
+      "EPSS 2.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
     },
@@ -27,7 +27,7 @@
       "Six Apart Movable Type",
       "KEV added 2026-12-28",
       "remediate by 2026-12-31",
-      "EPSS 2.2%"
+      "EPSS 8.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
     },
@@ -40,7 +40,7 @@
       "Rocket Software Rocket Terminal Emulator",
       "KEV added 2026-12-28",
       "remediate by 2026-12-31",
-      "EPSS 0.6%"
+      "EPSS 1.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
     },
@@ -174,6 +174,19 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
+     "title": "CVE-2026-139968 — Six Apart Movable Type Code Injection Vulnerability",
+     "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+     "tags": [
+      "Six Apart Movable Type",
+      "KEV added 2026-12-28",
+      "remediate by 2026-12-31",
+      "EPSS 8.8%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
      "title": "CVE-2026-151754 — Barracuda Email Security Gateway OS Command Injection Vulnerability",
      "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
      "tags": [
@@ -196,19 +209,6 @@
       "EPSS 5.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
-     "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-     "tags": [
-      "Mitel MiCollab",
-      "KEV added 2026-12-18",
-      "remediate by 2026-12-21",
-      "EPSS 3.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     }
    ]
   },
@@ -281,7 +281,8 @@
      "desc": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
      "tags": [
       "npm node-forge",
-      "published 2026-12-28"
+      "published 2026-12-28",
+      "EPSS 0.4%"
      ],
      "link": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f"
     },
@@ -292,7 +293,8 @@
      "desc": "Forge: Host name check of forge.http ignores the names in subjectAltName",
      "tags": [
       "npm node-forge",
-      "published 2026-12-28"
+      "published 2026-12-28",
+      "EPSS 0.3%"
      ],
      "link": "https://github.com/advisories/GHSA-9qhm-wq3j-j774"
     },
@@ -303,7 +305,8 @@
      "desc": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
      "tags": [
       "npm node-forge",
-      "published 2026-12-28"
+      "published 2026-12-28",
+      "EPSS 0.5%"
      ],
      "link": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr"
     },
@@ -314,7 +317,8 @@
      "desc": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
      "tags": [
       "npm node-forge",
-      "published 2026-12-28"
+      "published 2026-12-28",
+      "EPSS 0.4%"
      ],
      "link": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw"
     },
