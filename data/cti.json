@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:00:59.720Z",
+ "updated": "2026-12-29T18:00:57.275Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -240,16 +240,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-161556 — advisory",
-     "desc": "Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that disables webSecurity for file:// renderer windows, allowing authenticated workspace guests to read local files. Attackers can post a comment with an HTML code block whose script runs in…",
-     "tags": [
-      "published 2026-12-29"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161556"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-156256 — advisory",
      "desc": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command…",
      "tags": [
@@ -268,12 +258,70 @@
       "EPSS 1.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-156354 — advisory",
+     "desc": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
+     "tags": [
+      "published 2026-12-22",
+      "EPSS 3.1%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354"
     }
    ]
   },
   {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-161201 — SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
+     "desc": "SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
+     "tags": [
+      "rust smallvec",
+      "published 2026-12-29",
+      "EPSS 0.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-q7pr-3hx6-cgc4"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-161965 — ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
+     "desc": "ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
+     "tags": [
+      "npm rnrun",
+      "published 2026-12-29"
+     ],
+     "link": "https://github.com/advisories/GHSA-g8j9-wcpg-fwqf"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-161194 — Cube: SQL Injection in database drivers via a specially crafted request",
+     "desc": "Cube: SQL Injection in database drivers via a specially crafted request",
+     "tags": [
+      "npm @cubejs-backend/prestodb-driver",
+      "published 2026-12-29",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-hfjj-rfm5-6x53"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-73246 — Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
+     "desc": "Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
+     "tags": [
+      "maven io.kestra:kestra",
+      "published 2026-12-29",
+      "EPSS 0.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-m65f-q5gj-hg46"
+    },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
@@ -285,60 +333,32 @@
       "EPSS 0.4%"
      ],
      "link": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-159117 — Forge: Host name check of forge.http ignores the names in subjectAltName",
-     "desc": "Forge: Host name check of forge.http ignores the names in subjectAltName",
-     "tags": [
-      "npm node-forge",
-      "published 2026-12-28",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-9qhm-wq3j-j774"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-161164 —  Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
-     "desc": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
-     "tags": [
-      "npm node-forge",
-      "published 2026-12-28",
-      "EPSS 0.5%"
-     ],
-     "link": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-159118 — Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
-     "desc": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
-     "tags": [
-      "npm node-forge",
-      "published 2026-12-28",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-125160 — TYPO3 CMS: Information Disclosure in Form Framework",
-     "desc": "TYPO3 CMS: Information Disclosure in Form Framework",
-     "tags": [
-      "composer typo3/cms-form",
-      "published 2026-12-28",
-      "EPSS 0.9%"
-     ],
-     "link": "https://github.com/advisories/GHSA-98gj-8653-gqjx"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+     "desc": "",
+     "tags": [
+      "2026-12-29"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33660"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+     "desc": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
+     "tags": [
+      "2026-12-29"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33658"
+    },
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
@@ -378,26 +398,6 @@
       "2026-12-29"
      ],
      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-     "desc": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "A Defensive Framework to Mitigate Agentic Attacks",
-     "desc": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
     }
    ]
   }
