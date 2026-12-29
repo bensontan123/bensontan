@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:00:55.761Z",
+ "updated": "2026-12-29T12:00:58.568Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -337,6 +337,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+     "desc": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
+     "tags": [
+      "2026-12-29"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33658"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -385,16 +395,6 @@
       "2026-12-29"
      ],
      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-     "desc": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
     }
    ]
   }
