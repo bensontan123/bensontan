@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:00:59.758Z",
+ "updated": "2026-12-29T03:00:58.922Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -631,32 +631,30 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
   },
   {
-   "id": "CVE-2026-156144",
+   "id": "CVE-2026-161347",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "Snipe-IT before 8.8.1 contains a CSS sanitizer bypass vulnerability in show_custom_css() that allows authenticated superusers to load external resources via unsanitized image-set() and image() functions. Attackers can combine attribute selectors with background-image rules to exfiltrate CSRF tokens…",
-   "published": "2026-12-20",
+   "desc": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to…",
+   "published": "2026-12-29",
    "cvss": 9.3,
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156144",
-   "epss": 0.008
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347"
   },
   {
-   "id": "CVE-2026-157907",
+   "id": "CVE-2026-161356",
    "origin": "NVD",
    "product": "",
    "name": "",
-   "desc": "PiGallery2 3.5.2 before 4.0.0 contains an improper authentication vulnerability in OIDCAuthService that maps OIDC logins to local users by the email local-part. Attackers holding an account at the configured OpenID Connect provider with a matching email local-part can complete login at the oidc…",
-   "published": "2026-12-22",
-   "cvss": 9.2,
+   "desc": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for…",
+   "published": "2026-12-29",
+   "cvss": 9.3,
    "severity": "CRITICAL",
-   "vector": "Network / High / None",
+   "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157907",
-   "epss": 0.012
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356"
   },
   {
    "id": "CVE-2026-161175",
