@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:44:27.373Z",
+ "updated": "2026-12-29T13:01:10.842Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -348,52 +348,52 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+     "desc": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called…",
+     "tags": [
+      "2026-12-29"
+     ],
+     "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+     "desc": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by…",
+     "tags": [
+      "2026-12-29"
+     ],
+     "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "A Defensive Framework to Mitigate Agentic Attacks",
+     "desc": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again…",
+     "tags": [
+      "2026-12-29"
+     ],
+     "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal…",
+     "tags": [
+      "2026-12-29"
+     ],
+     "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
      "desc": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of…",
      "tags": [
       "2026-12-29"
      ],
      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-     "desc": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-     "desc": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-     "desc": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-     "desc": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
     }
    ]
   }
