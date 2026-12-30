@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:00:56.676Z",
+ "updated": "2026-12-30T22:00:56.191Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,61 +277,63 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-162295 — kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
-     "desc": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-15978 — SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+     "desc": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
      "tags": [
-      "go github.com/basecamp/kamal-proxy",
-      "published 2026-12-30"
+      "pip sglang",
+      "published 2026-12-30",
+      "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-g8jf-9mcc-x4f2"
+     "link": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-15977 — SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+     "desc": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+     "tags": [
+      "pip sglang",
+      "published 2026-12-30",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-162296 — Kamal Proxy: Path‑based routing bypass",
-     "desc": "Kamal Proxy: Path‑based routing bypass",
+     "title": "CVE-2026-162270 — Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+     "desc": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
      "tags": [
-      "go github.com/basecamp/kamal-proxy",
-      "published 2026-12-30"
-     ],
-     "link": "https://github.com/advisories/GHSA-g5gj-723m-2f9x"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2022-28355 — Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
-     "desc": "Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
-     "tags": [
-      "maven org.scala-js:scalajs-library_2.13",
+      "npm glob",
       "published 2026-12-30",
-      "EPSS 1.4%"
+      "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-j2f9-w8wh-9ww4"
+     "link": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq"
     },
     {
      "cat": "GHSA",
      "sev": "CRITICAL",
-     "title": "CVE-2026-64625 — AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
-     "desc": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+     "title": "CVE-2026-162279 — debug: Remote debugger cookie is not checked for some kinds of clients",
+     "desc": "debug: Remote debugger cookie is not checked for some kinds of clients",
      "tags": [
-      "composer wwbn/avideo",
+      "rubygems debug",
       "published 2026-12-30",
-      "EPSS 0.4%"
+      "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-rc5x-vh5v-473f"
+     "link": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-162103 — HTML Minifier: Template injection through escaped template delimiters that minification decodes",
-     "desc": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-162280 — debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+     "desc": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
      "tags": [
-      "npm html-minifier",
+      "rubygems debug",
       "published 2026-12-30",
-      "EPSS 1.2%"
+      "EPSS 0.5%"
      ],
-     "link": "https://github.com/advisories/GHSA-fqqw-8w82-9whr"
+     "link": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25"
     }
    ]
   },
@@ -347,6 +349,16 @@
       "2026-12-30"
      ],
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+     "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33662"
     },
     {
      "cat": "The Hacker News",
@@ -387,16 +399,6 @@
       "2026-12-30"
      ],
      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog…",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
     }
    ]
   }
