@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:00:55.704Z",
+ "updated": "2026-12-30T16:00:56.415Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,6 +340,36 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+     "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33662"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+     "desc": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026…",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+     "desc": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below…",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -368,36 +398,6 @@
       "2026-12-30"
      ],
      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-     "desc": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope…",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Apache Software Foundation discloses breach, resets credentials",
-     "desc": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
-    },
-    {
-     "cat": "BleepingComputer",
-     "sev": "NEWS",
-     "title": "Webinar: Why protecting passwords is no longer enough",
-     "desc": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose.",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
     }
    ]
   }

@@ -1,18 +1,7 @@
 {
- "updated": "2026-12-29T09:00:55.761Z",
+ "updated": "2026-12-30T16:00:56.415Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
-  {
-   "date": "2026-12-28",
-   "region": "JP",
-   "cat": "News",
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "desc": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.",
-   "tags": [
-    "BleepingComputer"
-   ],
-   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
-  },
   {
    "date": "2026-12-26",
    "region": "AU",
@@ -78,17 +67,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261223"
-  },
-  {
-   "date": "2026-12-23",
-   "region": "APAC",
-   "cat": "News",
-   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "desc": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
   },
   {
    "date": "2026-12-22",
@@ -265,6 +243,28 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-179"
+  },
+  {
+   "date": "2026-12-08",
+   "region": "SG",
+   "cat": "Advisory",
+   "title": "Active Exploitation of Critical Vulnerabilities in Azure API Management and Microsoft Exchange Server",
+   "desc": "Attackers are exploiting critical vulnerabilities in Azure API Management and Microsoft Exchange Server to elevate privileges and access mail accounts. Affected users and administrators are advised to implement mitigation measures…",
+   "tags": [
+    "SingCERT"
+   ],
+   "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: [Updated] Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
   }
  ]
 }
