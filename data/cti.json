@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:00:56.236Z",
+ "updated": "2026-12-30T00:01:15.875Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -276,60 +276,59 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-162101 — node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
-     "desc": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
+     "sev": "HIGH",
+     "title": "CVE-2026-162142 — Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute",
+     "desc": "Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute",
      "tags": [
-      "npm tar",
-      "published 2026-12-29"
+      "npm vite-plus",
+      "published 2026-12-30"
      ],
-     "link": "https://github.com/advisories/GHSA-5mp5-f8vr-fwgg"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-162102 — node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
-     "desc": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
-     "tags": [
-      "npm tar",
-      "published 2026-12-29"
-     ],
-     "link": "https://github.com/advisories/GHSA-qm2x-gh7j-rqqf"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2021-32790 — WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
-     "desc": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
-     "tags": [
-      "composer woocommerce/woocommerce",
-      "published 2026-12-29",
-      "EPSS 1.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-7vx5-x39w-q24g"
+     "link": "https://github.com/advisories/GHSA-ff83-cvp9-h5h3"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-9147 — Uproot: Code Injection via TStreamerInfo Metadata",
-     "desc": "Uproot: Code Injection via TStreamerInfo Metadata",
+     "title": "CVE-2026-162119 — Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`",
+     "desc": "Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`",
      "tags": [
-      "pip uproot",
-      "published 2026-12-29",
-      "EPSS 0.2%"
+      "npm vite-plus",
+      "published 2026-12-29"
      ],
-     "link": "https://github.com/advisories/GHSA-6946-mq52-g438"
+     "link": "https://github.com/advisories/GHSA-w3fr-4c3g-xhw3"
     },
     {
      "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-161964 — LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
-     "desc": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+     "sev": "HIGH",
+     "title": "CVE-2026-162180 — Vite+: Code execution via unverified user-selected package manager download from a repository-named registry",
+     "desc": "Vite+: Code execution via unverified user-selected package manager download from a repository-named registry",
      "tags": [
-      "composer librenms/librenms",
+      "npm vite-plus",
       "published 2026-12-29"
      ],
-     "link": "https://github.com/advisories/GHSA-c6fm-453r-fqww"
+     "link": "https://github.com/advisories/GHSA-9hp4-wvx6-pwcw"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-162169 — Vite+: Repository-controlled vite-plus package executes during shell completion",
+     "desc": "Vite+: Repository-controlled vite-plus package executes during shell completion",
+     "tags": [
+      "npm vite-plus",
+      "published 2026-12-29"
+     ],
+     "link": "https://github.com/advisories/GHSA-h9gv-f842-2hfx"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
+     "title": "CVE-2026-161190 — python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+     "desc": "python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+     "tags": [
+      "pip python-arango",
+      "published 2026-12-29",
+      "EPSS 0.9%"
+     ],
+     "link": "https://github.com/advisories/GHSA-p3g4-mcgr-866r"
     }
    ]
   },
