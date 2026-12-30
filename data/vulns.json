@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:00:55.896Z",
+ "updated": "2026-12-30T11:00:58.090Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -435,6 +435,19 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581"
   },
   {
+   "id": "CVE-2026-162399",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the…",
+   "published": "2026-12-30",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399"
+  },
+  {
    "id": "CVE-2026-156530",
    "origin": "NVD",
    "product": "",
@@ -629,19 +642,6 @@
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356",
    "epss": 0.011
-  },
-  {
-   "id": "CVE-2026-161571",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission attempts instead of emailed codes. Unauthenticated attackers knowing a username can submit a chosen code's hash to /api/users/modifypassword…",
-   "published": "2026-12-29",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161571"
   },
   {
    "id": "CVE-2026-162103",

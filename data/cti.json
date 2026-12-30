@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:00:57.280Z",
+ "updated": "2026-12-30T11:00:58.090Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -227,6 +227,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-162399 — advisory",
+     "desc": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the…",
+     "tags": [
+      "published 2026-12-30"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-156530 — advisory",
      "desc": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method…",
      "tags": [
@@ -256,17 +266,6 @@
       "EPSS 3.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-156281 — advisory",
-     "desc": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote…",
-     "tags": [
-      "published 2026-12-21",
-      "EPSS 1.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281"
     }
    ]
   },
