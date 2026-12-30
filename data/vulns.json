@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:41:06.285Z",
+ "updated": "2026-12-30T20:00:57.484Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -676,6 +676,21 @@
    "epss": 0.012
   },
   {
+   "id": "CVE-2022-28355",
+   "origin": "GHSA",
+   "product": "maven org.scala-js:scalajs-library_2.13",
+   "name": "Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
+   "desc": "Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
+   "published": "2026-12-30",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-j2f9-w8wh-9ww4",
+   "ghsaId": "GHSA-j2f9-w8wh-9ww4",
+   "epss": 0.014
+  },
+  {
    "id": "CVE-2026-159083",
    "origin": "GHSA",
    "product": "npm node-forge",
@@ -734,21 +749,6 @@
    "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p",
    "ghsaId": "GHSA-7v6x-962f-pq9p",
    "epss": 0.003
-  },
-  {
-   "id": "CVE-2026-162106",
-   "origin": "GHSA",
-   "product": "npm html-minifier",
-   "name": "HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
-   "desc": "HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
-   "published": "2026-12-30",
-   "cvss": 6.1,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
-   "ghsaId": "GHSA-xwg2-h89f-j6f4",
-   "epss": 0.005
   },
   {
    "id": "CVE-2026-161285",
