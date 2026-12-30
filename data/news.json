@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-30T16:00:56.415Z",
+ "updated": "2026-12-30T19:01:07.817Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-30",
+   "region": "SG",
+   "cat": "News",
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "desc": "A Singapore nonprofit providing HIV prevention and treatment on Tuesday said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the…",
+   "tags": [
+    "The Record"
+   ],
+   "link": "https://therecord.media/singapore-cyberattacks-hiv-ai"
+  },
   {
    "date": "2026-12-26",
    "region": "AU",
@@ -254,17 +265,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-178"
-  },
-  {
-   "date": "2026-12-01",
-   "region": "JP",
-   "cat": "Advisory",
-   "title": "Security Alert: [Updated] Alert Regarding OS Command Injection Vulnerability (CVE-2026-125615) in Movable Type",
-   "desc": "",
-   "tags": [
-    "JPCERT/CC"
-   ],
-   "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
   }
  ]
 }
