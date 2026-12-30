@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:00:56.118Z",
+ "updated": "2026-12-30T19:41:06.285Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,6 +277,18 @@
    "items": [
     {
      "cat": "GHSA",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-64625 — AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+     "desc": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+     "tags": [
+      "composer wwbn/avideo",
+      "published 2026-12-30",
+      "EPSS 0.4%"
+     ],
+     "link": "https://github.com/advisories/GHSA-rc5x-vh5v-473f"
+    },
+    {
+     "cat": "GHSA",
      "sev": "HIGH",
      "title": "CVE-2026-162103 — HTML Minifier: Template injection through escaped template delimiters that minification decodes",
      "desc": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
@@ -322,24 +334,22 @@
       "EPSS 0.3%"
      ],
      "link": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-161285 — Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
-     "desc": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
-     "tags": [
-      "npm node-forge",
-      "published 2026-12-30",
-      "EPSS 0.2%"
-     ],
-     "link": "https://github.com/advisories/GHSA-gf9w-p28v-g2cc"
     }
    ]
   },
   {
    "label": "Threat headlines",
    "items": [
+    {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+     "desc": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut…",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+    },
     {
      "cat": "SANS ISC",
      "sev": "NEWS",
@@ -389,16 +399,6 @@
       "2026-12-30"
      ],
      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog…",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
     }
    ]
   }
