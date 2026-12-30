@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:00:57.484Z",
+ "updated": "2026-12-30T21:00:56.676Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -278,6 +278,28 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
+     "title": "CVE-2026-162295 — kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+     "desc": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+     "tags": [
+      "go github.com/basecamp/kamal-proxy",
+      "published 2026-12-30"
+     ],
+     "link": "https://github.com/advisories/GHSA-g8jf-9mcc-x4f2"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-162296 — Kamal Proxy: Path‑based routing bypass",
+     "desc": "Kamal Proxy: Path‑based routing bypass",
+     "tags": [
+      "go github.com/basecamp/kamal-proxy",
+      "published 2026-12-30"
+     ],
+     "link": "https://github.com/advisories/GHSA-g5gj-723m-2f9x"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "HIGH",
      "title": "CVE-2022-28355 — Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
      "desc": "Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
      "tags": [
@@ -310,30 +332,6 @@
       "EPSS 1.2%"
      ],
      "link": "https://github.com/advisories/GHSA-fqqw-8w82-9whr"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "MEDIUM",
-     "title": "CVE-2026-162104 — HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
-     "desc": "HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
-     "tags": [
-      "npm html-minifier",
-      "published 2026-12-30",
-      "EPSS 0.4%"
-     ],
-     "link": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "LOW",
-     "title": "CVE-2026-159085 — Forge: pem.decode() reads a different PEM message than other parsers",
-     "desc": "Forge: pem.decode() reads a different PEM message than other parsers",
-     "tags": [
-      "npm node-forge",
-      "published 2026-12-30",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-2c5r-wgj8-9fr5"
     }
    ]
   },
@@ -349,16 +347,6 @@
       "2026-12-30"
      ],
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-     "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33662"
     },
     {
      "cat": "The Hacker News",
@@ -399,6 +387,16 @@
       "2026-12-30"
      ],
      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog…",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
     }
    ]
   }

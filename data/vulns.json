@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:00:57.484Z",
+ "updated": "2026-12-30T21:00:56.676Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -676,6 +676,20 @@
    "epss": 0.012
   },
   {
+   "id": "CVE-2026-162295",
+   "origin": "GHSA",
+   "product": "go github.com/basecamp/kamal-proxy",
+   "name": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+   "desc": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+   "published": "2026-12-30",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-g8jf-9mcc-x4f2",
+   "ghsaId": "GHSA-g8jf-9mcc-x4f2"
+  },
+  {
    "id": "CVE-2022-28355",
    "origin": "GHSA",
    "product": "maven org.scala-js:scalajs-library_2.13",
@@ -704,21 +718,6 @@
    "url": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c",
    "ghsaId": "GHSA-6jp5-wpxx-g65c",
    "epss": 0.003
-  },
-  {
-   "id": "CVE-2026-161287",
-   "origin": "GHSA",
-   "product": "npm node-forge",
-   "name": "Forge: Denial of service via long host names in X.509 name constraint checks",
-   "desc": "Forge: Denial of service via long host names in X.509 name constraint checks",
-   "published": "2026-12-30",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-54mv-5qqw-jjmg",
-   "ghsaId": "GHSA-54mv-5qqw-jjmg",
-   "epss": 0.005
   },
   {
    "id": "CVE-2026-161284",
@@ -751,19 +750,18 @@
    "epss": 0.003
   },
   {
-   "id": "CVE-2026-161285",
+   "id": "CVE-2026-162296",
    "origin": "GHSA",
-   "product": "npm node-forge",
-   "name": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
-   "desc": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
+   "product": "go github.com/basecamp/kamal-proxy",
+   "name": "Kamal Proxy: Path‑based routing bypass",
+   "desc": "Kamal Proxy: Path‑based routing bypass",
    "published": "2026-12-30",
-   "cvss": 5.9,
+   "cvss": 6.5,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-gf9w-p28v-g2cc",
-   "ghsaId": "GHSA-gf9w-p28v-g2cc",
-   "epss": 0.002
+   "url": "https://github.com/advisories/GHSA-g5gj-723m-2f9x",
+   "ghsaId": "GHSA-g5gj-723m-2f9x"
   }
  ]
 }
