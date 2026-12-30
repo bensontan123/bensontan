@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:00:57.844Z",
+ "updated": "2026-12-30T09:00:59.872Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,6 +339,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+     "desc": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late…",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog…",
      "tags": [
@@ -355,6 +365,16 @@
       "2026-12-30"
      ],
      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
+    {
+     "cat": "BleepingComputer",
+     "sev": "NEWS",
+     "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+     "desc": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external…",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
     },
     {
      "cat": "CISA",
@@ -375,26 +395,6 @@
       "2026-12-29"
      ],
      "link": "https://isc.sans.edu/diary/rss/33660"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
-     "desc": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33658"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-     "desc": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
     }
    ]
   }
