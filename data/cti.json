@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:00:55.896Z",
+ "updated": "2026-12-30T06:00:57.844Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -339,6 +339,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog…",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
      "desc": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope…",
      "tags": [
@@ -385,16 +395,6 @@
       "2026-12-29"
      ],
      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-     "desc": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial…",
-     "tags": [
-      "2026-12-29"
-     ],
-     "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
     }
    ]
   }
