@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:00:58.090Z",
+ "updated": "2026-12-30T15:00:55.704Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -46,7 +46,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
-   "epss": 0.03
+   "epss": 0.063
   },
   {
    "id": "CVE-2026-152654",
@@ -97,7 +97,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
-   "epss": 0.088
+   "epss": 0.094
   },
   {
    "id": "CVE-2026-125615",
@@ -165,7 +165,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
-   "epss": 0.699
+   "epss": 0.698
   },
   {
    "id": "CVE-2026-156441",
@@ -216,7 +216,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
-   "epss": 0.007
+   "epss": 0.021
   },
   {
    "id": "CVE-2026-152070",
@@ -386,7 +386,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
-   "epss": 0.014
+   "epss": 0.016
   },
   {
    "id": "CVE-2026-146879",
@@ -432,7 +432,36 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+   "epss": 0.01
+  },
+  {
+   "id": "CVE-2026-157741",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nxdp: Size zero-copy skbs from the data, not the frame size\n\nxdp_build_skb_from_zc() gives the skb head the frame size of the XSk\nbuffer, with the skb shared info at its end. Only multi-buffer pools\nreserve tailroom, so a device…",
+   "published": "2026-12-29",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157741",
+   "epss": 0.002
+  },
+  {
+   "id": "CVE-2026-157840",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\n\ntcp_v4_err() and udp_err() look up the socket that sent the quoted\npacket by its IPv4 address fields, and can find an IPv6 socket that\nnever sends IPv4. Such a socket…",
+   "published": "2026-12-29",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
+   "epss": 0.009
   },
   {
    "id": "CVE-2026-162399",
@@ -445,7 +474,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
+   "epss": 0.016
   },
   {
    "id": "CVE-2026-156530",
@@ -613,35 +643,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
-   "epss": 0.01
-  },
-  {
-   "id": "CVE-2026-161347",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to…",
-   "published": "2026-12-29",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347",
-   "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-161356",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for…",
-   "published": "2026-12-29",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356",
-   "epss": 0.011
+   "epss": 0.014
   },
   {
    "id": "CVE-2026-162103",
@@ -655,7 +657,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
-   "ghsaId": "GHSA-fqqw-8w82-9whr"
+   "ghsaId": "GHSA-fqqw-8w82-9whr",
+   "epss": 0.012
   },
   {
    "id": "CVE-2026-159083",
@@ -729,7 +732,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
-   "ghsaId": "GHSA-xwg2-h89f-j6f4"
+   "ghsaId": "GHSA-xwg2-h89f-j6f4",
+   "epss": 0.005
   },
   {
    "id": "CVE-2026-161285",
@@ -758,7 +762,8 @@
    "vector": "",
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-p9q2-3w37-w9wr",
-   "ghsaId": "GHSA-p9q2-3w37-w9wr"
+   "ghsaId": "GHSA-p9q2-3w37-w9wr",
+   "epss": 0.007
   }
  ]
 }

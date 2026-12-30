@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:00:54.847Z",
+ "updated": "2026-12-30T15:00:55.704Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Validator Nu.Validator",
       "KEV added 2026-12-29",
       "remediate by 2027-01-01",
-      "EPSS 3.0%"
+      "EPSS 6.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
     },
@@ -27,7 +27,7 @@
       "pluginsGLPI GenericObject",
       "KEV added 2026-12-29",
       "remediate by 2027-01-01",
-      "EPSS 0.7%"
+      "EPSS 2.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
     },
@@ -40,7 +40,7 @@
       "GLPI Project / Teclib GLPI",
       "KEV added 2026-12-29",
       "remediate by 2027-01-01",
-      "EPSS 69.9%"
+      "EPSS 69.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
     },
@@ -166,7 +166,7 @@
       "GLPI Project / Teclib GLPI",
       "KEV added 2026-12-29",
       "remediate by 2027-01-01",
-      "EPSS 69.9%"
+      "EPSS 69.8%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
     },
@@ -179,7 +179,7 @@
       "Six Apart Movable Type",
       "KEV added 2026-12-28",
       "remediate by 2026-12-31",
-      "EPSS 8.8%"
+      "EPSS 9.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
     },
@@ -198,16 +198,16 @@
     },
     {
      "cat": "EPSS",
-     "sev": "HIGH",
-     "title": "CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability",
-     "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of…",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-161211 — Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+     "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker…",
      "tags": [
-      "Mitel MiCollab",
-      "KEV added 2026-12-18",
-      "remediate by 2026-12-21",
-      "EPSS 5.6%"
+      "Validator Nu.Validator",
+      "KEV added 2026-12-29",
+      "remediate by 2027-01-01",
+      "EPSS 6.3%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
     }
    ]
   },
@@ -220,9 +220,32 @@
      "title": "CVE-2026-161581 — advisory",
      "desc": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The…",
      "tags": [
-      "published 2026-12-30"
+      "published 2026-12-30",
+      "EPSS 1.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-157741 — advisory",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nxdp: Size zero-copy skbs from the data, not the frame size\n\nxdp_build_skb_from_zc() gives the skb head the frame size of the XSk\nbuffer, with the skb shared info at its end. Only multi-buffer pools\nreserve tailroom, so a device…",
+     "tags": [
+      "published 2026-12-29",
+      "EPSS 0.2%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157741"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-157840 — advisory",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\n\ntcp_v4_err() and udp_err() look up the socket that sent the quoted\npacket by its IPv4 address fields, and can find an IPv6 socket that\nnever sends IPv4. Such a socket…",
+     "tags": [
+      "published 2026-12-29",
+      "EPSS 0.9%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840"
     },
     {
      "cat": "NVD",
@@ -230,7 +253,8 @@
      "title": "CVE-2026-162399 — advisory",
      "desc": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the…",
      "tags": [
-      "published 2026-12-30"
+      "published 2026-12-30",
+      "EPSS 1.6%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399"
     },
@@ -244,28 +268,6 @@
       "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-157897 — advisory",
-     "desc": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__…",
-     "tags": [
-      "published 2026-12-22",
-      "EPSS 1.1%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157897"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-156256 — advisory",
-     "desc": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command…",
-     "tags": [
-      "published 2026-12-21",
-      "EPSS 3.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256"
     }
    ]
   },
@@ -279,7 +281,8 @@
      "desc": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
      "tags": [
       "npm html-minifier",
-      "published 2026-12-30"
+      "published 2026-12-30",
+      "EPSS 1.2%"
      ],
      "link": "https://github.com/advisories/GHSA-fqqw-8w82-9whr"
     },
@@ -290,7 +293,8 @@
      "desc": "HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
      "tags": [
       "npm html-minifier",
-      "published 2026-12-30"
+      "published 2026-12-30",
+      "EPSS 0.4%"
      ],
      "link": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3"
     },
