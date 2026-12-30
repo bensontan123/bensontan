@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:01:15.875Z",
+ "updated": "2026-12-30T01:00:54.200Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -217,6 +217,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-161581 — advisory",
+     "desc": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The…",
+     "tags": [
+      "published 2026-12-30"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-156530 — advisory",
      "desc": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method…",
      "tags": [
@@ -257,17 +267,6 @@
       "EPSS 1.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-156354 — advisory",
-     "desc": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
-     "tags": [
-      "published 2026-12-22",
-      "EPSS 3.1%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354"
     }
    ]
   },
@@ -277,58 +276,60 @@
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-162142 — Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute",
-     "desc": "Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute",
+     "title": "CVE-2026-162103 — HTML Minifier: Template injection through escaped template delimiters that minification decodes",
+     "desc": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
      "tags": [
-      "npm vite-plus",
+      "npm html-minifier",
       "published 2026-12-30"
      ],
-     "link": "https://github.com/advisories/GHSA-ff83-cvp9-h5h3"
+     "link": "https://github.com/advisories/GHSA-fqqw-8w82-9whr"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-162104 — HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
+     "desc": "HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
+     "tags": [
+      "npm html-minifier",
+      "published 2026-12-30"
+     ],
+     "link": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "LOW",
+     "title": "CVE-2026-159085 — Forge: pem.decode() reads a different PEM message than other parsers",
+     "desc": "Forge: pem.decode() reads a different PEM message than other parsers",
+     "tags": [
+      "npm node-forge",
+      "published 2026-12-30",
+      "EPSS 0.3%"
+     ],
+     "link": "https://github.com/advisories/GHSA-2c5r-wgj8-9fr5"
     },
     {
      "cat": "GHSA",
      "sev": "HIGH",
-     "title": "CVE-2026-162119 — Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`",
-     "desc": "Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`",
+     "title": "CVE-2026-159083 — Forge: Denial of service via many signature checks in certificate chain verification",
+     "desc": "Forge: Denial of service via many signature checks in certificate chain verification",
      "tags": [
-      "npm vite-plus",
-      "published 2026-12-29"
+      "npm node-forge",
+      "published 2026-12-30",
+      "EPSS 0.3%"
      ],
-     "link": "https://github.com/advisories/GHSA-w3fr-4c3g-xhw3"
+     "link": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c"
     },
     {
      "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-162180 — Vite+: Code execution via unverified user-selected package manager download from a repository-named registry",
-     "desc": "Vite+: Code execution via unverified user-selected package manager download from a repository-named registry",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-161285 — Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
+     "desc": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
      "tags": [
-      "npm vite-plus",
-      "published 2026-12-29"
+      "npm node-forge",
+      "published 2026-12-30",
+      "EPSS 0.2%"
      ],
-     "link": "https://github.com/advisories/GHSA-9hp4-wvx6-pwcw"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-162169 — Vite+: Repository-controlled vite-plus package executes during shell completion",
-     "desc": "Vite+: Repository-controlled vite-plus package executes during shell completion",
-     "tags": [
-      "npm vite-plus",
-      "published 2026-12-29"
-     ],
-     "link": "https://github.com/advisories/GHSA-h9gv-f842-2hfx"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-161190 — python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
-     "desc": "python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
-     "tags": [
-      "pip python-arango",
-      "published 2026-12-29",
-      "EPSS 0.9%"
-     ],
-     "link": "https://github.com/advisories/GHSA-p3g4-mcgr-866r"
+     "link": "https://github.com/advisories/GHSA-gf9w-p28v-g2cc"
     }
    ]
   },
