@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:01:16.770Z",
+ "updated": "2026-12-31T08:00:55.550Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -381,6 +381,16 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
     },
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+     "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
+     "tags": [
+      "2026-12-30"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33662"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -389,16 +399,6 @@
       "2026-12-30"
      ],
      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-     "desc": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below…",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
     }
    ]
   }
