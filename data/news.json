@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:00:55.545Z",
+ "updated": "2026-12-31T14:01:06.860Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -23,17 +23,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-186"
-  },
-  {
-   "date": "2026-12-30",
-   "region": "SG",
-   "cat": "News",
-   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-   "desc": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
-   "tags": [
-    "The Record"
-   ],
-   "link": "https://therecord.media/singapore-cyberattacks-hiv-ai"
   },
   {
    "date": "2026-12-26",
@@ -265,6 +254,17 @@
     "JPCERT/CC"
    ],
    "link": "https://www.jpcert.or.jp/english/at/2026/at260036.html"
+  },
+  {
+   "date": "2026-11-11",
+   "region": "JP",
+   "cat": "Advisory",
+   "title": "Security Alert: Microsoft Releases November 2026 Security Updates",
+   "desc": "",
+   "tags": [
+    "JPCERT/CC"
+   ],
+   "link": "https://www.jpcert.or.jp/english/at/2026/at260035.html"
   }
  ]
 }
