@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:00:58.185Z",
+ "updated": "2026-12-31T19:00:57.837Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -341,6 +341,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "CISA",
+     "sev": "NEWS",
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "desc": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel…",
+     "tags": [
+      "2026-12-31"
+     ],
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
@@ -389,16 +399,6 @@
       "2026-12-31"
      ],
      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-     "desc": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key…",
-     "tags": [
-      "2026-12-31"
-     ],
-     "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
     }
    ]
   }

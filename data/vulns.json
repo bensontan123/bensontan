@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:00:58.185Z",
+ "updated": "2026-12-31T19:00:57.837Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -10,8 +10,8 @@
  "catalogCount": 1883,
  "counts": {
   "kev": 24,
-  "nvd": 15,
-  "ghsa": 9
+  "nvd": 16,
+  "ghsa": 8
  },
  "items": [
   {
@@ -632,6 +632,20 @@
    "epss": 0.006
   },
   {
+   "id": "CVE-2026-162577",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated remote attackers can submit a locale value with a single quote and shell…",
+   "published": "2026-12-30",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162577",
+   "epss": 0.031
+  },
+  {
    "id": "CVE-2026-15978",
    "origin": "GHSA",
    "product": "pip sglang",
@@ -749,21 +763,6 @@
    "url": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
    "ghsaId": "GHSA-69rp-mmxg-f33g",
    "epss": 0.01
-  },
-  {
-   "id": "CVE-2026-162209",
-   "origin": "GHSA",
-   "product": "npm minimatch",
-   "name": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
-   "desc": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
-   "published": "2026-12-31",
-   "cvss": 5.9,
-   "severity": "MEDIUM",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
-   "ghsaId": "GHSA-x3pc-7mcg-p4r2",
-   "epss": 0.007
   }
  ]
 }
