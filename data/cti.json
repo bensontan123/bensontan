@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:00:55.756Z",
+ "updated": "2026-12-31T13:01:00.813Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -341,6 +341,26 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "SANS ISC",
+     "sev": "NEWS",
+     "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+     "desc": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the…",
+     "tags": [
+      "2026-12-31"
+     ],
+     "link": "https://isc.sans.edu/diary/rss/33664"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+     "desc": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that…",
+     "tags": [
+      "2026-12-31"
+     ],
+     "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    },
+    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -379,26 +399,6 @@
       "2026-12-31"
      ],
      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-     "desc": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No…",
-     "tags": [
-      "2026-12-31"
-     ],
-     "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-     "desc": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be…",
-     "tags": [
-      "2026-12-31"
-     ],
-     "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
     }
    ]
   }
