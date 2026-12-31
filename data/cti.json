@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:00:55.550Z",
+ "updated": "2026-12-31T09:00:55.545Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -343,6 +343,36 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "desc": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems…",
+     "tags": [
+      "2026-12-31"
+     ],
+     "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog…",
+     "tags": [
+      "2026-12-31"
+     ],
+     "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+     "desc": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key…",
+     "tags": [
+      "2026-12-31"
+     ],
+     "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
      "desc": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after…",
      "tags": [
@@ -369,36 +399,6 @@
       "2026-12-31"
      ],
      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
-    },
-    {
-     "cat": "CISA",
-     "sev": "NEWS",
-     "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-     "desc": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut…",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-     "desc": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33662"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-     "desc": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026…",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
     }
    ]
   }
