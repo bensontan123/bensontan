@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:00:55.399Z",
+ "updated": "2026-12-31T02:00:57.677Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -341,6 +341,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+     "desc": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be…",
+     "tags": [
+      "2026-12-31"
+     ],
+     "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+    },
+    {
      "cat": "CISA",
      "sev": "NEWS",
      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
@@ -389,16 +399,6 @@
       "2026-12-30"
      ],
      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-     "desc": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late…",
-     "tags": [
-      "2026-12-30"
-     ],
-     "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
     }
    ]
   }
