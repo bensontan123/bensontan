@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:00:56.191Z",
+ "updated": "2026-12-31T01:00:55.399Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -691,6 +691,36 @@
    "epss": 0.005
   },
   {
+   "id": "CVE-2026-162250",
+   "origin": "GHSA",
+   "product": "npm ws",
+   "name": "ws: DoS via unaborted decompression after payload limit exceeded",
+   "desc": "ws: DoS via unaborted decompression after payload limit exceeded",
+   "published": "2026-12-31",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+   "ghsaId": "GHSA-8862-65x6-997w",
+   "epss": 0.006
+  },
+  {
+   "id": "CVE-2026-162251",
+   "origin": "GHSA",
+   "product": "npm ws",
+   "name": "ws: DoS via event loop blocking when parsing WebSocket frames",
+   "desc": "ws: DoS via event loop blocking when parsing WebSocket frames",
+   "published": "2026-12-31",
+   "cvss": 7.5,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+   "ghsaId": "GHSA-25qv-j4h4-x525",
+   "epss": 0.006
+  },
+  {
    "id": "CVE-2026-15977",
    "origin": "GHSA",
    "product": "pip sglang",
@@ -706,64 +736,33 @@
    "epss": 0.003
   },
   {
-   "id": "CVE-2026-162252",
+   "id": "CVE-2026-162796",
    "origin": "GHSA",
-   "product": "npm ws",
-   "name": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
-   "desc": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
-   "published": "2026-12-30",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
-   "ghsaId": "GHSA-w7p6-25gg-jppr",
-   "epss": 0.007
-  },
-  {
-   "id": "CVE-2026-162253",
-   "origin": "GHSA",
-   "product": "npm ws",
-   "name": "ws: Memory exhaustion DoS via retained backing buffers",
-   "desc": "ws: Memory exhaustion DoS via retained backing buffers",
-   "published": "2026-12-30",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-rx28-c24h-x234",
-   "ghsaId": "GHSA-rx28-c24h-x234",
-   "epss": 0.01
-  },
-  {
-   "id": "CVE-2026-162278",
-   "origin": "GHSA",
-   "product": "npm js-yaml",
-   "name": "js-yaml: Uncontrolled Resource Consumption",
-   "desc": "js-yaml: Uncontrolled Resource Consumption",
-   "published": "2026-12-30",
-   "cvss": 7.5,
-   "severity": "HIGH",
-   "vector": "",
-   "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j",
-   "ghsaId": "GHSA-2xrw-5p2q-h55j",
-   "epss": 0.011
-  },
-  {
-   "id": "CVE-2026-162270",
-   "origin": "GHSA",
-   "product": "npm glob",
-   "name": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
-   "desc": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
-   "published": "2026-12-30",
+   "product": "rubygems puma",
+   "name": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+   "desc": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+   "published": "2026-12-31",
    "cvss": null,
+   "severity": "HIGH",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-86xc-wrr9-xmmq",
+   "ghsaId": "GHSA-86xc-wrr9-xmmq"
+  },
+  {
+   "id": "CVE-2026-162208",
+   "origin": "GHSA",
+   "product": "npm minimatch",
+   "name": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+   "desc": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+   "published": "2026-12-31",
+   "cvss": 5.9,
    "severity": "MEDIUM",
    "vector": "",
    "cvssVersion": "",
-   "url": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq",
-   "ghsaId": "GHSA-ph72-6qx5-m2gq",
-   "epss": 0.004
+   "url": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+   "ghsaId": "GHSA-69rp-mmxg-f33g",
+   "epss": 0.01
   }
  ]
 }

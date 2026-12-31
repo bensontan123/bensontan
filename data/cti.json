@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:00:56.191Z",
+ "updated": "2026-12-31T01:00:55.399Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -277,63 +277,63 @@
    "items": [
     {
      "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-15978 — SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
-     "desc": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+     "sev": "LOW",
+     "title": "CVE-2026-162268 — Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+     "desc": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
      "tags": [
-      "pip sglang",
-      "published 2026-12-30",
-      "EPSS 0.5%"
+      "npm glob",
+      "published 2026-12-31",
+      "EPSS 0.4%"
      ],
-     "link": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm"
-    },
-    {
-     "cat": "GHSA",
-     "sev": "HIGH",
-     "title": "CVE-2026-15977 — SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
-     "desc": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
-     "tags": [
-      "pip sglang",
-      "published 2026-12-30",
-      "EPSS 0.3%"
-     ],
-     "link": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4"
+     "link": "https://github.com/advisories/GHSA-w4g8-mp59-hhc3"
     },
     {
      "cat": "GHSA",
      "sev": "MEDIUM",
-     "title": "CVE-2026-162270 — Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
-     "desc": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+     "title": "CVE-2026-162208 — minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+     "desc": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
      "tags": [
-      "npm glob",
-      "published 2026-12-30",
-      "EPSS 0.4%"
+      "npm minimatch",
+      "published 2026-12-31",
+      "EPSS 1.0%"
      ],
-     "link": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq"
+     "link": "https://github.com/advisories/GHSA-69rp-mmxg-f33g"
     },
     {
      "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-162279 — debug: Remote debugger cookie is not checked for some kinds of clients",
-     "desc": "debug: Remote debugger cookie is not checked for some kinds of clients",
+     "sev": "HIGH",
+     "title": "CVE-2026-162250 — ws: DoS via unaborted decompression after payload limit exceeded",
+     "desc": "ws: DoS via unaborted decompression after payload limit exceeded",
      "tags": [
-      "rubygems debug",
-      "published 2026-12-30",
-      "EPSS 0.5%"
+      "npm ws",
+      "published 2026-12-31",
+      "EPSS 0.6%"
      ],
-     "link": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf"
+     "link": "https://github.com/advisories/GHSA-8862-65x6-997w"
     },
     {
      "cat": "GHSA",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-162280 — debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
-     "desc": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+     "sev": "HIGH",
+     "title": "CVE-2026-162251 — ws: DoS via event loop blocking when parsing WebSocket frames",
+     "desc": "ws: DoS via event loop blocking when parsing WebSocket frames",
      "tags": [
-      "rubygems debug",
-      "published 2026-12-30",
-      "EPSS 0.5%"
+      "npm ws",
+      "published 2026-12-31",
+      "EPSS 0.6%"
      ],
-     "link": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25"
+     "link": "https://github.com/advisories/GHSA-25qv-j4h4-x525"
+    },
+    {
+     "cat": "GHSA",
+     "sev": "MEDIUM",
+     "title": "CVE-2026-162209 — minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+     "desc": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+     "tags": [
+      "npm minimatch",
+      "published 2026-12-31",
+      "EPSS 0.7%"
+     ],
+     "link": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2"
     }
    ]
   },
