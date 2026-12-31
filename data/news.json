@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-30T19:41:06.285Z",
+ "updated": "2026-12-31T03:00:55.530Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
+  {
+   "date": "2026-12-31",
+   "region": "HK",
+   "cat": "Advisory",
+   "title": "PaperCut Multiple Vulnerabilities",
+   "desc": "Multiple vulnerabilities were identified in PaperCut. A remote attacker could exploit some of these vulnerabilities to trigger elevation of privilege, security restriction bypass, sensitive information disclosure, remote code execution and…",
+   "tags": [
+    "HKCERT"
+   ],
+   "link": "https://www.hkcert.org/security-bulletin/papercut-multiple-vulnerabilities_20261231"
+  },
   {
    "date": "2026-12-30",
    "region": "SG",
@@ -144,17 +155,6 @@
     "HKCERT"
    ],
    "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261221"
-  },
-  {
-   "date": "2026-12-18",
-   "region": "HK",
-   "cat": "Advisory",
-   "title": "Google Chrome Multiple Vulnerabilities",
-   "desc": "Multiple vulnerabilities were identified in Google Chrome. A remote attacker could exploit some of these vulnerabilities to trigger denial of service condition, security restriction bypass, sensitive information disclosure, remote code…",
-   "tags": [
-    "HKCERT"
-   ],
-   "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218"
   },
   {
    "date": "2026-12-17",
