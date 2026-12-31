@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:00:54.354Z",
+ "updated": "2026-12-31T16:00:53.349Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -251,17 +251,6 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
-     "title": "CVE-2026-156530 — advisory",
-     "desc": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method…",
-     "tags": [
-      "published 2026-12-21",
-      "EPSS 0.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
      "title": "CVE-2026-157897 — advisory",
      "desc": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__…",
      "tags": [
@@ -269,6 +258,17 @@
       "EPSS 1.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157897"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-162910 — advisory",
+     "desc": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view the employee page, unescaped User-Agent values from getStatus and getHistory…",
+     "tags": [
+      "published 2026-12-31",
+      "EPSS 0.7%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162910"
     }
    ]
   },
@@ -353,6 +353,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+     "desc": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the…",
+     "tags": [
+      "2026-12-31"
+     ],
+     "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
      "desc": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that…",
      "tags": [
@@ -389,16 +399,6 @@
       "2026-12-31"
      ],
      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-     "desc": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after…",
-     "tags": [
-      "2026-12-31"
-     ],
-     "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
     }
    ]
   }
