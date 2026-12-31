@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:01:00.813Z",
+ "updated": "2026-12-31T15:00:54.354Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Trellix Trellix HX Console",
       "KEV added 2026-12-30",
       "remediate by 2027-01-02",
-      "EPSS 0.8%"
+      "EPSS 1.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
     },
@@ -27,7 +27,7 @@
       "Broadcom VMware vCenter",
       "KEV added 2026-12-30",
       "remediate by 2027-01-02",
-      "EPSS 1.3%"
+      "EPSS 2.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
     },
@@ -40,7 +40,7 @@
       "Trellix Trellix HX Console",
       "KEV added 2026-12-30",
       "remediate by 2027-01-02",
-      "EPSS 0.7%"
+      "EPSS 1.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
     },
@@ -53,7 +53,7 @@
       "Trellix Trellix HX Console",
       "KEV added 2026-12-30",
       "remediate by 2027-01-02",
-      "EPSS 0.8%"
+      "EPSS 1.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
     },
@@ -66,7 +66,7 @@
       "PaperCut PaperCut NG/MF",
       "KEV added 2026-12-30",
       "remediate by 2027-01-02",
-      "EPSS 0.8%"
+      "EPSS 1.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
     }
@@ -187,6 +187,19 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
+     "title": "CVE-2026-152654 — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when…",
+     "tags": [
+      "SonicWall SMA1000 Appliances",
+      "KEV added 2026-12-28",
+      "remediate by 2026-12-31",
+      "EPSS 7.4%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
      "title": "CVE-2026-161211 — Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
      "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker…",
      "tags": [
@@ -196,19 +209,6 @@
       "EPSS 6.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
-     "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-     "tags": [
-      "Mitel MiCollab",
-      "KEV added 2026-12-18",
-      "remediate by 2026-12-21",
-      "EPSS 3.8%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     }
    ]
   },
@@ -233,7 +233,7 @@
      "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nxdp: Size zero-copy skbs from the data, not the frame size\n\nxdp_build_skb_from_zc() gives the skb head the frame size of the XSk\nbuffer, with the skb shared info at its end. Only multi-buffer pools\nreserve tailroom, so a device…",
      "tags": [
       "published 2026-12-29",
-      "EPSS 0.2%"
+      "EPSS 1.0%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157741"
     },
@@ -244,7 +244,7 @@
      "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\n\ntcp_v4_err() and udp_err() look up the socket that sent the quoted\npacket by its IPv4 address fields, and can find an IPv6 socket that\nnever sends IPv4. Such a socket…",
      "tags": [
       "published 2026-12-29",
-      "EPSS 0.9%"
+      "EPSS 2.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840"
     },

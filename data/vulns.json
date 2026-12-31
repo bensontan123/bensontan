@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T11:00:55.756Z",
+ "updated": "2026-12-31T15:00:54.354Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
   "NVD",
   "GHSA"
  ],
- "catalogVersion": "2026.12.30",
+ "catalogVersion": "2026.12.31",
  "catalogCount": 1882,
  "counts": {
   "kev": 24,
@@ -29,7 +29,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
-   "epss": 0.007
+   "epss": 0.017
   },
   {
    "id": "CVE-2026-161211",
@@ -63,7 +63,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-   "epss": 0.027
+   "epss": 0.074
   },
   {
    "id": "CVE-2026-94182",
@@ -80,7 +80,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
-   "epss": 0.008
+   "epss": 0.017
   },
   {
    "id": "CVE-2026-139968",
@@ -148,7 +148,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
-   "epss": 0.008
+   "epss": 0.014
   },
   {
    "id": "CVE-2026-107101",
@@ -165,7 +165,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
-   "epss": 0.008
+   "epss": 0.013
   },
   {
    "id": "CVE-2026-160619",
@@ -182,7 +182,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
-   "epss": 0.015
+   "epss": 0.039
   },
   {
    "id": "CVE-2020-15175",
@@ -335,7 +335,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
-   "epss": 0.013
+   "epss": 0.022
   },
   {
    "id": "CVE-2026-160616",
@@ -352,7 +352,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
-   "epss": 0.005
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-145459",
@@ -403,7 +403,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
-   "epss": 0.006
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-149358",
@@ -447,7 +447,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157741",
-   "epss": 0.002
+   "epss": 0.01
   },
   {
    "id": "CVE-2026-157840",
@@ -461,7 +461,7 @@
    "vector": "Network / Low / None",
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
-   "epss": 0.009
+   "epss": 0.022
   },
   {
    "id": "CVE-2026-156530",
@@ -502,7 +502,8 @@
    "severity": "CRITICAL",
    "vector": "Network / Low / Passive",
    "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162910"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162910",
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-156256",
@@ -657,7 +658,7 @@
    "cvssVersion": "",
    "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
    "ghsaId": "GHSA-cpqq-22v3-2wfm",
-   "epss": 0.005
+   "epss": 0.007
   },
   {
    "id": "CVE-2026-162279",
