@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:00:55.399Z",
+ "updated": "2026-12-31T05:00:54.943Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -506,6 +506,19 @@
    "epss": 0.011
   },
   {
+   "id": "CVE-2026-162910",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view the employee page, unescaped User-Agent values from getStatus and getHistory…",
+   "published": "2026-12-31",
+   "cvss": 9.4,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / Passive",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162910"
+  },
+  {
    "id": "CVE-2026-156256",
    "origin": "NVD",
    "product": "",
@@ -629,20 +642,6 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161531",
-   "epss": 0.009
-  },
-  {
-   "id": "CVE-2026-161538",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may…",
-   "published": "2026-12-30",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
    "epss": 0.009
   },
   {
