@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:00:53.349Z",
+ "updated": "2026-12-31T17:00:58.185Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -7,11 +7,11 @@
   "GHSA"
  ],
  "catalogVersion": "2026.12.31",
- "catalogCount": 1882,
+ "catalogCount": 1883,
  "counts": {
   "kev": 24,
-  "nvd": 16,
-  "ghsa": 8
+  "nvd": 15,
+  "ghsa": 9
  },
  "items": [
   {
@@ -64,6 +64,23 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
    "epss": 0.074
+  },
+  {
+   "id": "CVE-2026-160777",
+   "origin": "KEV",
+   "product": "Halo Service Solutions HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database…",
+   "kevAdded": "2026-12-31",
+   "due": "2027-01-03",
+   "ransomware": false,
+   "published": "2026-12-28",
+   "cvss": 9.3,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "4.0",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "epss": 0.014
   },
   {
    "id": "CVE-2026-94182",
@@ -217,23 +234,6 @@
    "cvssVersion": "3.1",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
    "epss": 0.03
-  },
-  {
-   "id": "CVE-2026-146888",
-   "origin": "KEV",
-   "product": "Mitel MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-   "kevAdded": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "published": "2026-12-18",
-   "cvss": 9,
-   "severity": "CRITICAL",
-   "vector": "Network / High / None",
-   "cvssVersion": "3.1",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-   "epss": 0.038
   },
   {
    "id": "CVE-2026-52728",
@@ -548,20 +548,6 @@
    "epss": 0.024
   },
   {
-   "id": "CVE-2026-160777",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated…",
-   "published": "2026-12-28",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
-   "epss": 0.014
-  },
-  {
    "id": "CVE-2026-162065",
    "origin": "NVD",
    "product": "",
@@ -763,6 +749,21 @@
    "url": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
    "ghsaId": "GHSA-69rp-mmxg-f33g",
    "epss": 0.01
+  },
+  {
+   "id": "CVE-2026-162209",
+   "origin": "GHSA",
+   "product": "npm minimatch",
+   "name": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+   "desc": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+   "published": "2026-12-31",
+   "cvss": 5.9,
+   "severity": "MEDIUM",
+   "vector": "",
+   "cvssVersion": "",
+   "url": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
+   "ghsaId": "GHSA-x3pc-7mcg-p4r2",
+   "epss": 0.007
   }
  ]
 }

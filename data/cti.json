@@ -1,10 +1,23 @@
 {
- "updated": "2026-12-31T16:00:53.349Z",
+ "updated": "2026-12-31T17:00:58.185Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
    "label": "Newly exploited — latest CISA KEV additions",
    "items": [
+    {
+     "cat": "KEV",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-160777 — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database…",
+     "tags": [
+      "Halo Service Solutions HaloPSA",
+      "KEV added 2026-12-31",
+      "remediate by 2027-01-03",
+      "EPSS 1.4%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+    },
     {
      "cat": "KEV",
      "sev": "CRITICAL",
@@ -56,19 +69,6 @@
       "EPSS 1.3%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
-    },
-    {
-     "cat": "KEV",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-94182 — PaperCut NG/MF Weak Authentication Vulnerability",
-     "desc": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
-     "tags": [
-      "PaperCut PaperCut NG/MF",
-      "KEV added 2026-12-30",
-      "remediate by 2027-01-02",
-      "EPSS 1.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
     }
    ]
   },
