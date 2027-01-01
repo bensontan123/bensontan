@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:00:57.837Z",
+ "updated": "2027-01-01T01:01:03.277Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -351,16 +351,6 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
-     "desc": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the…",
-     "tags": [
-      "2026-12-31"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33664"
-    },
-    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
@@ -399,6 +389,16 @@
       "2026-12-31"
      ],
      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+     "desc": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key…",
+     "tags": [
+      "2026-12-31"
+     ],
+     "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
     }
    ]
   }
