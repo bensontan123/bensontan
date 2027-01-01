@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:00:54.901Z",
+ "updated": "2027-01-01T07:00:54.637Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -343,6 +343,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+     "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score…",
+     "tags": [
+      "2027-01-01"
+     ],
+     "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
      "desc": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make…",
      "tags": [
@@ -389,16 +399,6 @@
       "2026-12-31"
      ],
      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-     "desc": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems…",
-     "tags": [
-      "2026-12-31"
-     ],
-     "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
     }
    ]
   }
