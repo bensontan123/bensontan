@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:00:52.902Z",
+ "updated": "2027-01-01T21:00:58.905Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -251,6 +251,16 @@
     {
      "cat": "NVD",
      "sev": "CRITICAL",
+     "title": "CVE-2026-156503 — advisory",
+     "desc": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation…",
+     "tags": [
+      "published 2027-01-01"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503"
+    },
+    {
+     "cat": "NVD",
+     "sev": "CRITICAL",
      "title": "CVE-2026-162910 — advisory",
      "desc": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view the employee page, unescaped User-Agent values from getStatus and getHistory…",
      "tags": [
@@ -258,17 +268,6 @@
       "EPSS 0.7%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162910"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-158539 — advisory",
-     "desc": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
-     "tags": [
-      "published 2026-12-23",
-      "EPSS 2.4%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539"
     }
    ]
   },

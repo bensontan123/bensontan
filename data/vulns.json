@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:47:04.454Z",
+ "updated": "2027-01-01T21:00:58.905Z",
  "source": "CISA KEV · NVD · GitHub advisories · EPSS",
  "sources": [
   "KEV",
@@ -464,6 +464,19 @@
    "epss": 0.022
   },
   {
+   "id": "CVE-2026-156503",
+   "origin": "NVD",
+   "product": "",
+   "name": "",
+   "desc": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation…",
+   "published": "2027-01-01",
+   "cvss": 9.8,
+   "severity": "CRITICAL",
+   "vector": "Network / Low / None",
+   "cvssVersion": "3.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503"
+  },
+  {
    "id": "CVE-2026-162910",
    "origin": "NVD",
    "product": "",
@@ -629,20 +642,6 @@
    "vector": "Network / Low / None",
    "cvssVersion": "4.0",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51038",
-   "epss": 0.008
-  },
-  {
-   "id": "CVE-2026-162879",
-   "origin": "NVD",
-   "product": "",
-   "name": "",
-   "desc": "Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints that allows attackers to read any file under the files/ root via ../ sequences in the file parameter. Attackers can read files/config/appsettings.json to obtain the…",
-   "published": "2026-12-31",
-   "cvss": 9.3,
-   "severity": "CRITICAL",
-   "vector": "Network / Low / None",
-   "cvssVersion": "4.0",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162879",
    "epss": 0.008
   },
   {
