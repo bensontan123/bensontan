@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:00:54.637Z",
+ "updated": "2027-01-01T07:10:07.003Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -343,6 +343,26 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+     "desc": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a…",
+     "tags": [
+      "2027-01-01"
+     ],
+     "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+     "desc": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its…",
+     "tags": [
+      "2027-01-01"
+     ],
+     "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score…",
      "tags": [
@@ -379,26 +399,6 @@
       "2026-12-31"
      ],
      "link": "https://isc.sans.edu/diary/rss/33664"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-     "desc": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the…",
-     "tags": [
-      "2026-12-31"
-     ],
-     "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-     "desc": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that…",
-     "tags": [
-      "2026-12-31"
-     ],
-     "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
     }
    ]
   }
