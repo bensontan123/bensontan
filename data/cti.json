@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:10:07.003Z",
+ "updated": "2027-01-01T11:00:49.732Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -343,6 +343,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+     "desc": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently…",
+     "tags": [
+      "2027-01-01"
+     ],
+     "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
      "desc": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a…",
      "tags": [
@@ -389,16 +399,6 @@
       "2026-12-31"
      ],
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
-     "desc": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the…",
-     "tags": [
-      "2026-12-31"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33664"
     }
    ]
   }
