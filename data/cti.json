@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:00:48.469Z",
+ "updated": "2027-01-01T15:00:47.699Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -14,7 +14,7 @@
       "Halo Service Solutions HaloPSA",
       "KEV added 2026-12-31",
       "remediate by 2027-01-03",
-      "EPSS 1.4%"
+      "EPSS 8.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
     },
@@ -40,7 +40,7 @@
       "Broadcom VMware vCenter",
       "KEV added 2026-12-30",
       "remediate by 2027-01-02",
-      "EPSS 2.2%"
+      "EPSS 4.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
     },
@@ -53,7 +53,7 @@
       "Trellix Trellix HX Console",
       "KEV added 2026-12-30",
       "remediate by 2027-01-02",
-      "EPSS 1.7%"
+      "EPSS 3.2%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
     },
@@ -180,9 +180,22 @@
       "Six Apart Movable Type",
       "KEV added 2026-12-28",
       "remediate by 2026-12-31",
-      "EPSS 9.4%"
+      "EPSS 10.9%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    },
+    {
+     "cat": "EPSS",
+     "sev": "CRITICAL",
+     "title": "CVE-2026-160777 — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database…",
+     "tags": [
+      "Halo Service Solutions HaloPSA",
+      "KEV added 2026-12-31",
+      "remediate by 2027-01-03",
+      "EPSS 8.5%"
+     ],
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
     },
     {
      "cat": "EPSS",
@@ -196,19 +209,6 @@
       "EPSS 7.4%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
-    },
-    {
-     "cat": "EPSS",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-161211 — Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-     "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker…",
-     "tags": [
-      "Validator Nu.Validator",
-      "KEV added 2026-12-29",
-      "remediate by 2027-01-01",
-      "EPSS 6.3%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
     }
    ]
   },
