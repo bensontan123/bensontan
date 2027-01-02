@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:00:49.593Z",
+ "updated": "2027-01-02T15:27:06.565Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -381,24 +381,24 @@
      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-     "desc": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies…",
+     "title": "The biggest cybersecurity and cyberattack stories of 2026",
+     "desc": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This…",
      "tags": [
-      "2027-01-01"
+      "2027-01-02"
      ],
-     "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+     "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/"
     },
     {
-     "cat": "The Hacker News",
+     "cat": "SANS ISC",
      "sev": "NEWS",
-     "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-     "desc": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted…",
+     "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+     "desc": "Introduction",
      "tags": [
       "2027-01-01"
      ],
-     "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+     "link": "https://isc.sans.edu/diary/rss/33666"
     }
    ]
   }
