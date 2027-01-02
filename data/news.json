@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:00:54.352Z",
+ "updated": "2027-01-02T13:00:48.430Z",
  "source": "SingCERT, JPCERT/CC, HKCERT, CISA, security news feeds",
  "items": [
   {
@@ -23,17 +23,6 @@
     "SingCERT"
    ],
    "link": "https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-186"
-  },
-  {
-   "date": "2026-12-26",
-   "region": "AU",
-   "cat": "News",
-   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "desc": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer…",
-   "tags": [
-    "The Hacker News"
-   ],
-   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
   },
   {
    "date": "2026-12-23",

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:00:51.331Z",
+ "updated": "2027-01-02T13:00:48.430Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -342,6 +342,36 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+     "desc": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution…",
+     "tags": [
+      "2027-01-02"
+     ],
+     "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+     "desc": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company…",
+     "tags": [
+      "2027-01-02"
+     ],
+     "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+     "desc": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise…",
+     "tags": [
+      "2027-01-02"
+     ],
+     "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
      "desc": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed…",
      "tags": [
@@ -368,36 +398,6 @@
       "2027-01-01"
      ],
      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-     "desc": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted…",
-     "tags": [
-      "2027-01-01"
-     ],
-     "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-     "desc": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently…",
-     "tags": [
-      "2027-01-01"
-     ],
-     "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-     "desc": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a…",
-     "tags": [
-      "2027-01-01"
-     ],
-     "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
     }
    ]
   }
