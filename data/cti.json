@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:00:54.839Z",
+ "updated": "2027-01-02T03:00:54.352Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -340,6 +340,16 @@
    "label": "Threat headlines",
    "items": [
     {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "desc": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed…",
+     "tags": [
+      "2027-01-02"
+     ],
+     "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    },
+    {
      "cat": "SANS ISC",
      "sev": "NEWS",
      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
@@ -388,16 +398,6 @@
       "2027-01-01"
      ],
      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
-    },
-    {
-     "cat": "The Hacker News",
-     "sev": "NEWS",
-     "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-     "desc": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its…",
-     "tags": [
-      "2027-01-01"
-     ],
-     "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
     }
    ]
   }
