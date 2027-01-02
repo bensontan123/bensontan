@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:00:48.430Z",
+ "updated": "2027-01-02T15:00:49.593Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -167,7 +167,7 @@
       "GLPI Project / Teclib GLPI",
       "KEV added 2026-12-29",
       "remediate by 2027-01-01",
-      "EPSS 69.8%"
+      "EPSS 70.5%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
     },
@@ -200,15 +200,15 @@
     {
      "cat": "EPSS",
      "sev": "CRITICAL",
-     "title": "CVE-2026-152654 — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-     "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when…",
+     "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+     "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
      "tags": [
-      "SonicWall SMA1000 Appliances",
-      "KEV added 2026-12-28",
-      "remediate by 2026-12-31",
-      "EPSS 7.4%"
+      "ServiceNow ServiceNow AI Platform",
+      "KEV added 2026-12-22",
+      "remediate by 2026-12-25",
+      "EPSS 8.3%"
      ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
     }
    ]
   },
@@ -254,7 +254,8 @@
      "title": "CVE-2026-156503 — advisory",
      "desc": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation…",
      "tags": [
-      "published 2027-01-01"
+      "published 2027-01-01",
+      "EPSS 1.1%"
      ],
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503"
     },
@@ -380,16 +381,6 @@
      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
     },
     {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
-     "desc": "Introduction",
-     "tags": [
-      "2027-01-01"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33666"
-    },
-    {
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -398,6 +389,16 @@
       "2027-01-01"
      ],
      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
+     "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+     "desc": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted…",
+     "tags": [
+      "2027-01-01"
+     ],
+     "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
     }
    ]
   }
