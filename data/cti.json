@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:27:06.565Z",
+ "updated": "2027-01-02T16:00:48.106Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -213,66 +213,6 @@
    ]
   },
   {
-   "label": "High-severity CVEs just published (NVD)",
-   "items": [
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-161581 — advisory",
-     "desc": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The…",
-     "tags": [
-      "published 2026-12-30",
-      "EPSS 1.0%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-157741 — advisory",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nxdp: Size zero-copy skbs from the data, not the frame size\n\nxdp_build_skb_from_zc() gives the skb head the frame size of the XSk\nbuffer, with the skb shared info at its end. Only multi-buffer pools\nreserve tailroom, so a device…",
-     "tags": [
-      "published 2026-12-29",
-      "EPSS 1.0%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157741"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-157840 — advisory",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\n\ntcp_v4_err() and udp_err() look up the socket that sent the quoted\npacket by its IPv4 address fields, and can find an IPv6 socket that\nnever sends IPv4. Such a socket…",
-     "tags": [
-      "published 2026-12-29",
-      "EPSS 2.2%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-156503 — advisory",
-     "desc": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation…",
-     "tags": [
-      "published 2027-01-01",
-      "EPSS 1.1%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503"
-    },
-    {
-     "cat": "NVD",
-     "sev": "CRITICAL",
-     "title": "CVE-2026-162910 — advisory",
-     "desc": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view the employee page, unescaped User-Agent values from getStatus and getHistory…",
-     "tags": [
-      "published 2026-12-31",
-      "EPSS 0.7%"
-     ],
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162910"
-    }
-   ]
-  },
-  {
    "label": "Recently disclosed advisories (GitHub)",
    "items": [
     {
@@ -374,7 +314,7 @@
      "cat": "The Hacker News",
      "sev": "NEWS",
      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-     "desc": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed…",
+     "desc": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code ree separate iOS…",
      "tags": [
       "2027-01-02"
      ],
