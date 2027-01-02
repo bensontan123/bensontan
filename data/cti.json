@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:00:48.106Z",
+ "updated": "2027-01-02T17:00:48.261Z",
  "source": "CISA KEV, NVD, GitHub advisories, EPSS, security news",
  "briefings": [
   {
@@ -7,7 +7,7 @@
    "items": [
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-160777 — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
      "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database…",
      "tags": [
@@ -20,7 +20,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-107105 — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
      "desc": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the…",
      "tags": [
@@ -33,7 +33,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "HIGH",
+     "sev": "PENDING",
      "title": "CVE-2026-149566 — Broadcom VMware vCenter OS Command Injection Vulnerability",
      "desc": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
      "tags": [
@@ -46,7 +46,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-13403 — Trellix HX Console Server-Side Request Forgery Vulnerability",
      "desc": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be…",
      "tags": [
@@ -59,7 +59,7 @@
     },
     {
      "cat": "KEV",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-107101 — Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
      "desc": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with…",
      "tags": [
@@ -77,7 +77,7 @@
    "items": [
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
      "tags": [
@@ -90,7 +90,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
      "tags": [
@@ -103,7 +103,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability",
      "desc": "Broadcom VMware vCenter contains a path traversal vulnerability which could allow a threat actor with network access to vCenter to execute arbitrary code.",
      "tags": [
@@ -116,7 +116,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-72898 — Metabase SQL Injection Vulnerability",
      "desc": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored…",
      "tags": [
@@ -129,7 +129,7 @@
     },
     {
      "cat": "Ransomware",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-63077 — JetBrains TeamCity Deserialization of Untrusted Data Vulnerability",
      "desc": "JetBrains TeamCity contains a deserialization of untrusted data vulnerability that could allow unauthenticated remote code execution via the agent polling protocol.",
      "tags": [
@@ -147,7 +147,7 @@
    "items": [
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-125615 — Six Apart Movable Type OS Command Injection Vulnerability",
      "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
      "tags": [
@@ -160,7 +160,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2020-15175 — Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
      "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files…",
      "tags": [
@@ -173,7 +173,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-139968 — Six Apart Movable Type Code Injection Vulnerability",
      "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
      "tags": [
@@ -186,7 +186,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-160777 — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
      "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database…",
      "tags": [
@@ -199,7 +199,7 @@
     },
     {
      "cat": "EPSS",
-     "sev": "CRITICAL",
+     "sev": "PENDING",
      "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
      "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
      "tags": [
@@ -283,6 +283,16 @@
     {
      "cat": "The Hacker News",
      "sev": "NEWS",
+     "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+     "desc": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain…",
+     "tags": [
+      "2027-01-02"
+     ],
+     "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html"
+    },
+    {
+     "cat": "The Hacker News",
+     "sev": "NEWS",
      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
      "desc": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution…",
      "tags": [
@@ -323,22 +333,12 @@
     {
      "cat": "BleepingComputer",
      "sev": "NEWS",
-     "title": "The biggest cybersecurity and cyberattack stories of 2026",
-     "desc": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This…",
+     "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+     "desc": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware.",
      "tags": [
       "2027-01-02"
      ],
-     "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/"
-    },
-    {
-     "cat": "SANS ISC",
-     "sev": "NEWS",
-     "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
-     "desc": "Introduction",
-     "tags": [
-      "2027-01-01"
-     ],
-     "link": "https://isc.sans.edu/diary/rss/33666"
+     "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
     }
    ]
   }
